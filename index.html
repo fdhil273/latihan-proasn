@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f2942">
+  <meta name="description" content="Aplikasi belajar mandiri, latihan soal adaptif, simulasi CAT Merah-Hijau, dan asisten AI untuk persiapan Ujian Profiling ASN (ProASN) BKN 2026.">
+  <title>Latihan ProASN BKN 2026 — Persiapan Ujian Bapak</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-header">
+      <div class="header-inner">
+        <div class="brand-block">
+          <div class="brand-badge" aria-hidden="true">ASN</div>
+          <div>
+            <p class="brand-title">Latihan ProASN 2026</p>
+            <p class="brand-subtitle">Pengawas &amp; Administrator • SE BKN 6/2026</p>
+          </div>
+        </div>
+
+        <div class="header-actions toolbar">
+          <div class="font-controls" role="group" aria-label="Pengatur ukuran huruf">
+            <button type="button" id="font-dec-btn" class="btn-chip" aria-label="Perkecil ukuran huruf">A-</button>
+            <button type="button" id="font-inc-btn" class="btn-chip" aria-label="Perbesar ukuran huruf">A+</button>
+          </div>
+          <button type="button" id="open-ai-settings-btn" class="btn-chip btn-settings">
+            <span id="ai-status-dot" class="status-dot" aria-hidden="true"></span>
+            <span>Pengaturan AI</span>
+          </button>
+          <button type="button" id="open-ai-tutor-btn" class="btn-chip btn-ai-primary">
+            <span aria-hidden="true">💬</span>
+            <span>Tanya AI</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="level-bar" role="group" aria-label="Filter jenjang jabatan">
+        <span class="level-bar-label">Target Jenjang:</span>
+        <div class="level-pills">
+          <button type="button" class="level-pill" data-level="all_24">Gabungan Lv 2–4</button>
+          <button type="button" class="level-pill" data-level="lv23">Pengawas (Lv 2–3)</button>
+          <button type="button" class="level-pill" data-level="lv34">Administrator (Lv 3–4)</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="main-content" tabindex="-1"></main>
+
+    <nav class="bottom-nav" aria-label="Menu utama aplikasi">
+      <button type="button" class="nav-btn is-active" data-tab="home">
+        <span class="nav-icon" aria-hidden="true">🏠</span>
+        <span class="nav-text">Beranda</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="materi">
+        <span class="nav-icon" aria-hidden="true">📘</span>
+        <span class="nav-text">Materi</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="latihan">
+        <span class="nav-icon" aria-hidden="true">✍️</span>
+        <span class="nav-text">Latihan</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="simulasi">
+        <span class="nav-icon" aria-hidden="true">🖥️</span>
+        <span class="nav-text">Simulasi</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="kuesioner">
+        <span class="nav-icon" aria-hidden="true">🧭</span>
+        <span class="nav-text">Kuesioner</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Dialog 1: Asisten / Tutor AI ProASN -->
+  <dialog id="ai-tutor-dialog" class="app-dialog dialog-tall" closedby="any" aria-labelledby="ai-tutor-title">
+    <div class="dialog-header">
+      <div>
+        <h1 id="ai-tutor-title" class="dialog-title">Asisten Belajar ProASN</h1>
+        <p id="ai-tutor-mode-badge" class="dialog-subtitle">Mode Siap Membantu</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" value="close" class="btn-icon-close" aria-label="Tutup jendela Asisten AI">✕</button>
+      </form>
+    </div>
+
+    <div id="ai-context-banner" class="ai-context-banner" hidden></div>
+
+    <div id="ai-chat-log" class="ai-chat-log" aria-live="polite"></div>
+
+    <div class="ai-quick-chips" aria-label="Pertanyaan cepat">
+      <button type="button" class="quick-chip" data-prompt="Jelaskan soal atau materi ini dengan bahasa yang lebih sederhana.">Jelaskan lebih sederhana</button>
+      <button type="button" class="quick-chip" data-prompt="Kenapa pilihan terbaik mendapat skor tertinggi? Apa bedanya dengan opsi lain?">Kenapa ini skor tertinggi?</button>
+      <button type="button" class="quick-chip" data-prompt="Berikan trik cepat mengingat pola soal seperti ini saat ujian besok.">Kasih trik cepatnya</button>
+      <button type="button" class="quick-chip" data-prompt="Analisis hasil latihan saya sejauh ini dan sebutkan bagian mana yang paling perlu saya fokuskan malam ini.">Analisis kelemahan saya</button>
+    </div>
+
+    <form id="ai-chat-form" class="ai-chat-form">
+      <label for="ai-chat-input" class="visually-hidden">Tulis pertanyaan untuk Asisten AI</label>
+      <textarea
+        id="ai-chat-input"
+        class="ai-chat-input"
+        rows="2"
+        placeholder="Tulis pertanyaan Bapak di sini (misal: Kenapa opsi B lebih baik dari D?)..."
+        autofocus
+      ></textarea>
+      <button type="submit" id="ai-chat-submit" class="btn-primary">Kirim</button>
+    </form>
+  </dialog>
+
+  <!-- Dialog 2: Pengaturan AI (BYOK - Tersimpan Lokal di Perangkat) -->
+  <dialog id="ai-settings-dialog" class="app-dialog" closedby="any" aria-labelledby="ai-settings-title">
+    <div class="dialog-header">
+      <div>
+        <h1 id="ai-settings-title" class="dialog-title">Pengaturan AI (API Key)</h1>
+        <p class="dialog-subtitle">Tersimpan aman hanya di HP/browser ini</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" value="close" class="btn-icon-close" aria-label="Tutup Pengaturan AI">✕</button>
+      </form>
+    </div>
+
+    <div class="dialog-body">
+      <div class="info-callout">
+        <p><strong>Privasi Terjamin:</strong> API key tidak pernah disimpan di GitHub. Key hanya disimpan di memori browser HP ini (<code>localStorage</code>) untuk menghubungi penyedia AI pilihan Anda. Tanpa API key pun, mode pembahasan dan asisten offline tetap berfungsi.</p>
+      </div>
+
+      <form id="ai-settings-form" class="settings-form">
+        <div class="form-field">
+          <label for="ai-provider-select">Penyedia AI</label>
+          <select id="ai-provider-select" autofocus>
+            <option value="gemini">Google Gemini (Disarankan &amp; Gratis Kuota Harian)</option>
+            <option value="openai">OpenAI (ChatGPT API)</option>
+            <option value="custom">Groq / OpenRouter / Endpoint Kompatibel OpenAI</option>
+          </select>
+        </div>
+
+        <div class="form-field" id="ai-baseurl-group" hidden>
+          <label for="ai-baseurl-input">Base URL API</label>
+          <input type="url" id="ai-baseurl-input" placeholder="https://api.groq.com/openai/v1">
+          <div class="preset-row">
+            <button type="button" class="btn-mini" data-preset-url="https://api.groq.com/openai/v1" data-preset-model="llama-3.3-70b-versatile">Isi Preset Groq</button>
+            <button type="button" class="btn-mini" data-preset-url="https://openrouter.ai/api/v1" data-preset-model="google/gemini-2.5-flash">Isi Preset OpenRouter</button>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="ai-model-input">Nama Model AI</label>
+          <input type="text" id="ai-model-input" list="ai-model-presets" placeholder="gemini-2.5-flash" required>
+          <datalist id="ai-model-presets">
+            <option value="gemini-2.5-flash"></option>
+            <option value="gemini-2.0-flash"></option>
+            <option value="gpt-4o-mini"></option>
+            <option value="llama-3.3-70b-versatile"></option>
+          </datalist>
+        </div>
+
+        <div class="form-field">
+          <label for="ai-key-input">API Key</label>
+          <div class="key-input-row">
+            <input type="password" id="ai-key-input" autocomplete="off" placeholder="Tempel API key di sini (mis. AIza... atau sk-...)">
+            <button type="button" id="toggle-key-vis-btn" class="btn-secondary">Lihat</button>
+          </div>
+        </div>
+
+        <p id="ai-test-feedback" class="test-feedback" role="status" aria-live="polite" hidden></p>
+
+        <div class="settings-actions">
+          <button type="button" id="ai-test-btn" class="btn-secondary">Tes Koneksi</button>
+          <button type="submit" class="btn-primary">Simpan Pengaturan</button>
+          <button type="button" id="ai-clear-btn" class="btn-danger-outline">Hapus Key</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Dialog 3: Konfirmasi Selesai Simulasi CAT -->
+  <dialog id="cat-finish-dialog" class="app-dialog" aria-labelledby="cat-finish-title">
+    <div class="dialog-header">
+      <h1 id="cat-finish-title" class="dialog-title">Selesaikan Simulasi CAT?</h1>
+    </div>
+    <div class="dialog-body">
+      <p id="cat-finish-summary" class="dialog-confirm-text"></p>
+      <p class="muted-note">Pada ujian ProASN BKN besok, setelah menekan SELESAI dan konfirmasi YA, peserta wajib mengisi survei kepuasan layanan agar hasil tercatat.</p>
+      <form id="cat-finish-form" method="dialog" class="confirm-actions">
+        <button id="cat-finish-cancel-btn" type="submit" value="cancel" class="btn-secondary" autofocus>Kembali Periksa Soal</button>
+        <button id="cat-finish-confirm-btn" type="submit" value="confirm" class="btn-primary">Ya, Selesai Sekarang</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
