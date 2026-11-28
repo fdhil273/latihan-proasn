@@ -485,9 +485,18 @@ function renderHomeTab() {
     const head = document.createElement('div');
     head.className = 'journey-head';
 
+    const topRow = document.createElement('div');
+    topRow.className = 'journey-top-row';
+
     const numEl = document.createElement('span');
     numEl.className = 'step-num';
     numEl.textContent = st.done ? '✓' : String(st.num);
+
+    const statusBadge = document.createElement('span');
+    statusBadge.className = st.done ? 'badge badge-green' : st.num === currentStep ? 'badge badge-red' : 'badge';
+    statusBadge.textContent = st.done ? 'Selesai' : st.num === currentStep ? 'Fokus Sekarang' : 'Berikutnya';
+
+    topRow.append(numEl, statusBadge);
 
     const wrap = document.createElement('div');
     wrap.className = 'journey-title-wrap';
@@ -499,11 +508,7 @@ function renderHomeTab() {
     d.textContent = st.desc;
     wrap.append(t, d);
 
-    const statusBadge = document.createElement('span');
-    statusBadge.className = st.done ? 'badge badge-green' : st.num === currentStep ? 'badge badge-red' : 'badge';
-    statusBadge.textContent = st.done ? 'Selesai' : st.num === currentStep ? 'Fokus Sekarang' : 'Berikutnya';
-
-    head.append(numEl, wrap, statusBadge);
+    head.append(topRow, wrap);
 
     const btnRow = document.createElement('div');
     btnRow.className = 'btn-row';
