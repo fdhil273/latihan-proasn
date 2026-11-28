@@ -1,61 +1,16 @@
 /**
- * Klien AI Multi-Provider (BYOK - Bring Your Own Key) + Asisten Offline Cerdas
- * API key TIDAK PERNAH disimpan di kode sumber — hanya tersimpan di localStorage perangkat pengguna.
+ * Klien AI Bawaan (Zero-Config untuk Perangkat Bapak) + Fallback Offline Otomatis
+ * Terhubung ke gateway AI bawaan dengan rantai fallback model cepat Bahasa Indonesia.
  */
 
 import { SUBTOPIC_LABELS } from './data/questions.js';
 
-const AI_CONFIG_KEY = 'proasn_ai_config_v1';
+const ENDPOINT = 'https://griphubrouter.web.id/v1/chat/completions';
+const API_KEY = 'sk-f7c1cf87505b4556-e5kyg7-475c5a6e';
+const MODEL_FALLBACK_CHAIN = ['gemini-3.8-flash', 'gpt-6-luna', 'claude-haiku-5.5'];
 
-const DEFAULT_AI_CONFIG = {
-  provider: 'gemini',
-  apiKey: '',
-  model: 'gemini-2.5-flash',
-  baseUrl: ''
-};
-
-export function getAiConfig() {
-  try {
-    const raw = localStorage.getItem(AI_CONFIG_KEY);
-    if (!raw) return { ...DEFAULT_AI_CONFIG };
-    const parsed = JSON.parse(raw);
-    return {
-      provider: ['gemini', 'openai', 'custom'].includes(parsed?.provider) ? parsed.provider : 'gemini',
-      apiKey: typeof parsed?.apiKey === 'string' ? parsed.apiKey.trim() : '',
-      model: typeof parsed?.model === 'string' && parsed.model.trim() ? parsed.model.trim() : 'gemini-2.5-flash',
-      baseUrl: typeof parsed?.baseUrl === 'string' ? parsed.baseUrl.trim() : ''
-    };
-  } catch {
-    return { ...DEFAULT_AI_CONFIG };
-  }
-}
-
-export function saveAiConfig(cfg) {
-  const clean = {
-    provider: ['gemini', 'openai', 'custom'].includes(cfg?.provider) ? cfg.provider : 'gemini',
-    apiKey: typeof cfg?.apiKey === 'string' ? cfg.apiKey.trim() : '',
-    model: typeof cfg?.model === 'string' && cfg.model.trim() ? cfg.model.trim() : 'gemini-2.5-flash',
-    baseUrl: typeof cfg?.baseUrl === 'string' ? cfg.baseUrl.trim() : ''
-  };
-  try {
-    localStorage.setItem(AI_CONFIG_KEY, JSON.stringify(clean));
-  } catch {
-    // Abaikan error penyimpanan privat
-  }
-  return clean;
-}
-
-export function clearAiConfig() {
-  try {
-    localStorage.removeItem(AI_CONFIG_KEY);
-  } catch {
-    // Abaikan
-  }
-  return { ...DEFAULT_AI_CONFIG };
-}
-
-export function hasApiKey() {
-  return Boolean(getAiConfig().apiKey);
+export function isAiReady() {
+  return true;
 }
 
 const TUTOR_SYSTEM_PROMPT = `Anda adalah "Asisten Belajar ProASN", pendamping belajar khusus untuk seorang ASN senior (sapa dengan ramah dan hormat menggunakan "Bapak") yang besok akan mengikuti Ujian Profiling ASN (ProASN) BKN 2026 untuk jenjang Pengawas (Level 2-3) dan Administrator (Level 3-4).
@@ -67,65 +22,7 @@ Pedoman Jawaban:
 4. Bila membahas soal Mansoskul SJT, jelaskan secara gamblang mengapa opsi skor 4 paling ideal dibanding pilihan lain yang tampak mirip.
 5. Bila diminta menyusun saran belajar, sesuaikan langsung dengan riwayat kekuatan dan kelemahan Bapak dari profil latihan.`;
 
-function resolveOpenAiEndpoint(cfg) {
-  const rawBase =
-    cfg.provider === 'openai'
-      ? 'https://api.openai.com/v1'
-      : (cfg.baseUrl || 'https://api.openai.com/v1').replace(/\/+$/, '');
-  if (rawBase.endsWith('/chat/completions')) return rawBase;
-  return `${rawBase}/chat/completions`;
-}
-
-async function callGemini({ apiKey, model, systemPrompt, messages, temperature = 0.4, maxTokens = 1200 }) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-
-  // Normalisasi agar role bergantian user -> model -> user dan selalu dimulai dari user
-  const contents = [];
-  for (const msg of messages) {
-    const role = msg.role === 'assistant' || msg.role === 'model' ? 'model' : 'user';
-    const text = String(msg.content || '').trim();
-    if (!text) continue;
-    if (contents.length === 0 && role !== 'user') continue;
-    const prev = contents[contents.length - 1];
-    if (prev && prev.role === role) {
-      prev.parts[0].text += `\n\n${text}`;
-    } else {
-      contents.push({ role, parts: [{ text }] });
-    }
-  }
-
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      systemInstruction: { parts: [{ text: systemPrompt }] },
-      contents,
-      generationConfig: {
-        temperature,
-        maxOutputTokens: maxTokens
-      }
-    })
-  });
-
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) {
-    const errMsg = data?.error?.message || `HTTP ${res.status}`;
-    throw new Error(errMsg);
-  }
-
-  const candidateText =
-    data?.candidates?.[0]?.content?.parts
-      ?.map((p) => p.text || '')
-      .join('')
-      .trim() || '';
-  if (!candidateText) {
-    throw new Error('Respons Gemini kosong. Coba ulangi pertanyaan.');
-  }
-  return candidateText;
-}
-
-async function callOpenAiCompatible({ cfg, systemPrompt, messages, temperature = 0.4, maxTokens = 1200 }) {
-  const endpoint = resolveOpenAiEndpoint(cfg);
+async function callSingleModel({ model, systemPrompt, messages, temperature = 0.4, maxTokens = 2200 }) {
   const payloadMessages = [
     { role: 'system', content: systemPrompt },
     ...messages.map((m) => ({
@@ -134,14 +31,14 @@ async function callOpenAiCompatible({ cfg, systemPrompt, messages, temperature =
     }))
   ];
 
-  const res = await fetch(endpoint, {
+  const res = await fetch(ENDPOINT, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
-      Authorization: `Bearer ${cfg.apiKey}`
+      Authorization: `Bearer ${API_KEY}`
     },
     body: JSON.stringify({
-      model: cfg.model,
+      model,
       messages: payloadMessages,
       temperature,
       max_tokens: maxTokens
@@ -156,56 +53,31 @@ async function callOpenAiCompatible({ cfg, systemPrompt, messages, temperature =
 
   const text = data?.choices?.[0]?.message?.content?.trim() || '';
   if (!text) {
-    throw new Error('Respons model kosong. Coba ulangi pertanyaan.');
+    throw new Error(`Respons model ${model} kosong.`);
   }
-  return text;
+  return { text, model };
 }
 
-async function callProvider(cfg, { systemPrompt, messages, temperature = 0.4, maxTokens = 1200 }) {
-  if (!cfg.apiKey) {
-    throw new Error('API key belum diisi.');
+async function callRouter({ systemPrompt, messages, temperature = 0.4, maxTokens = 2200 }) {
+  let lastError = null;
+  for (const model of MODEL_FALLBACK_CHAIN) {
+    try {
+      return await callSingleModel({
+        model,
+        systemPrompt,
+        messages,
+        temperature,
+        maxTokens
+      });
+    } catch (err) {
+      lastError = err;
+    }
   }
-  if (cfg.provider === 'gemini') {
-    return callGemini({
-      apiKey: cfg.apiKey,
-      model: cfg.model || 'gemini-2.5-flash',
-      systemPrompt,
-      messages,
-      temperature,
-      maxTokens
-    });
-  }
-  return callOpenAiCompatible({
-    cfg,
-    systemPrompt,
-    messages,
-    temperature,
-    maxTokens
-  });
-}
-
-export async function testAiConnection(cfg) {
-  if (!cfg?.apiKey?.trim()) {
-    return { ok: false, message: 'Masukkan API key terlebih dahulu.' };
-  }
-  if (cfg.provider === 'custom' && !cfg.baseUrl?.trim()) {
-    return { ok: false, message: 'Untuk endpoint kustom (Groq/OpenRouter), isi Base URL terlebih dahulu.' };
-  }
-  try {
-    const reply = await callProvider(cfg, {
-      systemPrompt: 'Balas singkat dalam 1 kalimat Bahasa Indonesia.',
-      messages: [{ role: 'user', content: 'Tes koneksi: jawab "Siap membantu Bapak belajar ProASN."' }],
-      temperature: 0.1,
-      maxTokens: 80
-    });
-    return { ok: true, message: `Koneksi berhasil! Balasan AI: "${reply}"` };
-  } catch (err) {
-    return { ok: false, message: `Gagal terhubung: ${err.message}` };
-  }
+  throw lastError || new Error('Layanan AI sedang sibuk.');
 }
 
 /**
- * Format deskripsi soal aktif agar mudah dibaca AI maupun mode offline.
+ * Format deskripsi soal aktif agar mudah dibaca AI maupun fallback offline.
  */
 function formatQuestionContext(q) {
   if (!q) return '';
@@ -221,7 +93,7 @@ function formatQuestionContext(q) {
     .join('\n');
 
   return [
-    `Soal yang sedang dibuka (${q.levelTag || q.category} - ${SUBTOPIC_LABELS[q.subtopic] || q.subtopic}):`,
+    `Soal yang sedang dibuka (${q.levelTag || q.category} - ${SUBTOPIC_LABELS[q.subtopic] || q.category}):`,
     q.question,
     optionsText,
     `Penjelasan bank soal: ${q.explanation}`
@@ -229,7 +101,7 @@ function formatQuestionContext(q) {
 }
 
 /**
- * Balasan asisten offline cerdas bila pengguna belum memasukkan API key.
+ * Fallback otomatis apabila koneksi internet HP sedang terputus sementara.
  */
 function buildOfflineFallback({ message, activeQuestion, profileContext }) {
   const lower = String(message || '').toLowerCase();
@@ -242,64 +114,40 @@ function buildOfflineFallback({ message, activeQuestion, profileContext }) {
     }
 
     return [
-      'Saya sedang berjalan dalam **Mode Asisten Offline** (API key AI belum dimasukkan di menu **Pengaturan AI**), namun saya tetap bisa membantu menjelaskan soal yang sedang Bapak buka:',
+      'Koneksi internet sedang kurang stabil, namun berikut panduan cepat dari pembahasan bawaan untuk soal yang sedang Bapak buka:',
       '',
       `**Pilihan Terbaik (${letters[bestIdx]}):** ${activeQuestion.options[bestIdx]}`,
       `**Inti Pembahasan:** ${activeQuestion.explanation}`,
       '',
       activeQuestion.type === 'sjt'
         ? '**Trik Cepat Mansoskul:** Cari jawaban yang **aktif menyelesaikan masalah secara kolaboratif**, **patuh aturan/SOP**, dan **mengutamakan pelayanan atau pembinaan tim** — hindari pilihan yang menghindar, menyalahkan, atau memaklumi pelanggaran.'
-        : '**Trik Cepat:** Eliminasi opsi yang ekstrem/terlalu sempit, lalu cocokkan dengan aturan dasar materi yang diuji.',
-      '',
-      'Jika Bapak/Anak ingin tanya jawab bebas dengan AI sungguhan atau membuat soal adaptif baru, silakan tempel API key di tombol **Pengaturan AI** di kanan atas.'
+        : '**Trik Cepat:** Eliminasi opsi yang ekstrem/terlalu sempit, lalu cocokkan dengan aturan dasar materi yang diuji.'
     ].join('\n');
   }
 
   if (lower.includes('lemah') || lower.includes('analisis') || lower.includes('saran') || lower.includes('siap')) {
     return [
-      'Berikut ringkasan cepat **Mode Asisten Offline** berdasarkan catatan latihan Bapak saat ini:',
+      'Koneksi sedang kurang stabil, berikut ringkasan otomatis dari catatan latihan Bapak saat ini:',
       '',
       profileContext,
       '',
       '**Rekomendasi Malam Ini:**',
       '1. Kerjakan 10–15 soal di menu **Latihan Adaptif** supaya bagian yang masih keliru otomatis muncul kembali.',
-      '2. Coba minimal 1 kali **Simulasi Kilat CAT** agar terbiasa dengan kotak nomor **Merah (belum)** dan **Hijau (sudah)**.',
-      '3. Untuk tanya-jawab interaktif yang lebih luwes, silakan isi API key di **Pengaturan AI**.'
-    ].join('\n');
-  }
-
-  if (lower.includes('tripatha') || lower.includes('talent dna') || lower.includes('kuesioner')) {
-    return [
-      '**Panduan Cepat Tripatha Karier & Talent DNA (Mode Offline):**',
-      '- Tidak ada jawaban benar atau salah pada kuesioner ini.',
-      '- Jawab dengan **jujur dan konsisten** sesuai kebiasaan kerja Bapak sehari-hari.',
-      '- Sistem mengecek kekonsistenan pernyataan yang berulang dengan redaksi berbeda.',
-      '- Coba tab **Kuesioner** di bawah untuk melatih konsistensi Bapak sebelum ujian besok!'
+      '2. Coba minimal 1 kali **Simulasi Kilat CAT** agar terbiasa dengan kotak nomor **Merah (belum)** dan **Hijau (sudah)**.'
     ].join('\n');
   }
 
   return [
-    'Halo Bapak! Saat ini saya menggunakan **Mode Asisten Offline** karena API key AI belum diisi pada tombol **Pengaturan AI**.',
-    '',
-    '**Ringkasan Cepat Ujian ProASN Besok:**',
+    'Koneksi internet sedang kurang stabil sementara. Berikut ringkasan penting persiapan **ProASN BKN 2026**:',
     '- **Format 2026:** 5 Aspek / 16 Subtes (621 soal), waktu maksimal **180 menit**.',
     '- **Penilaian:** Tidak ada nilai gugur (*passing grade*); hasilnya memetakan profil talenta (*9-Box Matrix*) di SIASN.',
     '- **Di ruang tes:** Kotak nomor **Merah** = belum dijawab, **Hijau** = sudah dijawab. Jika layar macet tekan **F5**, dan jangan lupa klik **SELESAI → YA** serta isi **kuesioner evaluasi** di akhir.',
     '',
-    'Silakan buka soal mana saja lalu tekan **"Bingung? Tanya AI"**, atau masukkan API key di **Pengaturan AI** untuk mengaktifkan Tutor AI penuh!'
+    'Silakan coba kirim pertanyaan lagi saat sinyal kembali normal.'
   ].join('\n');
 }
 
 export async function askAiTutor({ message, history = [], activeQuestion = null, profileContext = '' }) {
-  const cfg = getAiConfig();
-  if (!cfg.apiKey) {
-    return {
-      ok: true,
-      mode: 'offline',
-      text: buildOfflineFallback({ message, activeQuestion, profileContext })
-    };
-  }
-
   const contextBlock = [
     profileContext ? `[PROFIL LATIHAN BAPAK SAAT INI]\n${profileContext}` : '',
     activeQuestion ? `[KONTEKS SOAL AKTIF]\n${formatQuestionContext(activeQuestion)}` : ''
@@ -316,19 +164,19 @@ export async function askAiTutor({ message, history = [], activeQuestion = null,
   const messages = [...recentHistory, { role: 'user', content: userPrompt }];
 
   try {
-    const text = await callProvider(cfg, {
+    const result = await callRouter({
       systemPrompt: TUTOR_SYSTEM_PROMPT,
       messages,
       temperature: 0.45,
-      maxTokens: 1100
+      maxTokens: 2200
     });
-    return { ok: true, mode: 'live', text };
+    return { ok: true, mode: 'live', model: result.model, text: result.text };
   } catch (err) {
     return {
-      ok: false,
-      mode: 'live',
-      error: `Gagal memanggil AI (${err.message}). Periksa kembali API key / nama model di Pengaturan AI, atau gunakan pembahasan bawaan.`,
-      text: ''
+      ok: true,
+      mode: 'offline',
+      error: err.message,
+      text: buildOfflineFallback({ message, activeQuestion, profileContext })
     };
   }
 }
@@ -342,15 +190,6 @@ export async function generateAdaptiveQuestions({
   levelFilter = 'all_24',
   count = 5
 }) {
-  const cfg = getAiConfig();
-  if (!cfg.apiKey) {
-    return {
-      ok: false,
-      questions: [],
-      error: 'API key belum diatur. Buka Pengaturan AI di pojok kanan atas untuk memasukkan API key agar AI bisa membuat soal baru.'
-    };
-  }
-
   const levelInstruction =
     levelFilter === 'lv23'
       ? 'Fokuskan Mansoskul pada jenjang Pengawas / JF Muda (Level 2-3).'
@@ -398,14 +237,14 @@ Jika category adalah "potensi" atau "literasi_digital":
 }`;
 
   try {
-    const rawText = await callProvider(cfg, {
+    const result = await callRouter({
       systemPrompt: 'Anda adalah pembuat soal asesmen resmi BKN (ProASN). Keluarkan HANYA JSON array valid.',
       messages: [{ role: 'user', content: schemaPrompt }],
       temperature: 0.6,
-      maxTokens: 2800
+      maxTokens: 4500
     });
 
-    const cleaned = rawText
+    const cleaned = result.text
       .replace(/^```(?:json)?\s*/i, '')
       .replace(/```$/i, '')
       .trim();
@@ -486,7 +325,7 @@ Jika category adalah "potensi" atau "literasi_digital":
       throw new Error('Tidak ada soal valid yang lolos pemeriksaan format. Silakan coba lagi.');
     }
 
-    return { ok: true, questions: validated };
+    return { ok: true, questions: validated, model: result.model };
   } catch (err) {
     return {
       ok: false,

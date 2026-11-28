@@ -12,7 +12,7 @@ Aplikasi web statis ramah layar HP dan orang tua untuk membantu persiapan **Ujia
   - 15 butir **Kuesioner Tripatha Karier & Talent DNA** dengan penghitung konsistensi jawaban
 - **Pembelajaran Adaptif (`localStorage`)**: Melacak kekuatan/kelemahan tiap subtopik secara otomatis, memprioritaskan soal yang pernah keliru atau nilainya rendah, serta menampilkan perkiraan kesiapan & posisi *9-Box Talent Matrix*.
 - **Simulasi Mini CAT ProASN**: Timer hitung mundur, panel navigasi nomor soal otentik (**Merah** = belum dijawab, **Hijau** = sudah dijawab), konfirmasi selesai, survei kepuasan layanan mini, dan laporan pembahasan lengkap.
-- **Tutor AI & Generator Soal Adaptif (BYOK)**: Mendukung Gemini, OpenAI, maupun endpoint kompatibel OpenAI (Groq/OpenRouter) dengan API key tersimpan lokal di browser perangkat pengguna (`localStorage`), plus mode asisten offline otomatis jika API key belum diisi.
+- **Tutor AI & Generator Soal Adaptif Bawaan**: Langsung siap pakai tanpa menu pengaturan tambahan, membantu menjelaskan soal yang membingungkan secara sederhana dan membuat soal adaptif baru sesuai kelemahan pengguna (dengan fallback offline otomatis bila koneksi internet terganggu).
 - **Desain Ramah Orang Tua**: Pengatur ukuran huruf (`A-` / `A+`), tombol sentuh besar, kontras tinggi, dan jalur relatif untuk GitHub Pages.
 
 ## Menjalankan Secara Lokal
@@ -25,6 +25,6 @@ python -m http.server 8080
 
 Lalu buka `http://localhost:8080` di browser.
 
-## Catatan Keamanan API Key
+## Catatan Penggunaan
 
-Aplikasi ini **tidak menyimpan API key apa pun di dalam kode sumber**. API key yang dimasukkan pada menu **Pengaturan AI** disimpan hanya di `localStorage` perangkat masing-masing pengguna.
+Aplikasi berjalan sepenuhnya secara statis di browser tanpa memerlukan proses *build* maupun instalasi tambahan di perangkat seluler.

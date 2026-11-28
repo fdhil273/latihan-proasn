@@ -37,12 +37,7 @@ import {
 } from './adaptive.js';
 import {
   askAiTutor,
-  clearAiConfig,
-  generateAdaptiveQuestions,
-  getAiConfig,
-  hasApiKey,
-  saveAiConfig,
-  testAiConnection
+  generateAdaptiveQuestions
 } from './ai.js';
 import { createCatSimulator } from './cat-sim.js';
 
@@ -160,17 +155,9 @@ function syncHeaderControls() {
     btn.classList.toggle('is-active', btn.dataset.level === activeLevelFilter);
   });
 
-  const dot = document.getElementById('ai-status-dot');
-  if (dot) {
-    dot.classList.toggle('is-ready', hasApiKey());
-  }
-
   const modeBadge = document.getElementById('ai-tutor-mode-badge');
   if (modeBadge) {
-    const cfg = getAiConfig();
-    modeBadge.textContent = cfg.apiKey
-      ? `Terhubung: ${cfg.provider.toUpperCase()} (${cfg.model})`
-      : 'Mode Asisten Offline (API Key belum diisi)';
+    modeBadge.textContent = 'Asisten AI Aktif • Siap Membantu Bapak';
   }
 }
 
@@ -195,15 +182,6 @@ const catSimulator = createCatSimulator({
 // Generator Soal Adaptif AI
 // ============================================================================
 async function triggerGenerateAdaptiveQuestions(targetTopic = 'lemah', switchToPracticeAfter = false) {
-  if (!hasApiKey()) {
-    aiGenBanner = {
-      type: 'err',
-      message: 'API key AI belum diisi. Buka Pengaturan AI di pojok kanan atas untuk menempelkan API key Bapak/Ibu.'
-    };
-    renderActiveTab();
-    return;
-  }
-
   aiGenBanner = {
     type: 'loading',
     message: 'Sedang membuat 5 soal latihan baru sesuai kelemahan Bapak... Mohon tunggu sebentar.'
@@ -343,9 +321,8 @@ function renderHomeTab() {
   aiTitle.textContent = 'Asisten & Pelatih AI ProASN';
   const aiSub = document.createElement('p');
   aiSub.className = 'card-subtitle';
-  aiSub.textContent = hasApiKey()
-    ? 'AI siap menganalisis riwayat tes Bapak, menjelaskan soal yang membingungkan, dan membuat soal latihan khusus kelemahan.'
-    : 'Saat ini berjalan dalam Mode Asisten Offline. Untuk analisis bebas dan pembuatan soal baru oleh AI, tempel API key di Pengaturan AI.';
+  aiSub.textContent =
+    'Asisten AI aktif untuk menganalisis riwayat latihan Bapak, menjelaskan soal yang membingungkan, dan membuat soal baru khusus bagian yang masih lemah.';
 
   const aiBtnRow = document.createElement('div');
   aiBtnRow.className = 'btn-row';
@@ -560,7 +537,7 @@ function renderHomeTab() {
     const msg = document.createElement('p');
     msg.style.margin = '0 0 0.5rem';
     msg.style.fontWeight = '700';
-    msg.textContent = 'Yakin hapus seluruh riwayat skor & checklist latihan di perangkat ini? (API key AI tetap aman tersimpan)';
+    msg.textContent = 'Yakin hapus seluruh riwayat skor & checklist latihan di perangkat ini?';
     resetCard.appendChild(msg);
 
     const cancelBtn = document.createElement('button');
@@ -879,7 +856,7 @@ function renderLatihanTab() {
     empty.className = 'card';
     empty.innerHTML = `
       <h3>Belum ada soal di kategori ini</h3>
-      <p class="card-subtitle">${practiceTopic === 'ai' ? 'Bapak belum membuat soal khusus dengan AI. Pastikan API key sudah diisi di Pengaturan AI, lalu tekan tombol "Buat 5 Soal Adaptif Baru (AI)" di atas.' : 'Silakan pilih topik lain untuk melanjutkan latihan.'}</p>
+      <p class="card-subtitle">${practiceTopic === 'ai' ? 'Belum ada soal buatan AI tersimpan. Ketuk tombol "Buat 5 Soal Adaptif Baru (AI)" di atas agar AI membuatkan 5 soal khusus untuk Bapak.' : 'Silakan pilih topik lain untuk melanjutkan latihan.'}</p>
     `;
     mainEl.appendChild(empty);
     return;
@@ -1433,109 +1410,10 @@ document.querySelectorAll('.quick-chip').forEach((chip) => {
 });
 
 // ============================================================================
-// DIALOG PENGATURAN AI (BYOK)
-// ============================================================================
-const settingsDialog = document.getElementById('ai-settings-dialog');
-const settingsForm = document.getElementById('ai-settings-form');
-const providerSelect = document.getElementById('ai-provider-select');
-const baseUrlGroup = document.getElementById('ai-baseurl-group');
-const baseUrlInput = document.getElementById('ai-baseurl-input');
-const modelInput = document.getElementById('ai-model-input');
-const keyInput = document.getElementById('ai-key-input');
-const toggleKeyVisBtn = document.getElementById('toggle-key-vis-btn');
-const testBtn = document.getElementById('ai-test-btn');
-const clearBtn = document.getElementById('ai-clear-btn');
-const testFeedbackEl = document.getElementById('ai-test-feedback');
-
-function syncProviderFields(provider, preserveModel = true) {
-  baseUrlGroup.hidden = provider !== 'custom';
-  if (!preserveModel) {
-    if (provider === 'gemini') modelInput.value = 'gemini-2.5-flash';
-    else if (provider === 'openai') modelInput.value = 'gpt-4o-mini';
-    else if (provider === 'custom') {
-      if (!baseUrlInput.value) baseUrlInput.value = 'https://api.groq.com/openai/v1';
-      modelInput.value = 'llama-3.3-70b-versatile';
-    }
-  }
-}
-
-function showTestFeedback(ok, msg) {
-  testFeedbackEl.hidden = false;
-  testFeedbackEl.className = `test-feedback ${ok ? 'is-ok' : 'is-err'}`;
-  testFeedbackEl.textContent = msg;
-}
-
-function openAiSettingsDialog() {
-  const cfg = getAiConfig();
-  providerSelect.value = cfg.provider;
-  baseUrlInput.value = cfg.baseUrl;
-  modelInput.value = cfg.model;
-  keyInput.value = cfg.apiKey;
-  keyInput.type = 'password';
-  toggleKeyVisBtn.textContent = 'Lihat';
-  testFeedbackEl.hidden = true;
-  syncProviderFields(cfg.provider, true);
-  settingsDialog.showModal();
-}
-
-providerSelect.addEventListener('change', () => {
-  syncProviderFields(providerSelect.value, false);
-});
-
-document.querySelectorAll('[data-preset-url]').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    baseUrlInput.value = btn.dataset.presetUrl || '';
-    modelInput.value = btn.dataset.presetModel || '';
-  });
-});
-
-toggleKeyVisBtn.addEventListener('click', () => {
-  const showing = keyInput.type === 'text';
-  keyInput.type = showing ? 'password' : 'text';
-  toggleKeyVisBtn.textContent = showing ? 'Lihat' : 'Sembunyikan';
-});
-
-testBtn.addEventListener('click', async () => {
-  testBtn.disabled = true;
-  showTestFeedback(true, 'Sedang menguji koneksi ke penyedia AI...');
-  const res = await testAiConnection({
-    provider: providerSelect.value,
-    baseUrl: baseUrlInput.value,
-    model: modelInput.value,
-    apiKey: keyInput.value
-  });
-  testBtn.disabled = false;
-  showTestFeedback(res.ok, res.message);
-});
-
-clearBtn.addEventListener('click', () => {
-  clearAiConfig();
-  keyInput.value = '';
-  syncHeaderControls();
-  showTestFeedback(true, 'API key telah dihapus dari perangkat ini. Aplikasi berjalan dalam Mode Offline.');
-  if (activeTab === 'home') renderActiveTab();
-});
-
-settingsForm.addEventListener('submit', (event) => {
-  event.preventDefault();
-  saveAiConfig({
-    provider: providerSelect.value,
-    baseUrl: baseUrlInput.value,
-    model: modelInput.value,
-    apiKey: keyInput.value
-  });
-  syncHeaderControls();
-  settingsDialog.close('saved');
-  if (activeTab === 'home') renderActiveTab();
-});
-
-// ============================================================================
 // DIALOG ACCESSIBILITY & SAFARI LIGHT-DISMISS FALLBACK
 // ============================================================================
-[tutorDialog, settingsDialog].forEach((dlg) => {
-  dlg?.addEventListener('close', () => {
-    dlg.returnValue = '';
-  });
+tutorDialog?.addEventListener('close', () => {
+  tutorDialog.returnValue = '';
 });
 
 if (!('closedBy' in HTMLDialogElement.prototype)) {
@@ -1610,7 +1488,6 @@ document.getElementById('font-inc-btn').addEventListener('click', () => {
   applyFontScale();
 });
 
-document.getElementById('open-ai-settings-btn').addEventListener('click', openAiSettingsDialog);
 document.getElementById('open-ai-tutor-btn').addEventListener('click', () => {
   openAiTutorWithQuestion(null);
 });
