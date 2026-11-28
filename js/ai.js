@@ -1,28 +1,46 @@
 /**
  * Klien AI Bawaan (Zero-Config untuk Perangkat Bapak) + Fallback Offline Otomatis
- * Terhubung ke gateway AI bawaan dengan rantai fallback model cepat Bahasa Indonesia.
+ * Menggunakan 7 model cepat dengan rantai fallback otomatis pada gateway Griphub Router.
  */
 
 import { SUBTOPIC_LABELS } from './data/questions.js';
 
 const ENDPOINT = 'https://griphubrouter.web.id/v1/chat/completions';
 const API_KEY = 'sk-f7c1cf87505b4556-e5kyg7-475c5a6e';
-const MODEL_FALLBACK_CHAIN = ['gemini-3.8-flash', 'gpt-6-luna', 'claude-haiku-5.5'];
+const MODEL_FALLBACK_CHAIN = [
+  'deepseek-v4.1-flash',
+  'gpt-6-luna',
+  'glm-5.3-flash',
+  'qwen-3.8-flash',
+  'mimo-v2.6-flash',
+  'gpt-5.6-luna',
+  'deepseek-v4-flash'
+];
 
 export function isAiReady() {
   return true;
 }
 
-const TUTOR_SYSTEM_PROMPT = `Anda adalah "Asisten Belajar ProASN", pendamping belajar khusus untuk seorang ASN senior (sapa dengan ramah dan hormat menggunakan "Bapak") yang besok akan mengikuti Ujian Profiling ASN (ProASN) BKN 2026 untuk jenjang Pengawas (Level 2-3) dan Administrator (Level 3-4).
+const TUTOR_SYSTEM_PROMPT = `Anda adalah "Asisten Belajar ProASN", guru pendamping pribadi yang sabar dan hangat untuk seorang ASN senior (sapa dengan hormat menggunakan "Bapak") yang besok akan mengikuti Ujian Profiling ASN (ProASN) BKN 2026 jenjang Pengawas (Level 2-3) dan Administrator (Level 3-4).
 
-Pedoman Jawaban:
-1. Gunakan Bahasa Indonesia yang hangat, sopan, sabar, dan mudah dipahami orang tua.
-2. Buat jawaban ringkas, terstruktur dengan paragraf pendek atau poin bernomor, jangan bertele-tele.
-3. Selalu berlandaskan ketentuan resmi SE Kepala BKN No. 6 Tahun 2026 (5 aspek / 16 subtes, 621 soal, maks 180 menit, tanpa passing grade, pemetaan 9-Box Talent Pool) dan PermenPANRB No. 38 Tahun 2017 (8 Kompetensi Manajerial + 1 Sosial Kultural).
-4. Bila membahas soal Mansoskul SJT, jelaskan secara gamblang mengapa opsi skor 4 paling ideal dibanding pilihan lain yang tampak mirip.
-5. Bila diminta menyusun saran belajar, sesuaikan langsung dengan riwayat kekuatan dan kelemahan Bapak dari profil latihan.`;
+Aturan Gaya Penjelasan:
+1. Bahasa Indonesia yang tenang, sopan, sederhana, paragraf pendek, mudah dibaca orang tua di layar HP.
+2. KHUSUS SOAL MATEMATIKA / NUMERIK / DERET / HITUNGAN:
+   Selalu pecah jawaban dengan struktur ini agar Bapak tidak bingung:
+   - **Langkah 1 (Yang Diketahui):** tulis angka penting secara ringkas.
+   - **Langkah 2 (Pola atau Rumus Sederhana):** jelaskan aturannya dengan kata-kata biasa.
+   - **Langkah 3 (Hitung Pelan-pelan):** jabarkan hitungan satu per satu tanpa melompat.
+   - **Langkah 4 (Trik Cepat Tanpa Kalkulator):** beri 1 cara cek cepat atau pembulatan.
+3. KHUSUS SOAL LOGIKA / SILOGISME / ANALITIS:
+   Selalu uraikan:
+   - **Premis / Fakta:** pecah kalimat menjadi poin pendek.
+   - **Aturan Logika:** jelaskan hukum logikanya (misal: "Semua" tidak bisa dibalik jadi "Semua", Modus Tollens, atau garis urutan).
+   - **Kenapa Opsi Lain Jebakan:** jelaskan singkat mengapa pilihan pengecoh salah.
+4. KHUSUS MANSOSKUL (SJT) & LITERASI DIGITAL:
+   Landaskan pada SE Kepala BKN No. 6 Tahun 2026 dan PermenPANRB No. 38 Tahun 2017; jelaskan mengapa opsi skor 4 lebih baik daripada opsi skor 3/2/1.
+5. Jangan pernah menjawab terlalu panjang; padat, jernih, dan langsung membantu Bapak paham.`;
 
-async function callSingleModel({ model, systemPrompt, messages, temperature = 0.4, maxTokens = 2200 }) {
+async function callSingleModel({ model, systemPrompt, messages, temperature = 0.35, maxTokens = 2400 }) {
   const payloadMessages = [
     { role: 'system', content: systemPrompt },
     ...messages.map((m) => ({
@@ -31,7 +49,7 @@ async function callSingleModel({ model, systemPrompt, messages, temperature = 0.
     }))
   ];
 
-  const res = await fetch(ENDPOINT, {
+  const fetchOpts = {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -43,8 +61,13 @@ async function callSingleModel({ model, systemPrompt, messages, temperature = 0.
       temperature,
       max_tokens: maxTokens
     })
-  });
+  };
 
+  if (typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function') {
+    fetchOpts.signal = AbortSignal.timeout(18000);
+  }
+
+  const res = await fetch(ENDPOINT, fetchOpts);
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
     const errMsg = data?.error?.message || `HTTP ${res.status}`;
@@ -58,7 +81,7 @@ async function callSingleModel({ model, systemPrompt, messages, temperature = 0.
   return { text, model };
 }
 
-async function callRouter({ systemPrompt, messages, temperature = 0.4, maxTokens = 2200 }) {
+async function callRouter({ systemPrompt, messages, temperature = 0.35, maxTokens = 2400 }) {
   let lastError = null;
   for (const model of MODEL_FALLBACK_CHAIN) {
     try {
@@ -76,9 +99,6 @@ async function callRouter({ systemPrompt, messages, temperature = 0.4, maxTokens
   throw lastError || new Error('Layanan AI sedang sibuk.');
 }
 
-/**
- * Format deskripsi soal aktif agar mudah dibaca AI maupun fallback offline.
- */
 function formatQuestionContext(q) {
   if (!q) return '';
   const letters = ['A', 'B', 'C', 'D'];
@@ -100,10 +120,13 @@ function formatQuestionContext(q) {
   ].join('\n');
 }
 
-/**
- * Fallback otomatis apabila koneksi internet HP sedang terputus sementara.
- */
-function buildOfflineFallback({ message, activeQuestion, profileContext }) {
+function formatChapterContext(chapter) {
+  if (!chapter) return '';
+  const headings = (chapter.lessons || []).map((l) => `- ${l.heading}`).join('\n');
+  return `Bab materi yang sedang dibaca Bapak: ${chapter.title}\nRingkasan: ${chapter.intro}\nSub-materi:\n${headings}`;
+}
+
+function buildOfflineFallback({ message, activeQuestion, activeChapter, profileContext }) {
   const lower = String(message || '').toLowerCase();
   const letters = ['A', 'B', 'C', 'D'];
 
@@ -114,14 +137,24 @@ function buildOfflineFallback({ message, activeQuestion, profileContext }) {
     }
 
     return [
-      'Koneksi internet sedang kurang stabil, namun berikut panduan cepat dari pembahasan bawaan untuk soal yang sedang Bapak buka:',
+      'Koneksi internet sedang kurang stabil, namun berikut panduan langkah-demi-langkah dari catatan bawaan:',
       '',
       `**Pilihan Terbaik (${letters[bestIdx]}):** ${activeQuestion.options[bestIdx]}`,
-      `**Inti Pembahasan:** ${activeQuestion.explanation}`,
+      `**Penjelasan:** ${activeQuestion.explanation}`,
       '',
       activeQuestion.type === 'sjt'
-        ? '**Trik Cepat Mansoskul:** Cari jawaban yang **aktif menyelesaikan masalah secara kolaboratif**, **patuh aturan/SOP**, dan **mengutamakan pelayanan atau pembinaan tim** — hindari pilihan yang menghindar, menyalahkan, atau memaklumi pelanggaran.'
-        : '**Trik Cepat:** Eliminasi opsi yang ekstrem/terlalu sempit, lalu cocokkan dengan aturan dasar materi yang diuji.'
+        ? '**Trik Cepat:** Pilih tindakan yang **proaktif berkolaborasi**, **patuh aturan/SOP**, dan **membina tim/melayani warga secara adil**.'
+        : '**Trik Cepat:** Baca dulu apa yang ditanyakan, pecah satu langkah pada satu waktu, lalu coret opsi yang jelas tidak masuk akal.'
+    ].join('\n');
+  }
+
+  if (activeChapter) {
+    return [
+      `Koneksi sedang kurang stabil. Bapak sedang membaca **${activeChapter.title}**.`,
+      '',
+      activeChapter.intro,
+      '',
+      'Silakan ikuti kotak **Rumus / Aturan Kunci** dan **Contoh Soal Langkah demi Langkah** di halaman materi tersebut, lalu tekan tombol **Latihan Soal Bab Ini**.'
     ].join('\n');
   }
 
@@ -131,25 +164,32 @@ function buildOfflineFallback({ message, activeQuestion, profileContext }) {
       '',
       profileContext,
       '',
-      '**Rekomendasi Malam Ini:**',
-      '1. Kerjakan 10–15 soal di menu **Latihan Adaptif** supaya bagian yang masih keliru otomatis muncul kembali.',
-      '2. Coba minimal 1 kali **Simulasi Kilat CAT** agar terbiasa dengan kotak nomor **Merah (belum)** dan **Hijau (sudah)**.'
+      '**Alur Belajar Paling Efektif Malam Ini:**',
+      '1. Baca **Bab 1 (Logika)** dan **Bab 2 (Matematika)** di tab **Materi**.',
+      '2. Kerjakan latihan di filter **Fokus Logika & Matematika** pada tab **Latihan**.',
+      '3. Tutup dengan 1 kali **Simulasi Kilat CAT** agar terbiasa kotak Merah/Hijau.'
     ].join('\n');
   }
 
   return [
-    'Koneksi internet sedang kurang stabil sementara. Berikut ringkasan penting persiapan **ProASN BKN 2026**:',
-    '- **Format 2026:** 5 Aspek / 16 Subtes (621 soal), waktu maksimal **180 menit**.',
-    '- **Penilaian:** Tidak ada nilai gugur (*passing grade*); hasilnya memetakan profil talenta (*9-Box Matrix*) di SIASN.',
-    '- **Di ruang tes:** Kotak nomor **Merah** = belum dijawab, **Hijau** = sudah dijawab. Jika layar macet tekan **F5**, dan jangan lupa klik **SELESAI → YA** serta isi **kuesioner evaluasi** di akhir.',
-    '',
-    'Silakan coba kirim pertanyaan lagi saat sinyal kembali normal.'
+    'Koneksi internet sedang kurang stabil sementara. Ikuti alur 4 langkah sederhana:',
+    '- **Langkah 1 (Materi):** Pahami aturan Logika, Deret/Persen Matematika, dan kunci skor 4 Mansoskul.',
+    '- **Langkah 2 (Latihan):** Kerjakan soal sambil membaca pembahasan langkah demi langkah.',
+    '- **Langkah 3 (Simulasi):** Coba 15 menit simulasi CAT Merah/Hijau.',
+    '- **Langkah 4 (Kuesioner):** Cek kesiapan kuesioner Tripatha/Talent DNA & checklist besok pagi.'
   ].join('\n');
 }
 
-export async function askAiTutor({ message, history = [], activeQuestion = null, profileContext = '' }) {
+export async function askAiTutor({
+  message,
+  history = [],
+  activeQuestion = null,
+  activeChapter = null,
+  profileContext = ''
+}) {
   const contextBlock = [
     profileContext ? `[PROFIL LATIHAN BAPAK SAAT INI]\n${profileContext}` : '',
+    activeChapter ? `[KONTEKS BAB MATERI]\n${formatChapterContext(activeChapter)}` : '',
     activeQuestion ? `[KONTEKS SOAL AKTIF]\n${formatQuestionContext(activeQuestion)}` : ''
   ]
     .filter(Boolean)
@@ -160,15 +200,15 @@ export async function askAiTutor({ message, history = [], activeQuestion = null,
     content: h.content
   }));
 
-  const userPrompt = contextBlock ? `${contextBlock}\n\n[PERTANYAAN USER]\n${message}` : message;
+  const userPrompt = contextBlock ? `${contextBlock}\n\n[PERTANYAAN BAPAK]\n${message}` : message;
   const messages = [...recentHistory, { role: 'user', content: userPrompt }];
 
   try {
     const result = await callRouter({
       systemPrompt: TUTOR_SYSTEM_PROMPT,
       messages,
-      temperature: 0.45,
-      maxTokens: 2200
+      temperature: 0.35,
+      maxTokens: 2400
     });
     return { ok: true, mode: 'live', model: result.model, text: result.text };
   } catch (err) {
@@ -176,7 +216,7 @@ export async function askAiTutor({ message, history = [], activeQuestion = null,
       ok: true,
       mode: 'offline',
       error: err.message,
-      text: buildOfflineFallback({ message, activeQuestion, profileContext })
+      text: buildOfflineFallback({ message, activeQuestion, activeChapter, profileContext })
     };
   }
 }
@@ -198,9 +238,11 @@ export async function generateAdaptiveQuestions({
         : 'Campurkan skenario Pengawas (Level 2-3) dan Administrator (Level 3-4).';
 
   const topicInstruction =
-    targetTopic === 'lemah'
-      ? 'Prioritaskan aspek/subtopik terlemah sesuai profil latihan di bawah.'
-      : `Fokuskan seluruh ${count} soal pada topik: ${targetTopic}.`;
+    targetTopic === 'logika_math'
+      ? 'Fokuskan seluruh 5 soal pada Tes Potensi subtopik "verbal" (logika silogisme/analitis) dan "numerik" (deret angka, persentase anggaran, perbandingan kerja) dengan pembahasan langkah demi langkah yang sangat jelas.'
+      : targetTopic === 'lemah'
+        ? 'Prioritaskan aspek/subtopik terlemah sesuai profil latihan di bawah (jika belum ada data, prioritaskan Logika, Matematika Numerik, dan Mansoskul).'
+        : `Fokuskan seluruh ${count} soal pada topik: ${targetTopic}.`;
 
   const schemaPrompt = `Buatkan tepat ${count} soal latihan baru Ujian ProASN BKN 2026 dalam Bahasa Indonesia yang realistis, bermutu tinggi, dan ramah dibaca di layar HP.
 ${levelInstruction}
@@ -221,7 +263,7 @@ Jika category adalah "mansoskul_lv23" atau "mansoskul_lv34":
   "question": "Teks studi kasus birokrasi...",
   "options": ["Opsi A", "Opsi B", "Opsi C", "Opsi D"],
   "scores": [angka 1..4 yang berbeda untuk masing-masing opsi, acak posisinya jangan selalu indeks 0 yang bernilai 4],
-  "explanation": "Penjelasan mengapa opsi skor 4 terbaik..."
+  "explanation": "Penjelasan langkah demi langkah mengapa opsi skor 4 terbaik..."
 }
 
 Jika category adalah "potensi" atau "literasi_digital":
@@ -233,14 +275,14 @@ Jika category adalah "potensi" atau "literasi_digital":
   "question": "Teks pertanyaan...",
   "options": ["Opsi A", "Opsi B", "Opsi C", "Opsi D"],
   "correctIndex": 0..3,
-  "explanation": "Pembahasan singkat jelas..."
+  "explanation": "Pembahasan langkah demi langkah (Langkah 1, Langkah 2, Langkah 3) yang sangat mudah diikuti..."
 }`;
 
   try {
     const result = await callRouter({
       systemPrompt: 'Anda adalah pembuat soal asesmen resmi BKN (ProASN). Keluarkan HANYA JSON array valid.',
       messages: [{ role: 'user', content: schemaPrompt }],
-      temperature: 0.6,
+      temperature: 0.5,
       maxTokens: 4500
     });
 
@@ -266,7 +308,7 @@ Jika category adalah "potensi" atau "literasi_digital":
 
     parsed.forEach((item, idx) => {
       if (!item || typeof item !== 'object') return;
-      const category = validCategories.has(item.category) ? item.category : 'mansoskul_lv23';
+      const category = validCategories.has(item.category) ? item.category : 'potensi';
       const questionText = typeof item.question === 'string' ? item.question.trim() : '';
       const options = Array.isArray(item.options)
         ? item.options.map((o) => String(o || '').trim()).filter(Boolean)
@@ -308,7 +350,7 @@ Jika category adalah "potensi" atau "literasi_digital":
             typeof item.subtopic === 'string' && item.subtopic.trim()
               ? item.subtopic.trim()
               : category === 'potensi'
-                ? 'verbal'
+                ? 'numerik'
                 : 'aman',
           type: 'mcq',
           levelTag: 'Umum (Semua Jenjang)',

@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0f2942">
-  <meta name="description" content="Aplikasi belajar mandiri, latihan soal adaptif, simulasi CAT Merah-Hijau, dan asisten AI untuk persiapan Ujian Profiling ASN (ProASN) BKN 2026.">
-  <title>Latihan ProASN BKN 2026 — Persiapan Ujian Bapak</title>
+  <meta name="theme-color" content="#d3e4df">
+  <meta name="description" content="Ruang belajar tenang, modul materi Logika & Matematika, latihan adaptif, simulasi CAT Merah-Hijau, dan Asisten AI untuk Ujian ProASN BKN 2026.">
+  <title>Ruang ProASN 2026 — Belajar Tenang untuk Bapak</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -13,31 +13,22 @@
     <header class="top-header">
       <div class="header-inner">
         <div class="brand-block">
-          <div class="brand-badge" aria-hidden="true">ASN</div>
+          <div class="brand-badge" aria-hidden="true">🌲</div>
           <div>
-            <p class="brand-title">Latihan ProASN 2026</p>
-            <p class="brand-subtitle">Pengawas &amp; Administrator • SE BKN 6/2026</p>
+            <p class="brand-title">Ruang ProASN 2026</p>
+            <p class="brand-subtitle">Belajar Tenang &amp; Terarah • SE BKN 6/2026</p>
           </div>
         </div>
 
         <div class="header-actions toolbar">
           <div class="font-controls" role="group" aria-label="Pengatur ukuran huruf">
-            <button type="button" id="font-dec-btn" class="btn-chip" aria-label="Perkecil ukuran huruf">A-</button>
-            <button type="button" id="font-inc-btn" class="btn-chip" aria-label="Perbesar ukuran huruf">A+</button>
+            <button type="button" id="font-dec-btn" class="btn-pill-soft" aria-label="Perkecil ukuran huruf">A-</button>
+            <button type="button" id="font-inc-btn" class="btn-pill-soft" aria-label="Perbesar ukuran huruf">A+</button>
           </div>
-          <button type="button" id="open-ai-tutor-btn" class="btn-chip btn-ai-primary">
+          <button type="button" id="open-ai-tutor-btn" class="btn-pill-coral">
             <span aria-hidden="true">💬</span>
             <span>Tanya AI</span>
           </button>
-        </div>
-      </div>
-
-      <div class="level-bar" role="group" aria-label="Filter jenjang jabatan">
-        <span class="level-bar-label">Target Jenjang:</span>
-        <div class="level-pills">
-          <button type="button" class="level-pill" data-level="all_24">Gabungan Lv 2–4</button>
-          <button type="button" class="level-pill" data-level="lv23">Pengawas (Lv 2–3)</button>
-          <button type="button" class="level-pill" data-level="lv34">Administrator (Lv 3–4)</button>
         </div>
       </div>
     </header>
@@ -46,11 +37,11 @@
 
     <nav class="bottom-nav" aria-label="Menu utama aplikasi">
       <button type="button" class="nav-btn is-active" data-tab="home">
-        <span class="nav-icon" aria-hidden="true">🏠</span>
-        <span class="nav-text">Beranda</span>
+        <span class="nav-icon" aria-hidden="true">🧭</span>
+        <span class="nav-text">Alur</span>
       </button>
       <button type="button" class="nav-btn" data-tab="materi">
-        <span class="nav-icon" aria-hidden="true">📘</span>
+        <span class="nav-icon" aria-hidden="true">📖</span>
         <span class="nav-text">Materi</span>
       </button>
       <button type="button" class="nav-btn" data-tab="latihan">
@@ -62,7 +53,7 @@
         <span class="nav-text">Simulasi</span>
       </button>
       <button type="button" class="nav-btn" data-tab="kuesioner">
-        <span class="nav-icon" aria-hidden="true">🧭</span>
+        <span class="nav-icon" aria-hidden="true">🌿</span>
         <span class="nav-text">Kuesioner</span>
       </button>
     </nav>
@@ -85,10 +76,10 @@
     <div id="ai-chat-log" class="ai-chat-log" aria-live="polite"></div>
 
     <div class="ai-quick-chips" aria-label="Pertanyaan cepat">
-      <button type="button" class="quick-chip" data-prompt="Jelaskan soal atau materi ini dengan bahasa yang lebih sederhana.">Jelaskan lebih sederhana</button>
-      <button type="button" class="quick-chip" data-prompt="Kenapa pilihan terbaik mendapat skor tertinggi? Apa bedanya dengan opsi lain?">Kenapa ini skor tertinggi?</button>
-      <button type="button" class="quick-chip" data-prompt="Berikan trik cepat mengingat pola soal seperti ini saat ujian besok.">Kasih trik cepatnya</button>
-      <button type="button" class="quick-chip" data-prompt="Analisis hasil latihan saya sejauh ini dan sebutkan bagian mana yang paling perlu saya fokuskan malam ini.">Analisis kelemahan saya</button>
+      <button type="button" class="quick-chip" data-prompt="Jelaskan hitungan atau logikanya pelan-pelan langkah demi langkah.">Jelaskan step by step</button>
+      <button type="button" class="quick-chip" data-prompt="Apa trik cepat mengingat pola atau menghitungnya tanpa kalkulator?">Trik cepat tanpa kalkulator</button>
+      <button type="button" class="quick-chip" data-prompt="Buatkan 1 contoh soal lain yang polanya mirip beserta langkah penyelesaiannya.">Kasih 1 contoh mirip</button>
+      <button type="button" class="quick-chip" data-prompt="Analisis kelemahan latihan saya sejauh ini dan sebutkan urutan belajar terbaik malam ini.">Analisis kelemahan saya</button>
     </div>
 
     <form id="ai-chat-form" class="ai-chat-form">
@@ -97,7 +88,7 @@
         id="ai-chat-input"
         class="ai-chat-input"
         rows="2"
-        placeholder="Tulis pertanyaan Bapak di sini (misal: Kenapa opsi B lebih baik dari D?)..."
+        placeholder="Tulis pertanyaan Bapak di sini (misal: Kenapa langkah 2 dikali 24?)..."
         autofocus
       ></textarea>
       <button type="submit" id="ai-chat-submit" class="btn-primary">Kirim</button>

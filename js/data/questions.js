@@ -1,6 +1,6 @@
 /**
- * Bank Soal Latihan ProASN BKN 2026 (100 Butir Terkurasi)
- * - 30 soal Tes Potensi (10 Verbal, 10 Numerik, 5 Figural SVG, 5 Kepribadian)
+ * Bank Soal Latihan ProASN BKN 2026 (115 Butir Terkurasi)
+ * - 45 soal Tes Potensi (15 Verbal/Logika, 20 Numerik/Matematika, 5 Figural SVG, 5 Kepribadian)
  * - 15 soal Mansoskul Level 2-3 (Pengawas / JF Muda) - SJT skor 1-4
  * - 15 soal Mansoskul Level 3-4 (Administrator / JF Madya) - SJT skor 1-4
  * - 25 soal Literasi Digital (7 Cakap, 7 Aman, 5 Budaya, 6 Etika)
@@ -216,11 +216,91 @@ export const QUESTION_BANK = [
       'C - B - A - D'
     ],
     correctIndex: 1,
-    explanation: 'B tepat sebelum A (B → A), A lebih dulu dari C (B → A → C), dan D paling akhir (B → A → C → D).'
+    explanation: 'Langkah 1: "B tepat sebelum A" ditulis B → A.\nLangkah 2: "A lebih dulu dari C" membuat urutan menjadi B → A → C.\nLangkah 3: "D paling akhir" memberi urutan final B - A - C - D.'
+  },
+  {
+    id: 'pot_v11',
+    category: 'potensi',
+    subtopic: 'verbal',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Ingkaran (negasi) yang paling tepat dari pernyataan: "Semua peserta apel pagi mengenakan seragam batik lengkap" adalah...',
+    options: [
+      'Semua peserta apel pagi tidak mengenakan seragam batik lengkap',
+      'Ada atau sebagian peserta apel pagi yang tidak mengenakan seragam batik lengkap',
+      'Tidak ada peserta apel pagi yang mengenakan seragam batik lengkap',
+      'Sebagian peserta apel pagi mengenakan seragam batik lengkap'
+    ],
+    correctIndex: 1,
+    explanation: 'Aturan Logika Ingkaran: Lawan dari kata "Semua" bukanlah "Semua tidak", melainkan cukup "Ada/Sebagian yang tidak". Jadi cukup ada satu atau sebagian peserta saja yang tidak memakai batik lengkap, pernyataan "Semua" sudah terbantahkan.'
+  },
+  {
+    id: 'pot_v12',
+    category: 'potensi',
+    subtopic: 'verbal',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Jika berkas pengajuan lengkap, maka surat izin terbit hari ini. Jika surat izin terbit hari ini, maka pemohon menerima notifikasi SMS. Kenyataannya, pemohon belum menerima notifikasi SMS. Simpulan yang paling sah adalah...',
+    options: [
+      'Berkas pengajuan sudah lengkap tetapi SMS gangguan',
+      'Berkas pengajuan belum lengkap',
+      'Surat izin sudah terbit hari ini namun lupa dikirim',
+      'Pemohon salah mencantumkan nomor telepon'
+    ],
+    correctIndex: 1,
+    explanation: 'Langkah 1 (Modus Tollens tahap akhir): Belum menerima SMS ⇒ surat izin BELUM terbit hari ini.\nLangkah 2 (Modus Tollens tahap awal): Surat izin belum terbit hari ini ⇒ berkas pengajuan BELUM lengkap.'
+  },
+  {
+    id: 'pot_v13',
+    category: 'potensi',
+    subtopic: 'verbal',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Semua pegawai yang bertugas di loket pelayanan mendapat pelatihan komunikasi publik. Sebagian pegawai Seksi Umum bertugas di loket pelayanan. Simpulan yang tepat adalah...',
+    options: [
+      'Semua pegawai Seksi Umum mendapat pelatihan komunikasi publik',
+      'Sebagian pegawai Seksi Umum mendapat pelatihan komunikasi publik',
+      'Semua peserta pelatihan komunikasi publik berasal dari Seksi Umum',
+      'Pegawai Seksi Umum yang tidak di loket pasti sudah mendapat pelatihan'
+    ],
+    correctIndex: 1,
+    explanation: 'Premis 1 memakai kata "Semua" (loket → pelatihan), Premis 2 memakai kata "Sebagian" (Seksi Umum → loket). Aturan silogisme: "Semua + Sebagian" menghasilkan kesimpulan "Sebagian pegawai Seksi Umum mendapat pelatihan komunikasi publik".'
+  },
+  {
+    id: 'pot_v14',
+    category: 'potensi',
+    subtopic: 'verbal',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Lima laporan dievaluasi berurutan: Laporan Q selesai sebelum P, tetapi setelah S. Laporan R selesai tepat setelah T, dan T adalah laporan paling pertama selesai. Laporan manakah yang selesai pada urutan ketiga?',
+    options: [
+      'Laporan Q',
+      'Laporan R',
+      'Laporan S',
+      'Laporan P'
+    ],
+    correctIndex: 2,
+    explanation: 'Langkah 1: T paling pertama (urutan 1), R tepat setelah T (urutan 2) → T - R.\nLangkah 2: Q sebelum P tetapi setelah S berarti urutan ketiganya adalah S - Q - P.\nLangkah 3: Gabungkan menjadi T (1) - R (2) - S (3) - Q (4) - P (5). Jadi urutan ketiga adalah Laporan S.'
+  },
+  {
+    id: 'pot_v15',
+    category: 'potensi',
+    subtopic: 'verbal',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Pilih pasangan kata yang paling sepadan hubungannya: KREDIBILITAS : KEPERCAYAAN = LATIHAN : ...',
+    options: [
+      'Ruangan',
+      'Kemahiran',
+      'Buku',
+      'Jam kerja'
+    ],
+    correctIndex: 1,
+    explanation: 'Teknik Jembatan Kalimat: "Kredibilitas menumbuhkan/menghasilkan Kepercayaan", maka "Latihan menumbuhkan/menghasilkan Kemahiran".'
   },
 
   // =========================================================================
-  // 2. TES POTENSI — NUMERIK (10 Soal)
+  // 2. TES POTENSI — NUMERIK & MATEMATIKA PRAKTIS (20 Soal)
   // =========================================================================
   {
     id: 'pot_n1',
@@ -330,7 +410,117 @@ export const QUESTION_BANK = [
     question: 'Dari 4 kali evaluasi triwulan, rata-rata nilai capaian kinerja tim adalah 86. Tiga triwulan pertama memperoleh nilai 82, 85, dan 89. Berapa nilai triwulan keempat?',
     options: ['86', '87', '88', '90'],
     correctIndex: 2,
-    explanation: 'Total nilai 4 triwulan = 4 × 86 = 344. Jumlah tiga triwulan pertama = 82 + 85 + 89 = 256. Nilai triwulan keempat = 344 - 256 = 88.'
+    explanation: 'Langkah 1: Total nilai 4 triwulan = 4 × 86 = 344.\nLangkah 2: Jumlah tiga triwulan pertama = 82 + 85 + 89 = 256.\nLangkah 3: Nilai triwulan keempat = 344 - 256 = 88.'
+  },
+  {
+    id: 'pot_n11',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Tentukan angka berikutnya pada deret Fibonacci berikut: 3, 5, 8, 13, 21, ...',
+    options: ['29', '32', '34', '36'],
+    correctIndex: 2,
+    explanation: 'Langkah 1: Cek pola penjumlahan dua angka sebelumnya: 3 + 5 = 8, 5 + 8 = 13, 8 + 13 = 21.\nLangkah 2: Angka berikutnya = 13 + 21 = 34.'
+  },
+  {
+    id: 'pot_n12',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Tentukan angka berikutnya pada deret loncat berikut: 100, 10, 90, 20, 80, 30, ...',
+    options: ['40', '60', '70', '90'],
+    correctIndex: 2,
+    explanation: 'Langkah 1: Angka naik-turun menandakan deret loncat 1 suku.\nLangkah 2: Posisi ganjil (1, 3, 5, 7): 100, 90, 80, ... (selalu -10).\nLangkah 3: Posisi genap (2, 4, 6): 10, 20, 30 (+10).\nLangkah 4: Titik tanya di posisi ke-7 (ganjil) = 80 - 10 = 70.'
+  },
+  {
+    id: 'pot_n13',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Tentukan angka berikutnya pada deret: 2, 5, 10, 17, 26, ...',
+    options: ['35', '36', '37', '39'],
+    correctIndex: 2,
+    explanation: 'Cara 1 (Selisih ganjil): +3, +5, +7, +9, berikutnya +11 → 26 + 11 = 37.\nCara 2 (Kuadrat + 1): 1²+1=2, 2²+1=5, 3²+1=10, 4²+1=17, 5²+1=26, maka 6²+1 = 36+1 = 37.'
+  },
+  {
+    id: 'pot_n14',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Pagu dana pemeliharaan perangkat kantor sebesar Rp320.000.000. Sebesar 12,5% dialokasikan untuk servis komputer dan jaringan. Berapa rupiah biaya servis tersebut?',
+    options: ['Rp32.000.000', 'Rp40.000.000', 'Rp45.000.000', 'Rp48.000.000'],
+    correctIndex: 1,
+    explanation: 'Langkah 1: Hafalan pecahan istimewa: 12,5% sama persis dengan 1/8 (karena 25% = 1/4, dan 12,5% adalah setengahnya 25%).\nLangkah 2: Hitung 320.000.000 ÷ 8 = Rp40.000.000.'
+  },
+  {
+    id: 'pot_n15',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Sebelum digitalisasi, tim memproses rata-rata 120 berkas per hari. Setelah memakai sistem baru, kapasitas proses naik 25%. Berapa berkas yang diproses per hari sekarang?',
+    options: ['140 berkas', '145 berkas', '150 berkas', '155 berkas'],
+    correctIndex: 2,
+    explanation: 'Langkah 1: Ubah 25% menjadi pecahan 1/4.\nLangkah 2: Kenaikan = 1/4 × 120 = 30 berkas.\nLangkah 3: Kapasitas baru = 120 + 30 = 150 berkas per hari.'
+  },
+  {
+    id: 'pot_n16',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Sebanyak 12 staf dapat merampungkan pendataan arsip dalam waktu 5 hari. Jika 2 staf ditugaskan ke lokasi lain sehingga tersisa 10 staf (kecepatan kerja sama), berapa hari pendataan arsip itu selesai?',
+    options: ['4 hari', '5,5 hari', '6 hari', '7 hari'],
+    correctIndex: 2,
+    explanation: 'Langkah 1: Staf berkurang maka waktu selesai makin lama (Perbandingan Berbalik Nilai).\nLangkah 2: Hitung total beban = 12 orang × 5 hari = 60 orang-hari.\nLangkah 3: Dikerjakan 10 staf = 60 ÷ 10 = 6 hari.'
+  },
+  {
+    id: 'pot_n17',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Dalam 5 jam kerja, sebuah mesin pemindai memproses 75 dokumen arsip dengan kecepatan stabil. Berapa dokumen yang selesai dipindai dalam 8 jam kerja?',
+    options: ['105 dokumen', '115 dokumen', '120 dokumen', '135 dokumen'],
+    correctIndex: 2,
+    explanation: 'Langkah 1: Makin lama waktu, makin banyak dokumen (Perbandingan Senilai).\nLangkah 2: Cari kecepatan per jam = 75 ÷ 5 = 15 dokumen per jam.\nLangkah 3: Dalam 8 jam = 8 × 15 = 120 dokumen.'
+  },
+  {
+    id: 'pot_n18',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Bapak berangkat tugas luar pukul 07.15 WIB menempuh jarak 180 km dengan kecepatan rata-rata mobil 60 km/jam tanpa berhenti. Pukul berapa Bapak tiba di lokasi?',
+    options: ['09.45 WIB', '10.00 WIB', '10.15 WIB', '10.30 WIB'],
+    correctIndex: 2,
+    explanation: 'Langkah 1: Hitung waktu tempuh = Jarak ÷ Kecepatan = 180 ÷ 60 = 3 jam.\nLangkah 2: Tambahkan ke jam berangkat = 07.15 + 3 jam = 10.15 WIB.'
+  },
+  {
+    id: 'pot_n19',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Nilai rata-rata evaluasi kinerja 4 orang staf adalah 80. Kemudian bergabung 1 staf baru dengan nilai 90. Berapa rata-rata nilai kelima staf tersebut sekarang?',
+    options: ['81', '82', '84', '85'],
+    correctIndex: 1,
+    explanation: 'Langkah 1: Total nilai 4 staf awal = 4 × 80 = 320.\nLangkah 2: Tambah 1 staf baru = 320 + 90 = 410.\nLangkah 3: Bagi dengan jumlah staf sekarang (5 orang) = 410 ÷ 5 = 82.'
+  },
+  {
+    id: 'pot_n20',
+    category: 'potensi',
+    subtopic: 'numerik',
+    type: 'mcq',
+    levelTag: 'Umum (Semua Jenjang)',
+    question: 'Dana operasional Rp250.000.000 dibagi untuk Subbagian Perencanaan dan Subbagian Layanan dengan perbandingan 2 : 3. Berapa rupiah dana yang diterima Subbagian Layanan?',
+    options: ['Rp100.000.000', 'Rp125.000.000', 'Rp150.000.000', 'Rp175.000.000'],
+    correctIndex: 2,
+    explanation: 'Langkah 1: Jumlahkan angka perbandingannya = 2 + 3 = 5 bagian.\nLangkah 2: Nilai 1 bagian = Rp250.000.000 ÷ 5 = Rp50.000.000.\nLangkah 3: Subbagian Layanan mendapat 3 bagian = 3 × Rp50.000.000 = Rp150.000.000.'
   },
 
   // =========================================================================

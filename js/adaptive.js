@@ -15,6 +15,7 @@ const DEFAULT_STATE = {
   catSessions: [],
   aiQuestions: [],
   checklist: {},
+  completedChapters: {},
   careerResult: null
 };
 
@@ -27,6 +28,7 @@ function createEmptyState() {
     catSessions: [],
     aiQuestions: [],
     checklist: {},
+    completedChapters: {},
     careerResult: null
   };
 }
@@ -42,7 +44,9 @@ export function getState() {
       questionStats: parsed?.questionStats && typeof parsed.questionStats === 'object' ? parsed.questionStats : {},
       catSessions: Array.isArray(parsed?.catSessions) ? parsed.catSessions : [],
       aiQuestions: Array.isArray(parsed?.aiQuestions) ? parsed.aiQuestions : [],
-      checklist: parsed?.checklist && typeof parsed.checklist === 'object' ? parsed.checklist : {}
+      checklist: parsed?.checklist && typeof parsed.checklist === 'object' ? parsed.checklist : {},
+      completedChapters:
+        parsed?.completedChapters && typeof parsed.completedChapters === 'object' ? parsed.completedChapters : {}
     };
   } catch {
     return createEmptyState();
@@ -95,6 +99,17 @@ export function toggleChecklistItem(id, checked) {
   return state.checklist;
 }
 
+export function getCompletedChapters() {
+  return getState().completedChapters;
+}
+
+export function toggleChapterCompleted(chapterId, done) {
+  const state = getState();
+  state.completedChapters[chapterId] = Boolean(done);
+  saveState(state);
+  return state.completedChapters;
+}
+
 export function saveCareerResult(result) {
   const state = getState();
   state.careerResult = {
@@ -125,7 +140,7 @@ export function saveAiQuestions(newQuestions) {
 export function resetProgress() {
   const current = getState();
   const fresh = {
-    ...DEFAULT_STATE,
+    ...createEmptyState(),
     fontScale: current.fontScale,
     levelFilter: current.levelFilter
   };
@@ -279,10 +294,15 @@ export function getTopicStats(allQuestions) {
  * 3) Soal yang belum pernah dikerjakan
  * 4) Soal lama untuk pengulangan
  */
-export function getAdaptiveQueue(allQuestions, levelFilter = 'all_24', count = 15) {
+export function getAdaptiveQueue(allQuestions, levelFilter = 'all_24', count = 15, topicFilter = null) {
   const state = getState();
   const { questionStats } = state;
-  const eligible = filterQuestionsByLevel(allQuestions, levelFilter);
+  let eligible = filterQuestionsByLevel(allQuestions, levelFilter);
+  if (topicFilter === 'logika_math') {
+    eligible = eligible.filter(
+      (q) => q.subtopic === 'verbal' || q.subtopic === 'numerik' || q.subtopic === 'figural'
+    );
+  }
   const { subtopics, categories } = getTopicStats(eligible);
 
   const scored = eligible.map((q) => {

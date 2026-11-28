@@ -43,7 +43,8 @@ export function createCatSimulator({
   onProgressUpdated,
   onAskAiQuestion,
   onAskAiSummary,
-  onGenerateWeaknessQuestions
+  onGenerateWeaknessQuestions,
+  onNextStep
 }) {
   let container = null;
   let phase = 'picker'; // 'picker' | 'running' | 'survey' | 'report'
@@ -275,7 +276,6 @@ export function createCatSimulator({
 
   function renderPicker() {
     const wrapper = document.createElement('div');
-    wrapper.className = 'main-stack';
     wrapper.style.display = 'flex';
     wrapper.style.flexDirection = 'column';
     wrapper.style.gap = '1rem';
@@ -283,19 +283,20 @@ export function createCatSimulator({
     const introCard = document.createElement('section');
     introCard.className = 'card';
     introCard.innerHTML = `
-      <h2 class="section-title">Simulasi Layar CAT proasn.bkn.go.id</h2>
-      <p class="card-subtitle">Berlatih membiasakan diri dengan penghitung waktu mundur, kotak navigasi nomor soal <strong>Merah (belum) / Hijau (sudah)</strong>, tombol <strong>SELESAI</strong>, dan kuesioner survei layanan di akhir sesi.</p>
+      <span class="badge badge-blue">Langkah 3 dari 4 • Simulasi Layar BKN</span>
+      <h2 class="section-title" style="margin-top:0.45rem;">Simulasi Layar CAT proasn.bkn.go.id</h2>
+      <p class="card-subtitle">Biasakan diri dengan waktu hitung mundur, kotak navigasi nomor soal <strong>Merah (belum) / Hijau (sudah)</strong>, tombol <strong>SELESAI</strong>, dan kuesioner survei layanan di akhir sesi.</p>
       <div class="info-callout">
-        <p><strong>Tips Ujian Besok:</strong> Lewati soal hitungan atau gambar yang terasa lama terlebih dahulu (biarkan merah), selesaikan soal yang pasti bisa, lalu kembali periksa kotak merah sebelum waktu habis.</p>
+        <p style="margin:0;"><strong>Tips Besok:</strong> Lewati soal hitungan atau gambar yang terasa lama (biarkan merah), kerjakan soal yang pasti bisa lebih dulu, lalu kembali periksa kotak merah sebelum waktu habis.</p>
       </div>
     `;
 
     const modes = [
       {
         id: 'kilat',
-        badge: 'Disarankan untuk Pemula',
+        badge: 'Disarankan Malam Ini',
         title: '1. Simulasi Kilat (20 Soal • 15 Menit)',
-        desc: 'Campuran seimbang Tes Potensi, Mansoskul SJT (Level 2–4), dan Literasi Digital. Ringan dikerjakan malam ini.'
+        desc: 'Campuran seimbang Tes Potensi (Logika/Math), Mansoskul SJT, dan Literasi Digital. Ringan dan pas untuk latihan cepat.'
       },
       {
         id: 'lengkap',
@@ -317,7 +318,7 @@ export function createCatSimulator({
       const card = document.createElement('section');
       card.className = 'card';
       const badge = document.createElement('span');
-      badge.className = 'badge badge-blue';
+      badge.className = 'badge badge-green';
       badge.textContent = m.badge;
 
       const h3 = document.createElement('h3');
@@ -331,8 +332,8 @@ export function createCatSimulator({
 
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'btn-primary btn-full';
-      btn.textContent = 'Mulai Simulasi Sekarang';
+      btn.className = m.id === 'kilat' ? 'btn-primary btn-full' : 'btn-secondary btn-full';
+      btn.textContent = 'Mulai Simulasi Sekarang →';
       btn.addEventListener('click', () => startSession(m.id));
 
       card.append(badge, h3, p, btn);
@@ -363,7 +364,7 @@ export function createCatSimulator({
     titleEl.textContent = `Soal ${session.currentIndex + 1} dari ${session.questions.length}`;
     const countEl = document.createElement('div');
     countEl.style.fontSize = '0.8rem';
-    countEl.style.color = '#cbd5e1';
+    countEl.style.color = '#cce0da';
     countEl.textContent = `Terjawab: ${answeredCount}/${session.questions.length}`;
     leftInfo.append(titleEl, countEl);
 
@@ -382,7 +383,7 @@ export function createCatSimulator({
 
     const toggleNavBtn = document.createElement('button');
     toggleNavBtn.type = 'button';
-    toggleNavBtn.className = 'btn-chip';
+    toggleNavBtn.className = 'btn-cat-chip';
     toggleNavBtn.textContent = navPanelOpen ? 'Tutup Nomor' : 'Nomor Soal';
     toggleNavBtn.addEventListener('click', () => {
       navPanelOpen = !navPanelOpen;
@@ -391,9 +392,9 @@ export function createCatSimulator({
 
     const finishBtnTop = document.createElement('button');
     finishBtnTop.type = 'button';
-    finishBtnTop.className = 'btn-chip';
-    finishBtnTop.style.background = '#16a34a';
-    finishBtnTop.style.borderColor = '#4ade80';
+    finishBtnTop.className = 'btn-cat-chip';
+    finishBtnTop.style.background = '#2e7d5b';
+    finishBtnTop.style.borderColor = '#7ac7a4';
     finishBtnTop.textContent = 'SELESAI';
     finishBtnTop.addEventListener('click', requestFinishExam);
 
@@ -580,11 +581,12 @@ export function createCatSimulator({
     stack.style.gap = '1rem';
 
     const hero = document.createElement('section');
-    hero.className = 'card card-hero';
+    hero.className = 'card';
+    hero.style.background = '#f2f9f5';
     hero.innerHTML = `
-      <span class="hero-eyebrow">Laporan Hasil ${res.title}</span>
-      <h2 style="margin-bottom:0.3rem;">Skor Simulasi: ${res.overallPct}%</h2>
-      <p style="margin:0; opacity:0.92;">Terjawab ${res.answeredCount} dari ${res.totalQuestions} soal • Durasi ${Math.max(1, Math.round(res.durationUsedSec / 60))} menit • Survei: ${session.surveyRating || 'Terisi'}</p>
+      <span class="badge badge-green">Laporan Hasil ${res.title}</span>
+      <h2 class="section-title" style="margin-top:0.5rem;">Skor Simulasi: ${res.overallPct}%</h2>
+      <p class="card-subtitle" style="margin-bottom:0.6rem;">Terjawab ${res.answeredCount} dari ${res.totalQuestions} soal • Durasi ${Math.max(1, Math.round(res.durationUsedSec / 60))} menit • Survei: ${session.surveyRating || 'Terisi'}</p>
     `;
 
     const aspectGrid = document.createElement('div');
@@ -606,7 +608,7 @@ export function createCatSimulator({
 
     const askSummaryBtn = document.createElement('button');
     askSummaryBtn.type = 'button';
-    askSummaryBtn.className = 'btn-secondary';
+    askSummaryBtn.className = 'btn-primary';
     askSummaryBtn.textContent = '💬 Minta Analisis & Saran AI';
     askSummaryBtn.addEventListener('click', () => {
       if (onAskAiSummary) onAskAiSummary(res);
@@ -620,6 +622,14 @@ export function createCatSimulator({
       if (onGenerateWeaknessQuestions) onGenerateWeaknessQuestions();
     });
 
+    const nextStepBtn = document.createElement('button');
+    nextStepBtn.type = 'button';
+    nextStepBtn.className = 'btn-secondary';
+    nextStepBtn.textContent = 'Lanjut ke Langkah 4: Kuesioner →';
+    nextStepBtn.addEventListener('click', () => {
+      if (onNextStep) onNextStep();
+    });
+
     const backBtn = document.createElement('button');
     backBtn.type = 'button';
     backBtn.className = 'btn-secondary';
@@ -630,7 +640,7 @@ export function createCatSimulator({
       render();
     });
 
-    aiActionRow.append(askSummaryBtn, genWeakBtn, backBtn);
+    aiActionRow.append(askSummaryBtn, genWeakBtn, nextStepBtn, backBtn);
     hero.appendChild(aiActionRow);
     stack.appendChild(hero);
 
@@ -736,7 +746,7 @@ export function createCatSimulator({
 
         const askBtn = document.createElement('button');
         askBtn.type = 'button';
-        askBtn.className = 'btn-outline';
+        askBtn.className = 'btn-ai-cta';
         askBtn.style.marginTop = '0.7rem';
         askBtn.textContent = '💬 Tanya AI soal ini';
         askBtn.addEventListener('click', () => {
