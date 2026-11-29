@@ -14,7 +14,7 @@ out = []          # list of question dicts
 seen_ids = set()
 
 
-def add(subtopic, question, options, correct, explanation, level='Umum (Semua Jenjang)', id_prefix='g'):
+def add(subtopic, question, options, correct, explanation, level='Umum (Semua Jenjang)', id_prefix='g', svg=None):
     """options: list[str]; correct: the exact option string."""
     if correct not in options:
         raise ValueError(f"correct not in options: {correct!r} {options!r}")
@@ -27,7 +27,7 @@ def add(subtopic, question, options, correct, explanation, level='Umum (Semua Je
     while qid in seen_ids:
         qid = f"{id_prefix}_{len(out)+1}x"
     seen_ids.add(qid)
-    out.append({
+    item = {
         "id": qid,
         "category": "potensi",
         "subtopic": subtopic,
@@ -37,7 +37,10 @@ def add(subtopic, question, options, correct, explanation, level='Umum (Semua Je
         "options": opts,
         "correctIndex": i,
         "explanation": explanation,
-    })
+    }
+    if svg:
+        item["svg"] = svg
+    out.append(item)
 
 
 def dist_nums(correct, extra=()):
@@ -473,6 +476,249 @@ VERBAL = [
 ]
 for vt, q, opts4, correct, expl in VERBAL:
     add("verbal", q, opts4, correct, expl, level="Menantang (HOTS)")
+
+
+# ------------------------------------------------------------- FIGURAL ----
+# Soal pola gambar: SVG dibangun dari kode, jawaban = deskripsi teks.
+
+DIR8 = ["Utara", "Timur Laut", "Timur", "Tenggara", "Selatan", "Barat Daya", "Barat", "Barat Laut"]
+CELLW = 78
+X0 = 8
+
+
+def cell_cx(i):
+    return X0 + i * CELLW + 35
+
+
+def box(x, fill="#ffffff", stroke="#1e293b", dash=None):
+    d = f' stroke-dasharray="{dash}"' if dash else ''
+    return f'<rect x="{x}" y="16" width="70" height="70" rx="10" fill="{fill}" stroke="{stroke}" stroke-width="2.5"{d}/>'
+
+
+def arrow_cell(cx, cy, ang_deg, label=None):
+    lbl = f'<text x="{cx}" y="{cy - 24}" text-anchor="middle" font-size="11" font-weight="bold" fill="#475569">{label}</text>' if label else ''
+    return (f'<g transform="rotate({ang_deg} {cx} {cy})">'
+            f'<path d="M{cx} {cy + 26} V{cy - 26} M{cx} {cy - 26} L{cx - 9} {cy - 15} M{cx} {cy - 26} L{cx + 9} {cy - 15}" '
+            f'stroke="#1d4ed8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>{lbl}')
+
+
+def seq_svg(fragments):
+    """fragments: 3 svg fragmen (koordinat absolut). Tambah kotak '?' ke-4."""
+    parts = []
+    for i, frag in enumerate(fragments):
+        parts.append(box(X0 + i * CELLW))
+        parts.append(frag)
+    x = X0 + len(fragments) * CELLW
+    parts.append(box(x, fill="#eff6ff", stroke="#1d4ed8", dash="6 4"))
+    parts.append(f'<text x="{x + 35}" y="63" text-anchor="middle" font-size="26" font-weight="bold" fill="#1d4ed8">?</text>')
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="100%" role="img" aria-label="pola gambar">'
+            + "".join(parts) + '</svg>')
+
+
+def dot_cell(k, cx, cy):
+    import math
+    pts = []
+    if k == 1:
+        pts = [(cx, cy)]
+    else:
+        cols = min(k, 3)
+        rows = math.ceil(k / cols)
+        for i in range(k):
+            c = i % cols
+            rr = i // cols
+            pts.append((cx + (c - (cols - 1) / 2) * 20, cy + (rr - (rows - 1) / 2) * 20))
+    return "".join(f'<circle cx="{px:.0f}" cy="{py:.0f}" r="6" fill="#1d4ed8"/>' for px, py in pts)
+
+
+def shape_cell(kind, cx, cy):
+    if kind == "lingkaran":
+        return f'<circle cx="{cx}" cy="{cy}" r="22" fill="#1d4ed8"/>'
+    if kind == "segitiga":
+        return f'<path d="M{cx} {cy - 22} L{cx - 22} {cy + 18} L{cx + 22} {cy + 18} Z" fill="#1d4ed8"/>'
+    return f'<rect x="{cx - 20}" y="{cy - 20}" width="40" height="40" fill="#1d4ed8"/>'
+
+
+def ngon(n, cx, cy):
+    import math
+    pts = []
+    for i in range(n):
+        ang = -math.pi / 2 + 2 * math.pi * i / n
+        pts.append((cx + 22 * math.cos(ang), cy + 22 * math.sin(ang)))
+    return f'<path d="M ' + " L ".join(f"{px:.1f} {py:.1f}" for px, py in pts) + ' Z" fill="#1d4ed8"/>'
+
+
+# Figural tipe 1: rotasi jarum 45°-langkah
+for _ in range(16):
+    a = r.randint(0, 7); s = r.choice([1, 2, 3])
+    cells = [arrow_cell(cell_cx(k), 51, (a + s * k) * 45, label=str(k + 1)) for k in range(3)]
+    nxt = (a + 3 * s) % 8
+    correct = DIR8[nxt]
+    opts = [correct] + [w for w in [DIR8[(a + 2 * s) % 8], DIR8[(a + 4 * s) % 8], DIR8[(a + 3 * s + 1) % 8]] if w != correct]
+    opts = list(dict.fromkeys(opts))
+    while len(opts) < 4:
+        opts.append(DIR8[(nxt + 4) % 8])
+    opts = opts[:4]
+    add("figural", "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+        opts, correct,
+        f"Jarum berputar {s * 45}° searah jarum jam tiap langkah. Setelah {DIR8[(a + 2 * s) % 8]}, berikutnya {correct}.",
+        svg=seq_svg(cells))
+
+# Figural tipe 2: jumlah titik bertambah
+for _ in range(14):
+    start = r.randint(1, 3); step = r.randint(1, 3)
+    cells = [dot_cell(start + step * k, cell_cx(k), 51) for k in range(3)]
+    nxt = start + step * 3
+    correct = f"{nxt} titik"
+    cand = [correct, f"{nxt + 1} titik", f"{nxt - step} titik", f"{nxt + step} titik", f"{nxt - 1} titik", f"{nxt + 2} titik"]
+    opts = list(dict.fromkeys(cand))[:4]
+    add("figural", "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+        opts, correct,
+        f"Titik bertambah {step} setiap kotak: {start}, {start + step}, {start + 2 * step}, maka berikutnya {nxt} titik.",
+        svg=seq_svg(cells))
+
+# Figural tipe 3: bentuk berselang (lingkaran/segitiga/persegi)
+SHAPES = [("lingkaran", "Lingkaran"), ("segitiga", "Segitiga"), ("persegi", "Persegi")]
+for _ in range(12):
+    a = r.randint(0, 2)
+    cells = [shape_cell(SHAPES[(a + k) % 3][0], cell_cx(k), 51) for k in range(3)]
+    correct = SHAPES[(a + 3) % 3][1]
+    opts = [correct] + [SHAPES[i][1] for i in range(3) if SHAPES[i][1] != correct] + ["Bintang"]
+    opts = list(dict.fromkeys(opts))[:4]
+    add("figural", "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+        opts, correct,
+        f"Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah {SHAPES[(a + 2) % 3][1]}, berikutnya {correct}.",
+        svg=seq_svg(cells))
+
+# Figural tipe 4: ganjil-satu (odd one out)
+def odd_svg(three_frag, one_frag, pos):
+    frags = [three_frag, three_frag, three_frag, three_frag]
+    frags[pos] = one_frag
+    parts = []
+    for i, frag in enumerate(frags):
+        x = X0 + i * 82
+        parts.append(box(x))
+        parts.append(f'<text x="{x + 35}" y="60" text-anchor="middle" font-size="13" font-weight="bold" fill="#475569">{i + 1}</text>')
+        parts.append(f'<g transform="translate({x + 35}, {51})">' + frag + '</g>')
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="100%" role="img" aria-label="cari yang berbeda">'
+            + "".join(parts) + '</svg>')
+odd_sets = [
+    (shape_cell("lingkaran", 0, 0), shape_cell("persegi", 0, 0), "Tiga lingkaran, satu persegi"),
+    (shape_cell("segitiga", 0, 0), shape_cell("persegi", 0, 0), "Tiga segitiga, satu persegi"),
+    ('<circle cx="0" cy="0" r="22" fill="#1d4ed8"/>', '<circle cx="0" cy="0" r="22" fill="none" stroke="#1d4ed8" stroke-width="5"/>', "Tiga lingkaran terisi, satu lingkaran kosong"),
+    (shape_cell("persegi", 0, 0), shape_cell("lingkaran", 0, 0), "Tiga persegi, satu lingkaran"),
+]
+for three_frag, one_frag, expl in odd_sets:
+    for _ in range(3):
+        pos = r.randint(0, 3)
+        svg = odd_svg(three_frag, one_frag, pos)
+        correct = f"Gambar {pos + 1}"
+        opts = [f"Gambar {i}" for i in range(1, 5)]
+        add("figural", "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+            opts, correct, f"{expl}. Jawaban: gambar nomor {pos + 1}.",
+            svg=svg, level="Menantang (HOTS)")
+
+# Figural tipe 5: banyak sisi bertambah
+for _ in range(9):
+    a = r.randint(3, 5)
+    cells = [ngon(a + k, cell_cx(k), 51) for k in range(3)]
+    correct = f"Segi-{a + 3}"
+    opts = list(dict.fromkeys([correct, f"Segi-{a + 2}", f"Segi-{a + 4}", f"Segi-{a + 5}"]))[:4]
+    add("figural", "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+        opts, correct,
+        f"Jumlah sisi bertambah 1: segi-{a} → segi-{a + 1} → segi-{a + 2}, maka berikutnya segi-{a + 3}.",
+        svg=seq_svg(cells))
+
+
+# ------------------------------------------------- NUMERIK LANJUTAN -------
+# deret dua operasi berselang: kali lalu tambah, bergantian
+for _ in range(14):
+    a = r.randint(2, 6); k = r.choice([2, 3]); c1 = r.choice([1, 2, 3]); c2 = r.choice([1, 2, 3, 4])
+    t = [a]
+    for i in range(4):
+        c = c1 if i % 2 == 0 else c2
+        t.append(t[-1] * k + c)
+    nxt = t[-1] * k + (c1 if 4 % 2 == 0 else c2)
+    opts, correct = dist_nums(nxt, extra=[t[-1], t[-1] + k, t[-1] * k])
+    add("numerik", "Deret angka: " + ", ".join(map(str, t)) + ", ... Bilangan berikutnya adalah ...",
+        opts, correct, f"Pola: kali {k} lalu tambah {c1} dan {c2} secara bergantian. {t[-1]} × {k} + {c1} = {nxt}.",
+        level="Menantang (HOTS)")
+
+# kecepatan menyusul
+for _ in range(12):
+    v1 = r.randint(30, 60); v2 = v1 + r.randint(10, 30)
+    head = r.randint(10, 50)
+    while (v1 * head) % (v2 - v1):
+        head += 1
+    t = v1 * head // (v2 - v1)
+    opts, correct = dist_nums(t, extra=[head, v2 - v1, t + 1])
+    add("numerik", f"Kendaraan A berangkat dengan kecepatan {v1} km/jam. {head} menit kemudian kendaraan B menyusul dengan kecepatan {v2} km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+        opts, correct, f"Jarak yang sudah ditempuh A saat B berangkat = {v1} × {head}/60 = {v1 * head / 60:g} km. Selisih kecepatan {v2} − {v1} = {v2 - v1} km/jam. Waktu menyusul = {v1 * head / 60:g} ÷ {v2 - v1} jam = {t} menit.",
+        level="Menantang (HOTS)")
+
+# perbandingan tiga bagian
+for _ in range(12):
+    a = r.randint(2, 5); b = r.randint(2, 5); c = r.randint(2, 5)
+    if len({a, b, c}) < 3:
+        c += 1
+    total = (a + b + c) * r.randint(5, 20)
+    p1 = total * a // (a + b + c); p2 = total * b // (a + b + c); p3 = total * c // (a + b + c)
+    biggest = max(p1, p2, p3)
+    opts, correct = dist_nums(biggest, extra=[p1, p2, p3, total])
+    add("numerik", f"Uang Rp{total:,} dibagi tiga orang dengan perbandingan {a} : {b} : {c}. Bagian terbesar adalah ...".replace(",", "."),
+        opts, correct, f"Jumlah bagian = {a + b + c}. Satu bagian = {total} ÷ {a + b + c} = {total // (a + b + c)}. Bagian terbesar = {max(a, b, c)} × {total // (a + b + c)} = {biggest}.")
+
+# pekerjaan bertahap
+for _ in range(10):
+    x = r.randint(6, 15); y = r.randint(6, 15)
+    # A kerja 3 hari, sisanya bersama B
+    if x * y % (x + y):
+        continue
+    done3 = 3 / x
+    sisa = 1 - done3
+    # sisa dikerjakan bersama: sisa / (1/x + 1/y) hari
+    rate = Fraction(1, x) + Fraction(1, y)
+    hari = Fraction(sisa) / rate
+    hari_f = float(hari)
+    correct = f"{hari.numerator}/{hari.denominator}" if hari.denominator > 1 else f"{hari.numerator}"
+    # opsi berupa pecahan
+    wrongs = {Fraction(x * y, x + y), Fraction(x * y, x + y) + 1, Fraction(x * y, x + y) - 1, hari + 1}
+    wrongs = {w for w in wrongs if w > 0 and w != hari}
+    picks = list(wrongs)[:3]
+    opts = [correct] + [f"{w.numerator}/{w.denominator}" if w.denominator > 1 else f"{w.numerator}" for w in picks]
+    add("numerik", f"A menyelesaikan pekerjaan dalam {x} hari, B dalam {y} hari. A bekerja sendiri 3 hari, lalu sisanya dikerjakan bersama B. Waktu tambahan yang dibutuhkan untuk menyelesaikan sisa pekerjaan adalah ... hari",
+        opts, correct, f"Sisa setelah 3 hari = 1 − 3/{x} = {sisa:.2f}. Kecepatan bersama = 1/{x} + 1/{y}. Waktu tambahan = {sisa:.2f} ÷ ({x + y}/{x * y}) = {correct} hari.",
+        level="Menantang (HOTS)")
+
+# persamaan kuadrat akar bulat
+for _ in range(12):
+    p = r.randint(-9, 9); q = r.randint(-9, 9)
+    if p == 0 or q == 0:
+        continue
+    b = -(p + q); c = p * q
+    opts, correct = dist_nums(p, extra=[q, -p, b, c])
+    sign_b = f"+ {b}" if b >= 0 else f"− {abs(b)}"
+    sign_c = f"+ {c}" if c >= 0 else f"− {abs(c)}"
+    add("numerik", f"Salah satu akar persamaan x² {sign_b}x {sign_c} = 0 adalah ...",
+        opts, correct, f"Persamaan memfaktorkan menjadi (x − {p})(x − {q}) = 0, sehingga akarnya {p} dan {q}.",
+        level="Menantang (HOTS)")
+
+# debit / volume
+for _ in range(10):
+    debit = r.randint(2, 10); menit = r.randint(5, 40)
+    vol = debit * menit
+    opts, correct = dist_nums(vol, extra=[debit, menit, debit + menit])
+    add("numerik", f"Sebuah keran mengalirkan air dengan debit {debit} liter/menit. Volume air setelah {menit} menit adalah ... liter",
+        opts, correct, f"Volume = debit × waktu = {debit} × {menit} = {vol} liter.")
+
+# kombinasi sederhana (memilih dari total)
+for _ in range(10):
+    n = r.randint(5, 9); k = r.randint(2, 3)
+    import math
+    comb = math.comb(n, k)
+    opts, correct = dist_nums(comb, extra=[n * k, n ** k, math.factorial(n) // math.factorial(k)])
+    add("numerik", f"Dari {n} orang calon, akan dipilih {k} orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+        opts, correct, f"Kombinasi C({n},{k}) = {n}!/({k}!(n−k)!) = {comb}.",
+        level="Menantang (HOTS)")
 
 
 # ---------------------------------------------------------------- OUTPUT ---

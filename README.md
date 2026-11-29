@@ -5,9 +5,9 @@ Aplikasi web statis ramah layar HP dan orang tua untuk membantu persiapan **Ujia
 ## Fitur Utama
 
 - **Ringkasan & Materi Resmi SE Kepala BKN No. 6 Tahun 2026**: Cakupan 5 aspek / 16 subtes (621 soal, maksimal 180 menit), panduan 8 Kompetensi Manajerial + 1 Sosial Kultural (*PermenPANRB No. 38 Tahun 2017*), 4 Pilar Literasi Digital ASN, strategi Tes Potensi, Tripatha Karier & Talent DNA, serta Checklist Persiapan Besok Pagi.
-- **Bank Soal 730 Butir**:
+- **Bank Soal 861 Butir**:
   - 100 soal terkurasi (Tes Potensi Verbal/Numerik/Figural/Kepribadian, Mansoskul SJT berskor 1–4, Literasi Digital, kuesioner Tripatha/Talent DNA)
-  - 436 soal **hasil-generasi** (Numerik 344, Penalaran Logika 70, Verbal HOTS 22) — kunci jawaban dihitung otomatis, bukan dikarang
+  - 567 soal **hasil-generasi** (Numerik 412, Penalaran Logika 70, Figural SVG 63, Verbal HOTS 22) — kunci jawaban dihitung otomatis, bukan dikarang
   - 194 soal **contoh publik** (Tribunnews/Tirto) untuk Mansoskul, Kepribadian, dan Literasi Digital
 - **Pembelajaran Adaptif (`localStorage`)**: Melacak kekuatan/kelemahan tiap subtopik secara otomatis, memprioritaskan soal yang pernah keliru atau nilainya rendah, serta menampilkan perkiraan kesiapan & posisi *9-Box Talent Matrix*.
 - **Simulasi Mini CAT ProASN**: Timer hitung mundur, panel navigasi nomor soal otentik (**Merah** = belum dijawab, **Hijau** = sudah dijawab), konfirmasi selesai, survei kepuasan layanan mini, dan laporan pembahasan lengkap.

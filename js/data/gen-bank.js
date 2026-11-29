@@ -6975,5 +6975,2164 @@ export const GENERATED_BANK = [
     ],
     "correctIndex": 2,
     "explanation": "Hanya pilihan pertama yang runtut subjek-predikat-objeknya."
+  },
+  {
+    "id": "g_437",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Tenggara",
+      "Selatan",
+      "Barat",
+      "Utara"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarum berputar 135° searah jarum jam tiap langkah. Setelah Utara, berikutnya Tenggara.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(90 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(225 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(360 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_438",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Utara",
+      "Barat Daya",
+      "Tenggara",
+      "Selatan"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jarum berputar 45° searah jarum jam tiap langkah. Setelah Tenggara, berikutnya Selatan.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(45 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(90 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(135 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_439",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Timur",
+      "Selatan",
+      "Barat Laut",
+      "Tenggara"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jarum berputar 45° searah jarum jam tiap langkah. Setelah Timur, berikutnya Tenggara.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(0 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(45 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(90 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_440",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Selatan",
+      "Barat Laut",
+      "Barat Daya",
+      "Timur Laut"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarum berputar 135° searah jarum jam tiap langkah. Setelah Timur Laut, berikutnya Selatan.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(135 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(270 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(405 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_441",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Utara",
+      "Timur Laut",
+      "Barat",
+      "Timur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarum berputar 90° searah jarum jam tiap langkah. Setelah Barat, berikutnya Utara.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(90 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(180 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(270 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_442",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Timur Laut",
+      "Utara",
+      "Timur",
+      "Barat Daya"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarum berputar 45° searah jarum jam tiap langkah. Setelah Utara, berikutnya Timur Laut.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(270 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(315 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(360 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_443",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Utara",
+      "Barat",
+      "Barat Laut",
+      "Selatan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jarum berputar 90° searah jarum jam tiap langkah. Setelah Selatan, berikutnya Barat.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(0 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(90 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(180 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_444",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Selatan",
+      "Utara",
+      "Timur Laut",
+      "Barat Laut"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jarum berputar 45° searah jarum jam tiap langkah. Setelah Barat Laut, berikutnya Utara.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(225 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(270 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(315 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_445",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Barat",
+      "Timur Laut",
+      "Tenggara",
+      "Barat Laut"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarum berputar 135° searah jarum jam tiap langkah. Setelah Tenggara, berikutnya Barat.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(225 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(360 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(495 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_446",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Utara",
+      "Tenggara",
+      "Barat",
+      "Barat Laut"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jarum berputar 45° searah jarum jam tiap langkah. Setelah Barat, berikutnya Barat Laut.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(180 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(225 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(270 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_447",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Barat",
+      "Tenggara",
+      "Utara",
+      "Barat Laut"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jarum berputar 45° searah jarum jam tiap langkah. Setelah Barat, berikutnya Barat Laut.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(180 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(225 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(270 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_448",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Selatan",
+      "Barat",
+      "Timur Laut",
+      "Timur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jarum berputar 135° searah jarum jam tiap langkah. Setelah Barat, berikutnya Timur Laut.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(0 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(135 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(270 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_449",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Barat Laut",
+      "Tenggara",
+      "Barat",
+      "Timur Laut"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jarum berputar 135° searah jarum jam tiap langkah. Setelah Tenggara, berikutnya Barat.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(225 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(360 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(495 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_450",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Utara",
+      "Timur Laut",
+      "Barat Daya",
+      "Timur"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jarum berputar 45° searah jarum jam tiap langkah. Setelah Utara, berikutnya Timur Laut.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(270 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(315 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(360 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_451",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Selatan",
+      "Barat",
+      "Utara",
+      "Tenggara"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jarum berputar 135° searah jarum jam tiap langkah. Setelah Utara, berikutnya Tenggara.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(90 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(225 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(360 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_452",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Arah jarum berputar dengan pola tetap. Ke mana arah jarum pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Barat Daya",
+      "Timur",
+      "Barat",
+      "Utara"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarum berputar 135° searah jarum jam tiap langkah. Setelah Timur, berikutnya Barat Daya.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(180 43 51)\"><path d=\"M43 77 V25 M43 25 L34 36 M43 25 L52 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"43\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">1</text><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(315 121 51)\"><path d=\"M121 77 V25 M121 25 L112 36 M121 25 L130 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"121\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">2</text><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><g transform=\"rotate(450 199 51)\"><path d=\"M199 77 V25 M199 25 L190 36 M199 25 L208 36\" stroke=\"#1d4ed8\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><text x=\"199\" y=\"27\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">3</text><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_453",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "9 titik",
+      "8 titik",
+      "6 titik",
+      "10 titik"
+    ],
+    "correctIndex": 1,
+    "explanation": "Titik bertambah 2 setiap kotak: 2, 4, 6, maka berikutnya 8 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"53\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"101\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_454",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "13 titik",
+      "9 titik",
+      "15 titik",
+      "12 titik"
+    ],
+    "correctIndex": 3,
+    "explanation": "Titik bertambah 3 setiap kotak: 3, 6, 9, maka berikutnya 12 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"23\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"43\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"63\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"101\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_455",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "12 titik",
+      "14 titik",
+      "11 titik",
+      "8 titik"
+    ],
+    "correctIndex": 2,
+    "explanation": "Titik bertambah 3 setiap kotak: 2, 5, 8, maka berikutnya 11 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"53\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"101\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_456",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "4 titik",
+      "3 titik",
+      "6 titik",
+      "5 titik"
+    ],
+    "correctIndex": 0,
+    "explanation": "Titik bertambah 1 setiap kotak: 1, 2, 3, maka berikutnya 4 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"43\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"111\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"131\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_457",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "10 titik",
+      "6 titik",
+      "8 titik",
+      "9 titik"
+    ],
+    "correctIndex": 2,
+    "explanation": "Titik bertambah 2 setiap kotak: 2, 4, 6, maka berikutnya 8 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"53\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"101\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_458",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "11 titik",
+      "13 titik",
+      "7 titik",
+      "10 titik"
+    ],
+    "correctIndex": 3,
+    "explanation": "Titik bertambah 3 setiap kotak: 1, 4, 7, maka berikutnya 10 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"43\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"101\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_459",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "7 titik",
+      "5 titik",
+      "6 titik",
+      "4 titik"
+    ],
+    "correctIndex": 1,
+    "explanation": "Titik bertambah 1 setiap kotak: 2, 3, 4, maka berikutnya 5 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"53\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_460",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "8 titik",
+      "11 titik",
+      "12 titik",
+      "14 titik"
+    ],
+    "correctIndex": 1,
+    "explanation": "Titik bertambah 3 setiap kotak: 2, 5, 8, maka berikutnya 11 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"53\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"101\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_461",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "4 titik",
+      "5 titik",
+      "7 titik",
+      "6 titik"
+    ],
+    "correctIndex": 1,
+    "explanation": "Titik bertambah 1 setiap kotak: 2, 3, 4, maka berikutnya 5 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"53\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_462",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "4 titik",
+      "7 titik",
+      "6 titik",
+      "5 titik"
+    ],
+    "correctIndex": 3,
+    "explanation": "Titik bertambah 1 setiap kotak: 2, 3, 4, maka berikutnya 5 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"53\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_463",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "7 titik",
+      "11 titik",
+      "10 titik",
+      "13 titik"
+    ],
+    "correctIndex": 2,
+    "explanation": "Titik bertambah 3 setiap kotak: 1, 4, 7, maka berikutnya 10 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"43\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"101\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_464",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "9 titik",
+      "12 titik",
+      "13 titik",
+      "15 titik"
+    ],
+    "correctIndex": 1,
+    "explanation": "Titik bertambah 3 setiap kotak: 3, 6, 9, maka berikutnya 12 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"23\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"43\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"63\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"101\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_465",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "13 titik",
+      "9 titik",
+      "15 titik",
+      "12 titik"
+    ],
+    "correctIndex": 3,
+    "explanation": "Titik bertambah 3 setiap kotak: 3, 6, 9, maka berikutnya 12 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"23\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"43\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"63\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"101\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"31\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"71\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_466",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Jumlah titik pada tiap kotak bertambah dengan pola tetap. Berapa banyak titik pada kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "7 titik",
+      "9 titik",
+      "8 titik",
+      "5 titik"
+    ],
+    "correctIndex": 0,
+    "explanation": "Titik bertambah 2 setiap kotak: 1, 3, 5, maka berikutnya 7 titik.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"43\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"101\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"121\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"141\" cy=\"51\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"179\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"219\" cy=\"41\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"179\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><circle cx=\"199\" cy=\"61\" r=\"6\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_467",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segitiga",
+      "Lingkaran",
+      "Persegi",
+      "Bintang"
+    ],
+    "correctIndex": 0,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Lingkaran, berikutnya Segitiga.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M43 29 L21 69 L65 69 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"101\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"199\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_468",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Persegi",
+      "Bintang",
+      "Segitiga",
+      "Lingkaran"
+    ],
+    "correctIndex": 0,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Segitiga, berikutnya Persegi.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"23\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"121\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M199 29 L177 69 L221 69 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_469",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Persegi",
+      "Bintang",
+      "Segitiga",
+      "Lingkaran"
+    ],
+    "correctIndex": 0,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Segitiga, berikutnya Persegi.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"23\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"121\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M199 29 L177 69 L221 69 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_470",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Persegi",
+      "Bintang",
+      "Lingkaran",
+      "Segitiga"
+    ],
+    "correctIndex": 0,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Segitiga, berikutnya Persegi.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"23\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"121\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M199 29 L177 69 L221 69 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_471",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Bintang",
+      "Segitiga",
+      "Lingkaran",
+      "Persegi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Persegi, berikutnya Lingkaran.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"43\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M121 29 L99 69 L143 69 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"179\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_472",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Lingkaran",
+      "Bintang",
+      "Persegi",
+      "Segitiga"
+    ],
+    "correctIndex": 0,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Persegi, berikutnya Lingkaran.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"43\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M121 29 L99 69 L143 69 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"179\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_473",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Bintang",
+      "Lingkaran",
+      "Persegi",
+      "Segitiga"
+    ],
+    "correctIndex": 1,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Persegi, berikutnya Lingkaran.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"43\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M121 29 L99 69 L143 69 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"179\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_474",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Persegi",
+      "Bintang",
+      "Segitiga",
+      "Lingkaran"
+    ],
+    "correctIndex": 2,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Lingkaran, berikutnya Segitiga.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M43 29 L21 69 L65 69 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"101\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"199\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_475",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Lingkaran",
+      "Bintang",
+      "Segitiga",
+      "Persegi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Lingkaran, berikutnya Segitiga.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M43 29 L21 69 L65 69 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"101\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"199\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_476",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Lingkaran",
+      "Persegi",
+      "Segitiga",
+      "Bintang"
+    ],
+    "correctIndex": 1,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Segitiga, berikutnya Persegi.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"23\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"121\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M199 29 L177 69 L221 69 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_477",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Persegi",
+      "Segitiga",
+      "Bintang",
+      "Lingkaran"
+    ],
+    "correctIndex": 1,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Lingkaran, berikutnya Segitiga.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M43 29 L21 69 L65 69 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"101\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"199\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_478",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Bentuk pada tiap kotak berganti mengikuti siklus tetap. Bentuk apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segitiga",
+      "Bintang",
+      "Lingkaran",
+      "Persegi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Siklus bentuk: lingkaran → segitiga → persegi → kembali. Setelah Lingkaran, berikutnya Segitiga.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M43 29 L21 69 L65 69 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><rect x=\"101\" y=\"31\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"199\" cy=\"51\" r=\"22\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_479",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 2",
+      "Gambar 4",
+      "Gambar 3",
+      "Gambar 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tiga lingkaran, satu persegi. Jawaban: gambar nomor 3.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_480",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 1",
+      "Gambar 4",
+      "Gambar 2",
+      "Gambar 3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tiga lingkaran, satu persegi. Jawaban: gambar nomor 2.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_481",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 2",
+      "Gambar 4",
+      "Gambar 3",
+      "Gambar 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tiga lingkaran, satu persegi. Jawaban: gambar nomor 3.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_482",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 2",
+      "Gambar 1",
+      "Gambar 4",
+      "Gambar 3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tiga segitiga, satu persegi. Jawaban: gambar nomor 1.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><path d=\"M0 -22 L-22 18 L22 18 Z\" fill=\"#1d4ed8\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><path d=\"M0 -22 L-22 18 L22 18 Z\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><path d=\"M0 -22 L-22 18 L22 18 Z\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_483",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 1",
+      "Gambar 4",
+      "Gambar 3",
+      "Gambar 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tiga segitiga, satu persegi. Jawaban: gambar nomor 1.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><path d=\"M0 -22 L-22 18 L22 18 Z\" fill=\"#1d4ed8\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><path d=\"M0 -22 L-22 18 L22 18 Z\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><path d=\"M0 -22 L-22 18 L22 18 Z\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_484",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 2",
+      "Gambar 3",
+      "Gambar 1",
+      "Gambar 4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tiga segitiga, satu persegi. Jawaban: gambar nomor 4.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><path d=\"M0 -22 L-22 18 L22 18 Z\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><path d=\"M0 -22 L-22 18 L22 18 Z\" fill=\"#1d4ed8\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><path d=\"M0 -22 L-22 18 L22 18 Z\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_485",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 1",
+      "Gambar 3",
+      "Gambar 2",
+      "Gambar 4"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tiga lingkaran terisi, satu lingkaran kosong. Jawaban: gambar nomor 2.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"5\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_486",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 4",
+      "Gambar 1",
+      "Gambar 2",
+      "Gambar 3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tiga lingkaran terisi, satu lingkaran kosong. Jawaban: gambar nomor 2.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"5\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_487",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 3",
+      "Gambar 2",
+      "Gambar 1",
+      "Gambar 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tiga lingkaran terisi, satu lingkaran kosong. Jawaban: gambar nomor 2.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"5\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_488",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 4",
+      "Gambar 3",
+      "Gambar 1",
+      "Gambar 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tiga persegi, satu lingkaran. Jawaban: gambar nomor 1.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_489",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 4",
+      "Gambar 1",
+      "Gambar 3",
+      "Gambar 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tiga persegi, satu lingkaran. Jawaban: gambar nomor 4.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_490",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Perhatikan empat gambar berikut. Manakah yang berbeda dari yang lain?",
+    "options": [
+      "Gambar 3",
+      "Gambar 4",
+      "Gambar 2",
+      "Gambar 1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tiga persegi, satu lingkaran. Jawaban: gambar nomor 2.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"cari yang berbeda\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"43\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">1</text><g transform=\"translate(43, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"90\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">2</text><g transform=\"translate(125, 51)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#1d4ed8\"/></g><rect x=\"172\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"207\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">3</text><g transform=\"translate(207, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g><rect x=\"254\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"289\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\">4</text><g transform=\"translate(289, 51)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#1d4ed8\"/></g></svg>"
+  },
+  {
+    "id": "g_491",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segi-10",
+      "Segi-9",
+      "Segi-8",
+      "Segi-7"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jumlah sisi bertambah 1: segi-5 → segi-6 → segi-7, maka berikutnya segi-8.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 43.0 29.0 L 63.9 44.2 L 55.9 68.8 L 30.1 68.8 L 22.1 44.2 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 121.0 29.0 L 140.1 40.0 L 140.1 62.0 L 121.0 73.0 L 101.9 62.0 L 101.9 40.0 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 199.0 29.0 L 216.2 37.3 L 220.4 55.9 L 208.5 70.8 L 189.5 70.8 L 177.6 55.9 L 181.8 37.3 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_492",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segi-8",
+      "Segi-5",
+      "Segi-6",
+      "Segi-7"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jumlah sisi bertambah 1: segi-3 → segi-4 → segi-5, maka berikutnya segi-6.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 43.0 29.0 L 62.1 62.0 L 23.9 62.0 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 121.0 29.0 L 143.0 51.0 L 121.0 73.0 L 99.0 51.0 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 199.0 29.0 L 219.9 44.2 L 211.9 68.8 L 186.1 68.8 L 178.1 44.2 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_493",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segi-6",
+      "Segi-9",
+      "Segi-8",
+      "Segi-7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jumlah sisi bertambah 1: segi-4 → segi-5 → segi-6, maka berikutnya segi-7.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 43.0 29.0 L 65.0 51.0 L 43.0 73.0 L 21.0 51.0 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 121.0 29.0 L 141.9 44.2 L 133.9 68.8 L 108.1 68.8 L 100.1 44.2 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 199.0 29.0 L 218.1 40.0 L 218.1 62.0 L 199.0 73.0 L 179.9 62.0 L 179.9 40.0 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_494",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segi-6",
+      "Segi-8",
+      "Segi-7",
+      "Segi-5"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jumlah sisi bertambah 1: segi-3 → segi-4 → segi-5, maka berikutnya segi-6.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 43.0 29.0 L 62.1 62.0 L 23.9 62.0 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 121.0 29.0 L 143.0 51.0 L 121.0 73.0 L 99.0 51.0 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 199.0 29.0 L 219.9 44.2 L 211.9 68.8 L 186.1 68.8 L 178.1 44.2 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_495",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segi-9",
+      "Segi-6",
+      "Segi-8",
+      "Segi-7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jumlah sisi bertambah 1: segi-4 → segi-5 → segi-6, maka berikutnya segi-7.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 43.0 29.0 L 65.0 51.0 L 43.0 73.0 L 21.0 51.0 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 121.0 29.0 L 141.9 44.2 L 133.9 68.8 L 108.1 68.8 L 100.1 44.2 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 199.0 29.0 L 218.1 40.0 L 218.1 62.0 L 199.0 73.0 L 179.9 62.0 L 179.9 40.0 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_496",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segi-8",
+      "Segi-7",
+      "Segi-9",
+      "Segi-10"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jumlah sisi bertambah 1: segi-5 → segi-6 → segi-7, maka berikutnya segi-8.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 43.0 29.0 L 63.9 44.2 L 55.9 68.8 L 30.1 68.8 L 22.1 44.2 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 121.0 29.0 L 140.1 40.0 L 140.1 62.0 L 121.0 73.0 L 101.9 62.0 L 101.9 40.0 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 199.0 29.0 L 216.2 37.3 L 220.4 55.9 L 208.5 70.8 L 189.5 70.8 L 177.6 55.9 L 181.8 37.3 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_497",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segi-9",
+      "Segi-8",
+      "Segi-7",
+      "Segi-10"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jumlah sisi bertambah 1: segi-5 → segi-6 → segi-7, maka berikutnya segi-8.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 43.0 29.0 L 63.9 44.2 L 55.9 68.8 L 30.1 68.8 L 22.1 44.2 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 121.0 29.0 L 140.1 40.0 L 140.1 62.0 L 121.0 73.0 L 101.9 62.0 L 101.9 40.0 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 199.0 29.0 L 216.2 37.3 L 220.4 55.9 L 208.5 70.8 L 189.5 70.8 L 177.6 55.9 L 181.8 37.3 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_498",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segi-8",
+      "Segi-9",
+      "Segi-10",
+      "Segi-7"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jumlah sisi bertambah 1: segi-5 → segi-6 → segi-7, maka berikutnya segi-8.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 43.0 29.0 L 63.9 44.2 L 55.9 68.8 L 30.1 68.8 L 22.1 44.2 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 121.0 29.0 L 140.1 40.0 L 140.1 62.0 L 121.0 73.0 L 101.9 62.0 L 101.9 40.0 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 199.0 29.0 L 216.2 37.3 L 220.4 55.9 L 208.5 70.8 L 189.5 70.8 L 177.6 55.9 L 181.8 37.3 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_499",
+    "category": "potensi",
+    "subtopic": "figural",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Banyak sisi bangun pada tiap kotak bertambah dengan pola tetap. Bangun apakah yang mengisi kotak tanda tanya (?) berikutnya?",
+    "options": [
+      "Segi-9",
+      "Segi-8",
+      "Segi-10",
+      "Segi-7"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jumlah sisi bertambah 1: segi-5 → segi-6 → segi-7, maka berikutnya segi-8.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 100\" width=\"100%\" role=\"img\" aria-label=\"pola gambar\"><rect x=\"8\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 43.0 29.0 L 63.9 44.2 L 55.9 68.8 L 30.1 68.8 L 22.1 44.2 Z\" fill=\"#1d4ed8\"/><rect x=\"86\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 121.0 29.0 L 140.1 40.0 L 140.1 62.0 L 121.0 73.0 L 101.9 62.0 L 101.9 40.0 Z\" fill=\"#1d4ed8\"/><rect x=\"164\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><path d=\"M 199.0 29.0 L 216.2 37.3 L 220.4 55.9 L 208.5 70.8 L 189.5 70.8 L 177.6 55.9 L 181.8 37.3 Z\" fill=\"#1d4ed8\"/><rect x=\"242\" y=\"16\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"277\" y=\"63\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"bold\" fill=\"#1d4ed8\">?</text></svg>"
+  },
+  {
+    "id": "g_500",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 6, 14, 30, 62, 126, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "241",
+      "290",
+      "297",
+      "254"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pola: kali 2 lalu tambah 2 dan 2 secara bergantian. 126 × 2 + 2 = 254."
+  },
+  {
+    "id": "g_501",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 3, 7, 17, 35, 73, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "88",
+      "142",
+      "193",
+      "147"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pola: kali 2 lalu tambah 1 dan 3 secara bergantian. 73 × 2 + 1 = 147."
+  },
+  {
+    "id": "g_502",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 5, 13, 28, 59, 120, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "188",
+      "236",
+      "243",
+      "244"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pola: kali 2 lalu tambah 3 dan 2 secara bergantian. 120 × 2 + 3 = 243."
+  },
+  {
+    "id": "g_503",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 2, 9, 28, 87, 262, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "767",
+      "821",
+      "783",
+      "789"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pola: kali 3 lalu tambah 3 dan 1 secara bergantian. 262 × 3 + 3 = 789."
+  },
+  {
+    "id": "g_504",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 5, 12, 25, 52, 105, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "212",
+      "258",
+      "105",
+      "196"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pola: kali 2 lalu tambah 2 dan 1 secara bergantian. 105 × 2 + 2 = 212."
+  },
+  {
+    "id": "g_505",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 5, 16, 49, 148, 445, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "1308",
+      "1295",
+      "1336",
+      "1388"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pola: kali 3 lalu tambah 1 dan 1 secara bergantian. 445 × 3 + 1 = 1336."
+  },
+  {
+    "id": "g_506",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 4, 15, 46, 141, 424, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "1330",
+      "1270",
+      "1275",
+      "1245"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pola: kali 3 lalu tambah 3 dan 1 secara bergantian. 424 × 3 + 3 = 1275."
+  },
+  {
+    "id": "g_507",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 4, 15, 47, 144, 434, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "1305",
+      "1324",
+      "1262",
+      "1269"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pola: kali 3 lalu tambah 3 dan 2 secara bergantian. 434 × 3 + 3 = 1305."
+  },
+  {
+    "id": "g_508",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 2, 8, 27, 83, 252, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "728",
+      "252",
+      "703",
+      "758"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pola: kali 3 lalu tambah 2 dan 3 secara bergantian. 252 × 3 + 2 = 758."
+  },
+  {
+    "id": "g_509",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 5, 16, 51, 154, 465, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "1364",
+      "1450",
+      "1394",
+      "1396"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pola: kali 3 lalu tambah 1 dan 3 secara bergantian. 465 × 3 + 1 = 1396."
+  },
+  {
+    "id": "g_510",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 2, 6, 13, 28, 57, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "116",
+      "66",
+      "165",
+      "117"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pola: kali 2 lalu tambah 2 dan 1 secara bergantian. 57 × 2 + 2 = 116."
+  },
+  {
+    "id": "g_511",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 5, 18, 55, 168, 505, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "1492",
+      "1485",
+      "1529",
+      "1518"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pola: kali 3 lalu tambah 3 dan 1 secara bergantian. 505 × 3 + 3 = 1518."
+  },
+  {
+    "id": "g_512",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 6, 15, 32, 67, 136, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "312",
+      "301",
+      "274",
+      "275"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pola: kali 2 lalu tambah 3 dan 2 secara bergantian. 136 × 2 + 3 = 275."
+  },
+  {
+    "id": "g_513",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Deret angka: 6, 21, 66, 201, 606, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "1836",
+      "1770",
+      "1821",
+      "1880"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pola: kali 3 lalu tambah 3 dan 3 secara bergantian. 606 × 3 + 3 = 1821."
+  },
+  {
+    "id": "g_514",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 45 km/jam. 26 menit kemudian kendaraan B menyusul dengan kecepatan 58 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "125",
+      "130",
+      "41",
+      "90"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 45 × 26/60 = 19.5 km. Selisih kecepatan 58 − 45 = 13 km/jam. Waktu menyusul = 19.5 ÷ 13 jam = 90 menit."
+  },
+  {
+    "id": "g_515",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 55 km/jam. 30 menit kemudian kendaraan B menyusul dengan kecepatan 85 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "82",
+      "91",
+      "54",
+      "55"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 55 × 30/60 = 27.5 km. Selisih kecepatan 85 − 55 = 30 km/jam. Waktu menyusul = 27.5 ÷ 30 jam = 55 menit."
+  },
+  {
+    "id": "g_516",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 44 km/jam. 35 menit kemudian kendaraan B menyusul dengan kecepatan 54 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "154",
+      "153",
+      "127",
+      "168"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 44 × 35/60 = 25.6667 km. Selisih kecepatan 54 − 44 = 10 km/jam. Waktu menyusul = 25.6667 ÷ 10 jam = 154 menit."
+  },
+  {
+    "id": "g_517",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 51 km/jam. 15 menit kemudian kendaraan B menyusul dengan kecepatan 66 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "51",
+      "106",
+      "23",
+      "63"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 51 × 15/60 = 12.75 km. Selisih kecepatan 66 − 51 = 15 km/jam. Waktu menyusul = 12.75 ÷ 15 jam = 51 menit."
+  },
+  {
+    "id": "g_518",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 59 km/jam. 34 menit kemudian kendaraan B menyusul dengan kecepatan 76 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "118",
+      "80",
+      "162",
+      "144"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 59 × 34/60 = 33.4333 km. Selisih kecepatan 76 − 59 = 17 km/jam. Waktu menyusul = 33.4333 ÷ 17 jam = 118 menit."
+  },
+  {
+    "id": "g_519",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 41 km/jam. 52 menit kemudian kendaraan B menyusul dengan kecepatan 67 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "97",
+      "120",
+      "25",
+      "82"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 41 × 52/60 = 35.5333 km. Selisih kecepatan 67 − 41 = 26 km/jam. Waktu menyusul = 35.5333 ÷ 26 jam = 82 menit."
+  },
+  {
+    "id": "g_520",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 42 km/jam. 36 menit kemudian kendaraan B menyusul dengan kecepatan 66 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "119",
+      "63",
+      "44",
+      "111"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 42 × 36/60 = 25.2 km. Selisih kecepatan 66 − 42 = 24 km/jam. Waktu menyusul = 25.2 ÷ 24 jam = 63 menit."
+  },
+  {
+    "id": "g_521",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 39 km/jam. 44 menit kemudian kendaraan B menyusul dengan kecepatan 61 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "134",
+      "78",
+      "110",
+      "31"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 39 × 44/60 = 28.6 km. Selisih kecepatan 61 − 39 = 22 km/jam. Waktu menyusul = 28.6 ÷ 22 jam = 78 menit."
+  },
+  {
+    "id": "g_522",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 56 km/jam. 27 menit kemudian kendaraan B menyusul dengan kecepatan 83 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "56",
+      "51",
+      "103",
+      "58"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 56 × 27/60 = 25.2 km. Selisih kecepatan 83 − 56 = 27 km/jam. Waktu menyusul = 25.2 ÷ 27 jam = 56 menit."
+  },
+  {
+    "id": "g_523",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 54 km/jam. 16 menit kemudian kendaraan B menyusul dengan kecepatan 70 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "54",
+      "50",
+      "42",
+      "25"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 54 × 16/60 = 14.4 km. Selisih kecepatan 70 − 54 = 16 km/jam. Waktu menyusul = 14.4 ÷ 16 jam = 54 menit."
+  },
+  {
+    "id": "g_524",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 54 km/jam. 11 menit kemudian kendaraan B menyusul dengan kecepatan 81 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "22",
+      "43",
+      "8",
+      "-21"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 54 × 11/60 = 9.9 km. Selisih kecepatan 81 − 54 = 27 km/jam. Waktu menyusul = 9.9 ÷ 27 jam = 22 menit."
+  },
+  {
+    "id": "g_525",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Kendaraan A berangkat dengan kecepatan 35 km/jam. 46 menit kemudian kendaraan B menyusul dengan kecepatan 58 km/jam. B menyusul A setelah ... menit (dihitung dari B berangkat)",
+    "options": [
+      "38",
+      "104",
+      "41",
+      "70"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jarak yang sudah ditempuh A saat B berangkat = 35 × 46/60 = 26.8333 km. Selisih kecepatan 58 − 35 = 23 km/jam. Waktu menyusul = 26.8333 ÷ 23 jam = 70 menit."
+  },
+  {
+    "id": "g_526",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp55 dibagi tiga orang dengan perbandingan 5 : 2 : 4. Bagian terbesar adalah ...",
+    "options": [
+      "-8",
+      "63",
+      "-16",
+      "25"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jumlah bagian = 11. Satu bagian = 55 ÷ 11 = 5. Bagian terbesar = 5 × 5 = 25."
+  },
+  {
+    "id": "g_527",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp88 dibagi tiga orang dengan perbandingan 2 : 4 : 5. Bagian terbesar adalah ...",
+    "options": [
+      "69",
+      "40",
+      "70",
+      "54"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jumlah bagian = 11. Satu bagian = 88 ÷ 11 = 8. Bagian terbesar = 5 × 8 = 40."
+  },
+  {
+    "id": "g_528",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp120 dibagi tiga orang dengan perbandingan 4 : 4 : 4. Bagian terbesar adalah ...",
+    "options": [
+      "24",
+      "94",
+      "40",
+      "20"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jumlah bagian = 12. Satu bagian = 120 ÷ 12 = 10. Bagian terbesar = 4 × 10 = 40."
+  },
+  {
+    "id": "g_529",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp260 dibagi tiga orang dengan perbandingan 4 : 4 : 5. Bagian terbesar adalah ...",
+    "options": [
+      "100",
+      "152",
+      "57",
+      "44"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jumlah bagian = 13. Satu bagian = 260 ÷ 13 = 20. Bagian terbesar = 5 × 20 = 100."
+  },
+  {
+    "id": "g_530",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp144 dibagi tiga orang dengan perbandingan 2 : 4 : 3. Bagian terbesar adalah ...",
+    "options": [
+      "34",
+      "64",
+      "89",
+      "68"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jumlah bagian = 9. Satu bagian = 144 ÷ 9 = 16. Bagian terbesar = 4 × 16 = 64."
+  },
+  {
+    "id": "g_531",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp140 dibagi tiga orang dengan perbandingan 2 : 2 : 6. Bagian terbesar adalah ...",
+    "options": [
+      "70",
+      "84",
+      "29",
+      "79"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jumlah bagian = 10. Satu bagian = 140 ÷ 10 = 14. Bagian terbesar = 6 × 14 = 84."
+  },
+  {
+    "id": "g_532",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp100 dibagi tiga orang dengan perbandingan 2 : 5 : 3. Bagian terbesar adalah ...",
+    "options": [
+      "78",
+      "50",
+      "24",
+      "8"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jumlah bagian = 10. Satu bagian = 100 ÷ 10 = 10. Bagian terbesar = 5 × 10 = 50."
+  },
+  {
+    "id": "g_533",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp216 dibagi tiga orang dengan perbandingan 3 : 5 : 4. Bagian terbesar adalah ...",
+    "options": [
+      "90",
+      "42",
+      "65",
+      "111"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jumlah bagian = 12. Satu bagian = 216 ÷ 12 = 18. Bagian terbesar = 5 × 18 = 90."
+  },
+  {
+    "id": "g_534",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp55 dibagi tiga orang dengan perbandingan 2 : 5 : 4. Bagian terbesar adalah ...",
+    "options": [
+      "25",
+      "-34",
+      "-21",
+      "11"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jumlah bagian = 11. Satu bagian = 55 ÷ 11 = 5. Bagian terbesar = 5 × 5 = 25."
+  },
+  {
+    "id": "g_535",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp154 dibagi tiga orang dengan perbandingan 5 : 3 : 6. Bagian terbesar adalah ...",
+    "options": [
+      "124",
+      "21",
+      "28",
+      "66"
+    ],
+    "correctIndex": 3,
+    "explanation": "Jumlah bagian = 14. Satu bagian = 154 ÷ 14 = 11. Bagian terbesar = 6 × 11 = 66."
+  },
+  {
+    "id": "g_536",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp156 dibagi tiga orang dengan perbandingan 3 : 4 : 5. Bagian terbesar adalah ...",
+    "options": [
+      "65",
+      "32",
+      "156",
+      "66"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jumlah bagian = 12. Satu bagian = 156 ÷ 12 = 13. Bagian terbesar = 5 × 13 = 65."
+  },
+  {
+    "id": "g_537",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Uang Rp180 dibagi tiga orang dengan perbandingan 5 : 3 : 4. Bagian terbesar adalah ...",
+    "options": [
+      "75",
+      "28",
+      "85",
+      "126"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jumlah bagian = 12. Satu bagian = 180 ÷ 12 = 15. Bagian terbesar = 5 × 15 = 75."
+  },
+  {
+    "id": "g_538",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² − 15x + 56 = 0 adalah ...",
+    "options": [
+      "39",
+      "8",
+      "63",
+      "52"
+    ],
+    "correctIndex": 1,
+    "explanation": "Persamaan memfaktorkan menjadi (x − 8)(x − 7) = 0, sehingga akarnya 8 dan 7."
+  },
+  {
+    "id": "g_539",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² + 7x − 8 = 0 adalah ...",
+    "options": [
+      "-4",
+      "2",
+      "58",
+      "1"
+    ],
+    "correctIndex": 3,
+    "explanation": "Persamaan memfaktorkan menjadi (x − 1)(x − -8) = 0, sehingga akarnya 1 dan -8."
+  },
+  {
+    "id": "g_540",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² + 13x + 40 = 0 adalah ...",
+    "options": [
+      "-35",
+      "-55",
+      "-43",
+      "-5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Persamaan memfaktorkan menjadi (x − -5)(x − -8) = 0, sehingga akarnya -5 dan -8."
+  },
+  {
+    "id": "g_541",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² − 14x + 49 = 0 adalah ...",
+    "options": [
+      "-30",
+      "7",
+      "42",
+      "28"
+    ],
+    "correctIndex": 1,
+    "explanation": "Persamaan memfaktorkan menjadi (x − 7)(x − 7) = 0, sehingga akarnya 7 dan 7."
+  },
+  {
+    "id": "g_542",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² − 11x + 28 = 0 adalah ...",
+    "options": [
+      "4",
+      "26",
+      "-36",
+      "-1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Persamaan memfaktorkan menjadi (x − 4)(x − 7) = 0, sehingga akarnya 4 dan 7."
+  },
+  {
+    "id": "g_543",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² − 11x + 28 = 0 adalah ...",
+    "options": [
+      "56",
+      "18",
+      "-25",
+      "4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Persamaan memfaktorkan menjadi (x − 4)(x − 7) = 0, sehingga akarnya 4 dan 7."
+  },
+  {
+    "id": "g_544",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² + 3x − 10 = 0 adalah ...",
+    "options": [
+      "-5",
+      "-40",
+      "45",
+      "-27"
+    ],
+    "correctIndex": 0,
+    "explanation": "Persamaan memfaktorkan menjadi (x − -5)(x − 2) = 0, sehingga akarnya -5 dan 2."
+  },
+  {
+    "id": "g_545",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² + 11x + 28 = 0 adalah ...",
+    "options": [
+      "-58",
+      "-4",
+      "-2",
+      "19"
+    ],
+    "correctIndex": 1,
+    "explanation": "Persamaan memfaktorkan menjadi (x − -4)(x − -7) = 0, sehingga akarnya -4 dan -7."
+  },
+  {
+    "id": "g_546",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² + 6x − 7 = 0 adalah ...",
+    "options": [
+      "-21",
+      "51",
+      "-44",
+      "-7"
+    ],
+    "correctIndex": 3,
+    "explanation": "Persamaan memfaktorkan menjadi (x − -7)(x − 1) = 0, sehingga akarnya -7 dan 1."
+  },
+  {
+    "id": "g_547",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Salah satu akar persamaan x² + 3x − 4 = 0 adalah ...",
+    "options": [
+      "29",
+      "-32",
+      "-19",
+      "-4"
+    ],
+    "correctIndex": 3,
+    "explanation": "Persamaan memfaktorkan menjadi (x − -4)(x − 1) = 0, sehingga akarnya -4 dan 1."
+  },
+  {
+    "id": "g_548",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 6 liter/menit. Volume air setelah 39 menit adalah ... liter",
+    "options": [
+      "234",
+      "1170",
+      "186",
+      "257"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume = debit × waktu = 6 × 39 = 234 liter."
+  },
+  {
+    "id": "g_549",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 7 liter/menit. Volume air setelah 16 menit adalah ... liter",
+    "options": [
+      "60",
+      "110",
+      "148",
+      "112"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume = debit × waktu = 7 × 16 = 112 liter."
+  },
+  {
+    "id": "g_550",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 5 liter/menit. Volume air setelah 31 menit adalah ... liter",
+    "options": [
+      "209",
+      "161",
+      "204",
+      "155"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume = debit × waktu = 5 × 31 = 155 liter."
+  },
+  {
+    "id": "g_551",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 2 liter/menit. Volume air setelah 7 menit adalah ... liter",
+    "options": [
+      "14",
+      "45",
+      "-40",
+      "25"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume = debit × waktu = 2 × 7 = 14 liter."
+  },
+  {
+    "id": "g_552",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 4 liter/menit. Volume air setelah 12 menit adalah ... liter",
+    "options": [
+      "48",
+      "-7",
+      "6",
+      "15"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume = debit × waktu = 4 × 12 = 48 liter."
+  },
+  {
+    "id": "g_553",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 10 liter/menit. Volume air setelah 36 menit adalah ... liter",
+    "options": [
+      "360",
+      "419",
+      "373",
+      "387"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume = debit × waktu = 10 × 36 = 360 liter."
+  },
+  {
+    "id": "g_554",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 6 liter/menit. Volume air setelah 13 menit adalah ... liter",
+    "options": [
+      "59",
+      "37",
+      "87",
+      "78"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume = debit × waktu = 6 × 13 = 78 liter."
+  },
+  {
+    "id": "g_555",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 5 liter/menit. Volume air setelah 22 menit adalah ... liter",
+    "options": [
+      "110",
+      "155",
+      "121",
+      "158"
+    ],
+    "correctIndex": 0,
+    "explanation": "Volume = debit × waktu = 5 × 22 = 110 liter."
+  },
+  {
+    "id": "g_556",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 6 liter/menit. Volume air setelah 9 menit adalah ... liter",
+    "options": [
+      "7",
+      "65",
+      "109",
+      "54"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume = debit × waktu = 6 × 9 = 54 liter."
+  },
+  {
+    "id": "g_557",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Umum (Semua Jenjang)",
+    "question": "Sebuah keran mengalirkan air dengan debit 6 liter/menit. Volume air setelah 10 menit adalah ... liter",
+    "options": [
+      "107",
+      "65",
+      "92",
+      "60"
+    ],
+    "correctIndex": 3,
+    "explanation": "Volume = debit × waktu = 6 × 10 = 60 liter."
+  },
+  {
+    "id": "g_558",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 8 orang calon, akan dipilih 3 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "92",
+      "56",
+      "40",
+      "62"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kombinasi C(8,3) = 8!/(3!(n−k)!) = 56."
+  },
+  {
+    "id": "g_559",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 8 orang calon, akan dipilih 2 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "1",
+      "58",
+      "140",
+      "28"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kombinasi C(8,2) = 8!/(2!(n−k)!) = 28."
+  },
+  {
+    "id": "g_560",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 7 orang calon, akan dipilih 3 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "85",
+      "35",
+      "7",
+      "-21"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kombinasi C(7,3) = 7!/(3!(n−k)!) = 35."
+  },
+  {
+    "id": "g_561",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 7 orang calon, akan dipilih 2 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "-24",
+      "-23",
+      "105",
+      "21"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kombinasi C(7,2) = 7!/(2!(n−k)!) = 21."
+  },
+  {
+    "id": "g_562",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 5 orang calon, akan dipilih 2 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "45",
+      "34",
+      "-17",
+      "10"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kombinasi C(5,2) = 5!/(2!(n−k)!) = 10."
+  },
+  {
+    "id": "g_563",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 7 orang calon, akan dipilih 2 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "105",
+      "37",
+      "-28",
+      "21"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kombinasi C(7,2) = 7!/(2!(n−k)!) = 21."
+  },
+  {
+    "id": "g_564",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 8 orang calon, akan dipilih 3 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "97",
+      "85",
+      "88",
+      "56"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kombinasi C(8,3) = 8!/(3!(n−k)!) = 56."
+  },
+  {
+    "id": "g_565",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 6 orang calon, akan dipilih 3 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "-10",
+      "20",
+      "120",
+      "61"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kombinasi C(6,3) = 6!/(3!(n−k)!) = 20."
+  },
+  {
+    "id": "g_566",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 6 orang calon, akan dipilih 3 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "53",
+      "20",
+      "10",
+      "58"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kombinasi C(6,3) = 6!/(3!(n−k)!) = 20."
+  },
+  {
+    "id": "g_567",
+    "category": "potensi",
+    "subtopic": "numerik",
+    "type": "mcq",
+    "levelTag": "Menantang (HOTS)",
+    "question": "Dari 7 orang calon, akan dipilih 2 orang tanpa memperhatikan urutan. Banyak cara memilihnya adalah ...",
+    "options": [
+      "2520",
+      "77",
+      "76",
+      "21"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kombinasi C(7,2) = 7!/(2!(n−k)!) = 21."
   }
 ];
