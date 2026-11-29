@@ -37,6 +37,7 @@ export const CATEGORY_META = {
 export const SUBTOPIC_LABELS = {
   verbal: 'Penalaran Verbal',
   numerik: 'Penalaran Numerik',
+  logika: 'Penalaran Logika',
   figural: 'Penalaran Figural',
   kepribadian: 'Kepribadian & Konsistensi',
   integritas: 'Integritas',

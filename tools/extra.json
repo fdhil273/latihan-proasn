@@ -1,0 +1,332 @@
+[
+ {
+  "q": "Proses evaluasi yang berlangsung terus menerus dalam rangka pengendalian mutu layanan disebut dengan…",
+  "o": {
+   "A": "Pengendalian mutu layanan",
+   "B": "Perencanaan mutu layanan",
+   "C": "Pengelolaan mutu layanan",
+   "D": "Pemantauan mutu layanan"
+  },
+  "a": "D",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Sekumpulan data yang sudah diolah dan diorganisasikan dengan cara tertentu hingga memiliki arti bagi penerima disebut…",
+  "o": {
+   "A": "Informasi",
+   "B": "Konten",
+   "C": "Bahan",
+   "D": "Data"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Disebut apakah bentuk komunikasi verbal dengan mengucapkan kata-kata langsung kepada lawan bicara?",
+  "o": {
+   "A": "Komunikasi tidak langsung",
+   "B": "Komunikasi interpersonal",
+   "C": "Komunikasi lisan",
+   "D": "Komunikasi tulisan"
+  },
+  "a": "C",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Berikut yang bukan manfaat yang dapat diperoleh dari perencanaan yang efektif adalah…",
+  "o": {
+   "A": "Dapat mengidentifikasi hambatan dan ancaman yang potensial terjadi",
+   "B": "Menghindari adanya keinginan pertumbuhan yang tidak terkendali",
+   "C": "Kegiatan dapat dilaksanakan secara efektif dan efisien",
+   "D": "Memberikan data dan informasi hasil yang sudah dicapai"
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Salah satu ciri orang berintegritas adalah…",
+  "o": {
+   "A": "Melakukan proses yang benar untuk hasil yang benar",
+   "B": "Melaksanakan tugas sesuai keinginan pimpinan",
+   "C": "Menjalankan perintah berdasarkan arahan",
+   "D": "Melaksanakan tugas di bawah kendali pimpinan"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Penyelenggara pemerintah sebagai primus interpares. Apakah maksud pernyataan tersebut?",
+  "o": {
+   "A": "Mengharuskan ekesekutif untuk menyelenggarakan demokrasi",
+   "B": "Mempertahankan kesatuan dan persatuan bangsa",
+   "C": "Mengedepankan kedaulatan negara bangsa",
+   "D": "Mengetahui kesesuaian dengan kepentingan masyarakat"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Berikut yang bukan ciri inovasi adalah…",
+  "o": {
+   "A": "Mempunyai ciri khas yang datang dari ide ataupun gagasan",
+   "B": "Membutuhkan biaya yang besar untuk mengembangkannya",
+   "C": "Punya tujuan dan target yang ingin dicapai",
+   "D": "Dilakukan melalui program yang terencana"
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Apa tujuan penerapan berpikir konseptual?",
+  "o": {
+   "A": "Memecahkan masalah dengan upaya jalan keluarnya",
+   "B": "Menganalisis masalah dengan menetapkan rumusan masalah",
+   "C": "Mengidentifikasi masalah dengan membandingkan kenyataan",
+   "D": "Merumuskan masalah dengan mengajukan hipotesis pemecahan"
+  },
+  "a": "C",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Salah satu sifat dari sebuah perencanaan yang baik adalah…",
+  "o": {
+   "A": "Mampu diubah sesuai keinginan pengguna",
+   "B": "Dikelola secara intensif agar tetap berada di jalurnya",
+   "C": "Selalu diawasi dengan ketat agar sesuai target",
+   "D": "Hanya dimiliki pimpinan yang punya otoritas"
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Masyarakat Indonesia sering disebut etnik pluralistik karena merupakan masyarakat…",
+  "o": {
+   "A": "Beraneka ragam adat istiadat",
+   "B": "Persatuan suku bangsanya kuat",
+   "C": "Terdiri dari aneka ragam suku bangsa",
+   "D": "Agama dan kepercayaan variatif"
+  },
+  "a": "C",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Berikut bukan prinsip etika profesi adalah…",
+  "o": {
+   "A": "Akuntabilitas",
+   "B": "Otonomi",
+   "C": "Keadilan",
+   "D": "Berdiskusi"
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Kompetensi kerja sama memberi penekaranan pada peran individu yang terlibat dalam kerja sama tim sebagai…",
+  "o": {
+   "A": "Pemimpin",
+   "B": "Anggota kelompok",
+   "C": "Bawahan",
+   "D": "Sejawat"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Dalam dimensi pelayanan, keinginan para petugas untuk membantu masyarakat dan memberi pelayanan yang cepat dan tepat serta tahu keinginan mereka disebut…",
+  "o": {
+   "A": "Daya tanggap",
+   "B": "Daya saing",
+   "C": "Daya dukung",
+   "D": "Daya tahan"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Kemampuan identifikasi pola atau hubungan yang tidak tampak jelas disebut…",
+  "o": {
+   "A": "Berpikir tekstual",
+   "B": "Berpikir konseptual",
+   "C": "Berpikir kontekstual",
+   "D": "Berpikir strategik"
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Perilaku umum yang biasa dilakukan konsumen dalam mencari, membeli, menggunakan, dan mengevaluasi produk pelayanan disebut…",
+  "o": {
+   "A": "Kebutuhan konsumen",
+   "B": "Kebiasaan konsumen",
+   "C": "Perilaku konsumen",
+   "D": "Kesenangan konsumen"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Aktivitas yang dikelola dan dilakukan sekelompok orang yang tergabung dalam satu organisasi untuk mencapai tujuan tertentu disebut…",
+  "o": {
+   "A": "Kerja tuntas tim",
+   "B": "Kerja keras tim",
+   "C": "Kerja sama tim",
+   "D": "Kerja ikhlas tim"
+  },
+  "a": "C",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Apa wujud sikap integritas dalam dunia kerja",
+  "o": {
+   "A": "Hasil kerja baik",
+   "B": "Persaingan kerja",
+   "C": "Kolaborasi dengan eksternal",
+   "D": "Menghargai konsumen"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Konsep pelayanan prima yang berkaitan dengan kondisi seseorang, baik fisik maupun non-fisik adalah…",
+  "o": {
+   "A": "Perhatian",
+   "B": "Penampilan",
+   "C": "Tindakan",
+   "D": "Kemampuan"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Usaha untuk mengamati secara rinci sesuatu dengan menguraikan komponen pembentuknya untuk dikaji lebih lanjut disebut…",
+  "o": {
+   "A": "Analisis",
+   "B": "Kolaborasi",
+   "C": "Evaluasi",
+   "D": "Pengamatan"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Etika komunikasi dalam pelayanan publik melibatkan…",
+  "o": {
+   "A": "Sikap sopan dan profesional",
+   "B": "Persaingan kerja",
+   "C": "Kolaborasi dengan dunia luar",
+   "D": "Mengganti atasan"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Cara efektif mengelola waktu kerja ASN adalah…",
+  "o": {
+   "A": "Mengkaji ulang pembagian kerja",
+   "B": "Membuat jadwal prioritas dan mematuhi tenggat waktu",
+   "C": "Menyuruh rekan kerja",
+   "D": "Delegasi dari atasan"
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Dalam kerja tim, ASN diharapkan…",
+  "o": {
+   "A": "Menyerahkan pada orang lain",
+   "B": "Membantu dan mendukung rekan kerja",
+   "C": "Memberi nasihat pada orang lain",
+   "D": "Memerintahkan orang luar"
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Contoh kompeteni manajerial dalam ASN adalah…",
+  "o": {
+   "A": "Kemampuan mengambil keputusan dan memimpin tim",
+   "B": "Kemampuan menyerahkan urusan pada orang lain",
+   "C": "Kemampuan mengkaji kegiatan",
+   "D": "Kemampuan mengkritik orang lain"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Apa tujuan utama manajemen talenta ASN?",
+  "o": {
+   "A": "Menyiapkan naik jabatan",
+   "B": "Menambah terkenal",
+   "C": "Mengelola pengembangan kompetensi dan karier asn",
+   "D": "Memberi informasi pada dunia luar"
+  },
+  "a": "C",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Literasi digital dalam konteks ASN adalah…",
+  "o": {
+   "A": "Kemampuan memahami dan menggunakan teknologi informasi",
+   "B": "Kemampuan memahami sosial media",
+   "C": "Kemampuan menghindari hoax",
+   "D": "Kemampuan memproduksi konten"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Tim Anda terlambat menyelesaikan proyek karena koordinasi yang buruk. Apa langkah pertama Anda?",
+  "o": {
+   "A": "Menyalahkan anggota tim yang tidak aktif.",
+   "B": "Melakukan evaluasi penyebab keterlambatan bersama tim.",
+   "C": "Menyerahkan tanggung jawab pada bawahan.",
+   "D": "Membuat laporan tanpa analisis penyebab."
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Anda memiliki dua bawahan dengan kemampuan yang berbedA.Agar pekerjaan optimal, Anda...",
+  "o": {
+   "A": "Memberi tugas acak tanpa melihat kemampuan.",
+   "B": "Membagi tugas sesuai kompetensi masing-masing.",
+   "C": "Memberi tugas berat pada yang lebih pandai saja.",
+   "D": "Meminta mereka bekerja sama tanpa arahan."
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Saat rapat, ada anggota yang selalu mendominasi. Sikap Anda...",
+  "o": {
+   "A": "Membiarkannya karena ia berpengalaman.",
+   "B": "Mengingatkan dengan sopan agar semua punya kesempatan bicara.",
+   "C": "Mengabaikannya dan tetap melanjutkan agenda.",
+   "D": "Memintanya diam tanpa penjelasan."
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Dalam tim Anda ada konflik personal. Sebagai pemimpin, Anda akan...",
+  "o": {
+   "A": "Membiarkan konflik mereda dengan sendirinya.",
+   "B": "Memfasilitasi mediasi agar masalah selesai secara adil.",
+   "C": "Menegur salah satu pihak saja.",
+   "D": "Melaporkannya tanpa mencari solusi."
+  },
+  "a": "B",
+  "src": "tirto.txt"
+ },
+ {
+  "q": "Computer Assisted Competency Test (CACT) bertujuan untuk…",
+  "o": {
+   "A": "Menilai potensi dan kompetensi ASN secara akurat",
+   "B": "Memimpin kenaikan jabatan",
+   "C": "Menyelenggarakan kolaborasi",
+   "D": "Menyediakan ruang potensi"
+  },
+  "a": "A",
+  "src": "tirto.txt"
+ }
+]

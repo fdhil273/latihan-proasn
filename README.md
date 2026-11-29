@@ -5,11 +5,10 @@ Aplikasi web statis ramah layar HP dan orang tua untuk membantu persiapan **Ujia
 ## Fitur Utama
 
 - **Ringkasan & Materi Resmi SE Kepala BKN No. 6 Tahun 2026**: Cakupan 5 aspek / 16 subtes (621 soal, maksimal 180 menit), panduan 8 Kompetensi Manajerial + 1 Sosial Kultural (*PermenPANRB No. 38 Tahun 2017*), 4 Pilar Literasi Digital ASN, strategi Tes Potensi, Tripatha Karier & Talent DNA, serta Checklist Persiapan Besok Pagi.
-- **Bank Soal 100 Butir**:
-  - 30 soal **Tes Potensi** (Verbal, Numerik, Figural SVG kontras tinggi, Kepribadian)
-  - 30 soal **Mansoskul SJT berskor berjenjang 1–4** (15 soal Level 2–3 Pengawas/JF Muda & 15 soal Level 3–4 Administrator/JF Madya)
-  - 25 soal **Literasi Digital** (Cakap, Aman, Budaya, Etika Digital ASN)
-  - 15 butir **Kuesioner Tripatha Karier & Talent DNA** dengan penghitung konsistensi jawaban
+- **Bank Soal 730 Butir**:
+  - 100 soal terkurasi (Tes Potensi Verbal/Numerik/Figural/Kepribadian, Mansoskul SJT berskor 1–4, Literasi Digital, kuesioner Tripatha/Talent DNA)
+  - 436 soal **hasil-generasi** (Numerik 344, Penalaran Logika 70, Verbal HOTS 22) — kunci jawaban dihitung otomatis, bukan dikarang
+  - 194 soal **contoh publik** (Tribunnews/Tirto) untuk Mansoskul, Kepribadian, dan Literasi Digital
 - **Pembelajaran Adaptif (`localStorage`)**: Melacak kekuatan/kelemahan tiap subtopik secara otomatis, memprioritaskan soal yang pernah keliru atau nilainya rendah, serta menampilkan perkiraan kesiapan & posisi *9-Box Talent Matrix*.
 - **Simulasi Mini CAT ProASN**: Timer hitung mundur, panel navigasi nomor soal otentik (**Merah** = belum dijawab, **Hijau** = sudah dijawab), konfirmasi selesai, survei kepuasan layanan mini, dan laporan pembahasan lengkap.
 - **Tutor AI & Generator Soal Adaptif Bawaan**: Langsung siap pakai tanpa menu pengaturan tambahan, membantu menjelaskan soal yang membingungkan secara sederhana dan membuat soal adaptif baru sesuai kelemahan pengguna (dengan fallback offline otomatis bila koneksi internet terganggu).

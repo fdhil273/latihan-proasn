@@ -1,0 +1,1905 @@
+[
+ {
+  "cat": "Mansoskul",
+  "q": "Rekan kerja menawari Anda \"bagi hasil\" dari proyek pengadaan yang sedang ditangani. Sikap Anda?",
+  "o": {
+   "A": "Menerima karena semua orang melakukannya",
+   "B": "Menolak tegas dan melaporkan sesuai prosedur",
+   "C": "Menerima tapi merahasiakannya",
+   "D": "Menolak tanpa melaporkan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda menemukan kesalahan dalam laporan yang sudah diserahkan ke atasan dan berpotensi memengaruhi keputusan penting. Langkah Anda?",
+  "o": {
+   "A": "Membiarkan karena laporan sudah terkirim",
+   "B": "Segera melaporkan kesalahan dan mengajukan koreksi",
+   "C": "Menunggu ada yang menyadari sendiri",
+   "D": "Memperbaiki diam-diam tanpa memberi tahu"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda diminta menandatangani dokumen yang datanya belum sepenuhnya Anda verifikasi. Anda?",
+  "o": {
+   "A": "Menandatangani agar proses tidak terhambat",
+   "B": "Meminta waktu untuk verifikasi sebelum menandatangani",
+   "C": "Menandatangani lalu memverifikasi belakangan",
+   "D": "Menolak tanpa penjelasan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Menjaga integritas dalam bekerja berarti bersikap konsisten antara ucapan dan tindakan, terutama saat:",
+  "o": {
+   "A": "Diawasi atasan",
+   "B": "Tidak ada yang mengawasi",
+   "C": "Ada insentif tambahan",
+   "D": "Situasi menguntungkan diri sendiri"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda mengetahui atasan melakukan pelanggaran, namun posisi Anda jauh lebih rendah. Sikap paling tepat?",
+  "o": {
+   "A": "Diam karena takut berisiko",
+   "B": "Melaporkan melalui jalur atau mekanisme pengaduan yang tersedia",
+   "C": "Menyebarkan ke rekan kerja lain",
+   "D": "Mengancam akan membongkar jika tidak diberi kompensasi"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Tim Anda terdiri atas anggota dengan latar belakang keahlian berbeda dan sering berselisih pendapat. Langkah Anda?",
+  "o": {
+   "A": "Membiarkan konflik selesai sendiri",
+   "B": "Memfasilitasi diskusi agar perbedaan menjadi kekuatan tim",
+   "C": "Memilih bekerja sendiri saja",
+   "D": "Melapor ke atasan agar tim dibubarkan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Rekan kerja meminta bantuan menyelesaikan tugasnya karena kewalahan, sementara pekerjaan Anda sendiri juga menumpuk. Anda?",
+  "o": {
+   "A": "Menolak karena bukan tanggung jawab Anda",
+   "B": "Membantu sebatas kapasitas sambil tetap menyelesaikan tugas sendiri",
+   "C": "Mengambil alih seluruh tugasnya",
+   "D": "Mengabaikan permintaan tersebut"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Kerja sama tim yang sehat ditandai dengan:",
+  "o": {
+   "A": "Semua anggota berpendapat sama",
+   "B": "Saling melengkapi kekurangan dan berbagi tanggung jawab",
+   "C": "Satu orang mendominasi keputusan",
+   "D": "Menghindari diskusi agar tidak ada konflik"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat proyek lintas unit mengalami hambatan koordinasi, langkah yang tepat?",
+  "o": {
+   "A": "Menyalahkan unit lain",
+   "B": "Membangun komunikasi terbuka antarunit untuk menyelaraskan langkah",
+   "C": "Bekerja sesuai bagian sendiri tanpa peduli unit lain",
+   "D": "Melapor ke pimpinan tanpa mencoba menyelesaikan terlebih dahulu"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda mendapati kontribusi Anda dalam tim kurang diakui dibanding rekan lain. Sikap yang tepat?",
+  "o": {
+   "A": "Mengurangi kontribusi selanjutnya",
+   "B": "Mengomunikasikan secara konstruktif kepada ketua tim",
+   "C": "Mengeluh kepada rekan lain di luar tim",
+   "D": "Diam dan menyimpan kekecewaan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda harus menyampaikan kebijakan baru yang tidak populer kepada bawahan. Pendekatan terbaik?",
+  "o": {
+   "A": "Menyampaikan tanpa penjelasan tambahan",
+   "B": "Menjelaskan latar belakang dan tujuan kebijakan secara transparan",
+   "C": "Menunda penyampaian selama mungkin",
+   "D": "Meminta orang lain yang menyampaikan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat berkomunikasi dengan warga yang emosional karena keluhan layanan, sikap yang tepat?",
+  "o": {
+   "A": "Membalas dengan nada tinggi",
+   "B": "Mendengarkan secara aktif dan merespons dengan tenang",
+   "C": "Mengabaikan keluhan",
+   "D": "Mengalihkan ke petugas lain tanpa penjelasan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Komunikasi efektif dalam organisasi ditandai dengan:",
+  "o": {
+   "A": "Informasi hanya mengalir satu arah dari atasan",
+   "B": "Pesan tersampaikan dengan jelas dan ada umpan balik dua arah",
+   "C": "Informasi disampaikan seminim mungkin",
+   "D": "Menghindari diskusi terbuka"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda menerima instruksi yang membingungkan dari atasan melalui pesan singkat. Langkah yang tepat?",
+  "o": {
+   "A": "Menebak-nebak maksudnya",
+   "B": "Mengonfirmasi ulang untuk memastikan pemahaman yang sama",
+   "C": "Mengerjakan sesuai interpretasi sendiri tanpa konfirmasi",
+   "D": "Mengabaikan instruksi tersebut"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Menyampaikan kritik kepada rekan kerja sebaiknya dilakukan dengan cara:",
+  "o": {
+   "A": "Di depan banyak orang agar menjadi pelajaran",
+   "B": "Empat mata, spesifik, dan berorientasi pada solusi",
+   "C": "Melalui pihak ketiga",
+   "D": "Menghindari kritik sama sekali"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Target kerja tahunan Anda berisiko tidak tercapai karena keterbatasan waktu. Langkah yang tepat?",
+  "o": {
+   "A": "Menurunkan standar kualitas demi mengejar target",
+   "B": "Menyusun ulang prioritas dan strategi kerja",
+   "C": "Membiarkan target tidak tercapai",
+   "D": "Meminta perpanjangan tanpa evaluasi penyebab"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Orientasi pada hasil yang baik tercermin dari sikap:",
+  "o": {
+   "A": "Bekerja sekadar menggugurkan kewajiban",
+   "B": "Fokus pada pencapaian tujuan dengan cara yang efisien dan bertanggung jawab",
+   "C": "Mengutamakan kecepatan tanpa memedulikan kualitas",
+   "D": "Bekerja keras tanpa arah yang jelas"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Setelah proyek selesai namun hasilnya kurang optimal, langkah yang tepat?",
+  "o": {
+   "A": "Menganggap proyek selesai dan melupakannya",
+   "B": "Mengevaluasi proses untuk perbaikan pada proyek berikutnya",
+   "C": "Mencari pihak yang bisa disalahkan",
+   "D": "Mengabaikan evaluasi karena proyek sudah lewat"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda diberi target ambisius dengan sumber daya terbatas. Sikap yang tepat?",
+  "o": {
+   "A": "Menolak target tanpa diskusi",
+   "B": "Mengomunikasikan keterbatasan sambil menyusun strategi yang realistis",
+   "C": "Menerima tanpa mempertimbangkan kapasitas",
+   "D": "Mengerjakan asal-asalan agar cepat selesai"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Indikator keberhasilan kerja yang berorientasi pada hasil sebaiknya bersifat:",
+  "o": {
+   "A": "Samar agar fleksibel",
+   "B": "Terukur, jelas, dan relevan dengan tujuan organisasi",
+   "C": "Ditentukan sepihak tanpa acuan",
+   "D": "Berubah-ubah sesuai suasana hati"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Warga datang mengurus dokumen namun persyaratan belum lengkap. Sikap pelayanan yang tepat?",
+  "o": {
+   "A": "Menolak tanpa penjelasan",
+   "B": "Menjelaskan kekurangan dan cara melengkapinya dengan sabar",
+   "C": "Mempersulit agar warga jera",
+   "D": "Meminta imbalan untuk mempercepat proses"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Prinsip utama pelayanan publik yang prima adalah:",
+  "o": {
+   "A": "Mengutamakan kecepatan meski mengabaikan ketepatan",
+   "B": "Responsif, adil, dan berorientasi pada kebutuhan masyarakat",
+   "C": "Melayani sesuai kedekatan personal",
+   "D": "Melayani seadanya sesuai standar minimal"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Menghadapi warga lanjut usia yang kesulitan memahami prosedur digital, sikap yang tepat?",
+  "o": {
+   "A": "Meminta mereka belajar sendiri",
+   "B": "Membantu dengan sabar dan memberi pendampingan langsung",
+   "C": "Menolak melayani karena bukan tanggung jawab Anda",
+   "D": "Menyuruh datang lagi lain waktu"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Pelayanan publik yang inklusif berarti mempertimbangkan:",
+  "o": {
+   "A": "Hanya kebutuhan mayoritas",
+   "B": "Keberagaman kebutuhan masyarakat, termasuk kelompok rentan",
+   "C": "Efisiensi anggaran semata",
+   "D": "Preferensi petugas pelayanan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat sistem layanan mengalami gangguan teknis dan antrean menumpuk, langkah yang tepat?",
+  "o": {
+   "A": "Membiarkan warga menunggu tanpa informasi",
+   "B": "Memberi informasi yang jelas dan solusi alternatif kepada warga",
+   "C": "Menutup layanan tanpa pemberitahuan",
+   "D": "Menyalahkan sistem tanpa mencari solusi"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda melihat bawahan memiliki potensi namun belum percaya diri mengambil tanggung jawab yang lebih besar. Langkah yang tepat?",
+  "o": {
+   "A": "Membiarkan saja",
+   "B": "Memberi kesempatan secara bertahap disertai bimbingan",
+   "C": "Langsung memberi tanggung jawab besar tanpa persiapan",
+   "D": "Mengabaikan potensi tersebut"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Pengembangan diri berkelanjutan penting bagi ASN karena:",
+  "o": {
+   "A": "Menambah gelar akademik semata",
+   "B": "Menjaga relevansi kompetensi dengan tuntutan tugas yang terus berubah",
+   "C": "Memenuhi syarat administratif",
+   "D": "Meningkatkan gengsi di lingkungan kerja"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda mendapat umpan balik bahwa keterampilan tertentu perlu ditingkatkan. Sikap yang tepat?",
+  "o": {
+   "A": "Mengabaikan karena merasa sudah cukup baik",
+   "B": "Menerima secara terbuka dan menyusun rencana pengembangan",
+   "C": "Membela diri",
+   "D": "Menyalahkan metode penilaian"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Sebagai atasan, cara efektif mengembangkan potensi anggota tim adalah:",
+  "o": {
+   "A": "Memberi seluruh tugas sulit tanpa arahan",
+   "B": "Memberi tantangan sesuai kapasitas disertai mentoring",
+   "C": "Membiarkan anggota belajar sendiri tanpa dukungan",
+   "D": "Fokus hanya pada anggota berkinerja tinggi"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Budaya belajar yang sehat dalam organisasi ditandai dengan:",
+  "o": {
+   "A": "Menghindari kesalahan dengan cara membatasi eksplorasi",
+   "B": "Keterbukaan terhadap masukan dan kesempatan mencoba hal baru",
+   "C": "Menghukum kesalahan tanpa proses pembelajaran",
+   "D": "Standardisasi tanpa ruang inovasi"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Instansi Anda menerapkan sistem kerja digital baru yang menggantikan sistem manual. Sikap yang tepat?",
+  "o": {
+   "A": "Menolak dan tetap menggunakan cara lama",
+   "B": "Mempelajari sistem baru dan beradaptasi secara proaktif",
+   "C": "Menunggu rekan lain menguasai lebih dulu",
+   "D": "Mengeluh tanpa berusaha memahami"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Mengelola perubahan yang efektif melibatkan:",
+  "o": {
+   "A": "Memaksakan perubahan tanpa penjelasan",
+   "B": "Komunikasi yang jelas, keterlibatan tim, dan pendampingan selama transisi",
+   "C": "Mengabaikan resistensi dari anggota tim",
+   "D": "Menunda perubahan selama mungkin"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Sebagian anggota tim menolak perubahan kebijakan baru karena nyaman dengan cara lama. Langkah yang tepat sebagai pemimpin?",
+  "o": {
+   "A": "Memaksakan tanpa dialog",
+   "B": "Menjelaskan manfaat perubahan dan mendengarkan kekhawatiran mereka",
+   "C": "Mengabaikan penolakan",
+   "D": "Mengganti anggota yang menolak tanpa alasan jelas"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda memimpin unit yang sedang menghadapi tekanan target kinerja tinggi dari pimpinan, sementara data lapangan menunjukkan keterbatasan sumber daya. Langkah terbaik Anda?",
+  "o": {
+   "A": "Memaksakan target tanpa penyesuaian",
+   "B": "Menyusun ulang prioritas, menyampaikan kondisi secara objektif, dan mengajukan alternatif strategi",
+   "C": "Menurunkan target secara sepihak",
+   "D": "Menunggu arahan lebih lanjut tanpa inisiatif"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Terdapat perbedaan pandangan yang tajam antara dua kepala seksi di bawah Anda mengenai alokasi anggaran. Bagaimana Anda menyikapinya?",
+  "o": {
+   "A": "Memilih salah satu pendapat yang lebih senior",
+   "B": "Memfasilitasi diskusi berbasis data dan kepentingan organisasi",
+   "C": "Membiarkan mereka menyelesaikan sendiri",
+   "D": "Melaporkan langsung ke atasan tanpa mediasi"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda diminta menandatangani laporan kinerja yang Anda ketahui mengandung data yang kurang akurat demi memenuhi tenggat waktu. Sikap Anda?",
+  "o": {
+   "A": "Menandatangani demi kelancaran",
+   "B": "Menolak dan meminta perbaikan data terlebih dahulu",
+   "C": "Menandatangani dengan catatan internal",
+   "D": "Mendelegasikan penandatanganan ke bawahan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat memimpin rapat koordinasi lintas unit, seorang peserta dominan dan menghambat partisipasi anggota lain. Tindakan Anda?",
+  "o": {
+   "A": "Membiarkan agar rapat cepat selesai",
+   "B": "Mengatur giliran berbicara agar semua pihak mendapat kesempatan",
+   "C": "Menghentikan rapat",
+   "D": "Meminta peserta dominan keluar"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Unit Anda mendapat keluhan berulang dari masyarakat terkait pelayanan. Langkah strategis yang tepat?",
+  "o": {
+   "A": "Mempertahankan prosedur yang ada",
+   "B": "Melakukan evaluasi menyeluruh dan menyusun rencana perbaikan berbasis keluhan",
+   "C": "Menyalahkan petugas lapangan",
+   "D": "Mengurangi volume pelayanan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda menemukan indikasi pelanggaran integritas oleh salah satu pejabat di unit Anda. Tindakan yang paling tepat?",
+  "o": {
+   "A": "Menyelesaikan secara kekeluargaan tanpa dokumentasi",
+   "B": "Menindak sesuai mekanisme dan prosedur yang berlaku",
+   "C": "Mengabaikan karena belum ada bukti kuat",
+   "D": "Menyebarkan informasi ke pihak eksternal"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Dalam kondisi perubahan kebijakan nasional yang berdampak besar pada operasional unit, sikap yang tepat sebagai administrator?",
+  "o": {
+   "A": "Menunggu petunjuk teknis lengkap baru bertindak",
+   "B": "Memimpin adaptasi secara proaktif sambil memastikan pemahaman tim",
+   "C": "Menolak perubahan karena memberatkan",
+   "D": "Menerapkan perubahan tanpa sosialisasi"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda harus memutuskan alokasi sumber daya terbatas antara dua program yang sama-sama penting. Pendekatan terbaik?",
+  "o": {
+   "A": "Membagi rata tanpa analisis",
+   "B": "Menggunakan kriteria objektif berbasis prioritas organisasi dan dampak",
+   "C": "Memilih program yang paling mudah dilaksanakan",
+   "D": "Menunda keputusan sampai ada anggaran tambahan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Seorang bawahan menunjukkan potensi tinggi namun sering menolak tugas baru karena takut gagal. Langkah pengembangan yang tepat?",
+  "o": {
+   "A": "Memaksa menerima tugas berat",
+   "B": "Memberikan tantangan bertahap disertai pendampingan dan umpan balik",
+   "C": "Mengalihkan potensi ke orang lain",
+   "D": "Membiarkan sampai ia siap sendiri"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat terjadi konflik kepentingan antara kebutuhan masyarakat dan tekanan dari pihak tertentu, prinsip yang harus dipegang?",
+  "o": {
+   "A": "Mengikuti pihak yang memiliki pengaruh lebih besar",
+   "B": "Mengutamakan kepentingan publik dan aturan yang berlaku",
+   "C": "Mencari kompromi yang menguntungkan pribadi",
+   "D": "Menghindari pengambilan keputusan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda memimpin implementasi sistem digital baru yang ditolak sebagian pegawai senior. Strategi yang efektif?",
+  "o": {
+   "A": "Memaksakan penerapan segera",
+   "B": "Melibatkan mereka dalam proses, memberikan pelatihan, dan menunjukkan manfaatnya",
+   "C": "Mengganti pegawai yang menolak",
+   "D": "Menunda implementasi tanpa batas"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Dalam rapat pimpinan, Anda memiliki data yang berbeda dengan usulan mayoritas. Sikap yang tepat?",
+  "o": {
+   "A": "Diam agar tidak dianggap menentang",
+   "B": "Menyampaikan data dan analisis secara konstruktif",
+   "C": "Menyampaikan di luar rapat kepada orang terdekat",
+   "D": "Mengikuti mayoritas tanpa menyampaikan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Kinerja salah satu unit di bawah Anda menurun signifikan. Langkah pertama yang tepat?",
+  "o": {
+   "A": "Memberikan sanksi langsung",
+   "B": "Melakukan diagnosis penyebab secara menyeluruh bersama tim terkait",
+   "C": "Mengganti seluruh personel",
+   "D": "Menutupi penurunan kinerja"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda diminta memberikan rekomendasi kebijakan yang berdampak pada kelompok masyarakat rentan. Pertimbangan utama Anda?",
+  "o": {
+   "A": "Efisiensi anggaran semata",
+   "B": "Keadilan, inklusivitas, dan dampak jangka panjang",
+   "C": "Kemudahan pelaksanaan",
+   "D": "Preferensi pihak yang paling vokal"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Rekan sejajar di unit lain enggan berkoordinasi meskipun program saling terkait. Pendekatan Anda?",
+  "o": {
+   "A": "Menghindari koordinasi",
+   "B": "Membangun komunikasi formal dan informal berbasis kepentingan bersama",
+   "C": "Melaporkan ke pimpinan tanpa upaya sendiri",
+   "D": "Bekerja sendiri tanpa melibatkan unit lain"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat menerima umpan balik negatif dari atasan mengenai gaya kepemimpinan Anda, respons terbaik?",
+  "o": {
+   "A": "Membela diri",
+   "B": "Menerima secara terbuka dan menyusun rencana perbaikan",
+   "C": "Mengabaikan karena merasa sudah benar",
+   "D": "Menyalahkan bawahan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Dalam kondisi krisis yang menuntut keputusan cepat dengan informasi terbatas, tindakan yang tepat?",
+  "o": {
+   "A": "Menunda sampai data lengkap",
+   "B": "Mengambil keputusan terbaik berdasarkan data yang tersedia sambil menyiapkan mekanisme evaluasi",
+   "C": "Melimpahkan sepenuhnya ke bawahan",
+   "D": "Memilih opsi paling aman tanpa pertimbangan dampak"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda menemukan bahwa target yang ditetapkan pimpinan sulit dicapai dengan kapasitas saat ini. Sikap yang profesional?",
+  "o": {
+   "A": "Menerima tanpa komentar",
+   "B": "Menyampaikan analisis kapasitas dan mengajukan usulan penyesuaian atau dukungan",
+   "C": "Menurunkan standar kualitas",
+   "D": "Menyalahkan target yang tidak realistis di depan publik"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Bagaimana cara terbaik memastikan nilai-nilai integritas tertanam di seluruh jajaran unit Anda?",
+  "o": {
+   "A": "Hanya memberikan himbauan tertulis",
+   "B": "Menjadi teladan, membangun sistem pengawasan, dan memberikan konsekuensi yang konsisten",
+   "C": "Mempercayakan sepenuhnya pada kesadaran individu",
+   "D": "Fokus hanya pada pelanggaran besar"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat terjadi gesekan antar kelompok masyarakat yang dilayani unit Anda, peran yang tepat sebagai administrator?",
+  "o": {
+   "A": "Berpihak pada kelompok mayoritas",
+   "B": "Menjadi fasilitator netral yang mendorong dialog dan solusi adil",
+   "C": "Menghindari keterlibatan",
+   "D": "Menyerahkan sepenuhnya ke pihak keamanan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda harus menilai kinerja bawahan yang memiliki hubungan personal baik dengan Anda. Prinsip yang dipegang?",
+  "o": {
+   "A": "Memberikan penilaian lebih tinggi",
+   "B": "Menilai secara objektif berdasarkan bukti kinerja",
+   "C": "Meminta orang lain yang menilai",
+   "D": "Menghindari penilaian"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Dalam merancang program pengembangan kompetensi tim, pendekatan yang efektif?",
+  "o": {
+   "A": "Menyeragamkan pelatihan untuk semua",
+   "B": "Berdasarkan hasil pemetaan kebutuhan dan potensi individu",
+   "C": "Mengikuti tren pelatihan yang sedang populer",
+   "D": "Fokus hanya pada pegawai berkinerja rendah"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Ketika kebijakan baru dari pusat dinilai kurang sesuai dengan kondisi lokal, langkah yang tepat?",
+  "o": {
+   "A": "Menolak menerapkan",
+   "B": "Menerapkan sambil memberikan masukan berbasis data dan usulan penyesuaian",
+   "C": "Mengabaikan kebijakan tersebut",
+   "D": "Menerapkan secara kaku tanpa mempertimbangkan konteks"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Seorang staf menyampaikan ide inovatif yang berisiko namun berpotensi meningkatkan pelayanan. Respons Anda?",
+  "o": {
+   "A": "Menolak karena berisiko",
+   "B": "Mengkaji kelayakan, mengelola risiko, dan mendukung uji coba terukur",
+   "C": "Meminta ide yang lebih aman",
+   "D": "Mengambil ide tersebut tanpa melibatkan staf"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Bagaimana Anda memastikan koordinasi lintas sektor berjalan efektif dalam program strategis?",
+  "o": {
+   "A": "Mengandalkan surat resmi semata",
+   "B": "Membangun mekanisme komunikasi rutin, kejelasan peran, dan komitmen bersama",
+   "C": "Menunggu inisiatif dari pihak lain",
+   "D": "Fokus hanya pada unit sendiri"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat menghadapi tekanan untuk mempercepat proses yang melanggar prosedur, sikap Anda?",
+  "o": {
+   "A": "Memenuhi permintaan demi hubungan baik",
+   "B": "Menolak dan menjelaskan konsekuensi serta prosedur yang benar",
+   "C": "Mencari celah agar tetap bisa dipercepat",
+   "D": "Mendelegasikan keputusan ke bawahan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Dalam membangun budaya kerja yang adaptif terhadap perubahan, fokus utama Anda sebagai pemimpin?",
+  "o": {
+   "A": "Memaksa kepatuhan",
+   "B": "Membangun pemahaman, partisipasi, dan kapasitas tim secara berkelanjutan",
+   "C": "Mengganti pegawai yang lambat beradaptasi",
+   "D": "Menunggu perubahan stabil baru bertindak"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda menerima laporan bahwa ada praktik diskriminasi dalam pelayanan di unit Anda. Tindakan segera yang tepat?",
+  "o": {
+   "A": "Menunggu laporan formal lebih lengkap",
+   "B": "Melakukan verifikasi dan menindak secara tegas sesuai aturan",
+   "C": "Memberi peringatan lisan saja",
+   "D": "Mengabaikan karena kasusnya kecil"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat harus memilih antara menyelesaikan target jangka pendek atau membangun kapasitas jangka panjang tim, pertimbangan utama?",
+  "o": {
+   "A": "Selalu utamakan target jangka pendek",
+   "B": "Menyeimbangkan keduanya dengan perencanaan yang matang",
+   "C": "Fokus sepenuhnya pada kapasitas jangka panjang",
+   "D": "Mengikuti tekanan pimpinan semata"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Bagaimana cara terbaik memperkuat kohesi sosial di lingkungan kerja yang sangat beragam latar belakang?",
+  "o": {
+   "A": "Menyeragamkan semua perbedaan",
+   "B": "Menghargai keberagaman, membangun dialog, dan menciptakan rasa keadilan",
+   "C": "Mengelompokkan pegawai berdasarkan kesamaan latar belakang",
+   "D": "Menghindari pembahasan perbedaan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda memimpin unit yang harus menyerahkan laporan strategis dalam waktu singkat, namun data dari beberapa seksi masih belum sinkron. Langkah terbaik?",
+  "o": {
+   "A": "Menyusun laporan berdasarkan data yang tersedia saja",
+   "B": "Mengkoordinasikan klarifikasi cepat dan memastikan validitas data sebelum diserahkan",
+   "C": "Meminta perpanjangan waktu tanpa upaya perbaikan",
+   "D": "Menyerahkan laporan apa adanya agar tepat waktu"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Terdapat tekanan dari pihak eksternal agar unit Anda memberikan perlakuan khusus pada suatu permohonan. Sikap yang tepat?",
+  "o": {
+   "A": "Memenuhi permintaan demi menjaga hubungan",
+   "B": "Menolak dan tetap berpegang pada prosedur serta asas keadilan",
+   "C": "Memberikan perlakuan khusus secara diam-diam",
+   "D": "Mengalihkan keputusan ke bawahan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Kinerja tim Anda stagnan meskipun target sudah jelas. Sebagai administrator, tindakan strategis Anda?",
+  "o": {
+   "A": "Memperketat pengawasan dan sanksi",
+   "B": "Melakukan evaluasi mendalam terhadap proses, kompetensi, dan motivasi tim",
+   "C": "Mengganti sebagian besar anggota tim",
+   "D": "Menurunkan target agar lebih mudah dicapai"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda harus menyampaikan keputusan pimpinan yang tidak populer kepada seluruh staf. Pendekatan yang efektif?",
+  "o": {
+   "A": "Menyampaikan secara sepihak tanpa ruang diskusi",
+   "B": "Menjelaskan latar belakang, tujuan, dan membuka ruang klarifikasi yang konstruktif",
+   "C": "Meminta orang lain yang menyampaikan",
+   "D": "Menunda penyampaian selama mungkin"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda memimpin unit yang harus menyerahkan laporan strategis dalam waktu singkat, namun data dari beberapa seksi masih belum sinkron. Langkah terbaik Anda?",
+  "o": {
+   "A": "Menyusun laporan berdasarkan data yang tersedia saja",
+   "B": "Mengkoordinasikan klarifikasi cepat dan memastikan validitas data sebelum diserahkan",
+   "C": "Meminta perpanjangan waktu tanpa upaya perbaikan",
+   "D": "Menyerahkan laporan apa adanya agar tepat waktu"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Kinerja tim Anda stagnan meskipun target sudah jelas. Sebagai administrator, tindakan strategis Anda?",
+  "o": {
+   "A": "Memperketat pengawasan dan sanksi",
+   "B": "Melakukan evaluasi mendalam terhadap proses, kompetensi, dan motivasi tim",
+   "C": "Mengganti sebagian besar anggota tim",
+   "D": "Menurunkan target agar lebih mudah dicapai"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Anda harus menyampaikan keputusan pimpinan yang tidak populer kepada seluruh staf. Pendekatan yang efektif?",
+  "o": {
+   "A": "Menyampaikan secara sepihak tanpa ruang diskusi",
+   "B": "Menjelaskan latar belakang, tujuan, dan membuka ruang klarifikasi yang konstruktif",
+   "C": "Meminta orang lain yang menyampaikan",
+   "D": "Menunda penyampaian selama mungkin"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Salah satu pejabat di bawah Anda menunjukkan sikap resisten terhadap kebijakan baru yang sudah diputuskan. Langkah yang tepat?",
+  "o": {
+   "A": "Membiarkan sampai ia berubah sendiri",
+   "B": "Melakukan pendekatan personal, menjelaskan urgensi, dan memberi ruang adaptasi terukur",
+   "C": "Memberikan sanksi langsung",
+   "D": "Mengalihkan tugasnya ke orang lain tanpa dialog"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Dalam kondisi keterbatasan anggaran, Anda harus memilih program yang akan dilanjutkan. Dasar keputusan yang paling tepat?",
+  "o": {
+   "A": "Program yang paling mudah dilaksanakan",
+   "B": "Program dengan dampak terbesar terhadap pelayanan publik dan prioritas organisasi",
+   "C": "Program yang paling banyak didukung staf",
+   "D": "Program yang sudah berjalan lama"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Dalam merencanakan program tahunan, bagaimana Anda memastikan bahwa program tersebut responsif terhadap kebutuhan masyarakat?",
+  "o": {
+   "A": "Menyusun program berdasarkan kebiasaan tahun-tahun sebelumnya",
+   "B": "Menggunakan data survei kepuasan dan jaring aspirasi publik secara sistematis",
+   "C": "Mengikuti keinginan seluruh pimpinan internal saja",
+   "D": "Mengadopsi program daerah lain tanpa penyesuaian"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Seorang pegawai di unit Anda sering datang terlambat namun memiliki hasil kerja yang sangat memuaskan. Sikap Anda sebagai pimpinan?",
+  "o": {
+   "A": "Membiarkannya karena hasil kerjanya bagus",
+   "B": "Tetap memberikan pembinaan kedisiplinan sambil mengapresiasi kinerjanya secara adil",
+   "C": "Mengurangi nilai kinerjanya secara drastis",
+   "D": "Membebaskannya dari aturan jam kerja"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Saat unit Anda menghadapi situasi kedaruratan yang belum ada petunjuk teknisnya (Juknis), tindakan yang tepat?",
+  "o": {
+   "A": "Menghentikan semua aktivitas sampai Juknis terbit",
+   "B": "Mengambil langkah diskresi yang akuntabel dengan berpedoman pada asas umum pemerintahan yang baik",
+   "C": "Mengabaikan kondisi darurat tersebut",
+   "D": "Melimpahkan seluruh tanggung jawab kepada masyarakat"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Bagaimana cara Anda mendorong transparansi anggaran dan kegiatan di lingkungan unit kerja yang Anda pimpin?",
+  "o": {
+   "A": "Menyimpan laporan anggaran hanya untuk konsumsi pribadi",
+   "B": "Mempublikasikan laporan kinerja dan pemanfaatan anggaran secara berkala pada media resmi yang mudah diakses",
+   "C": "Memberikan informasi anggaran jika ada perselisihan saja",
+   "D": "Mengunci dokumen anggaran agar tidak bocor ke publik"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Ketika ada dua anggota tim yang berselisih paham mengenai pembagian porsi kerja, langkah penyelesaian yang efektif adalah:",
+  "o": {
+   "A": "Meminta salah satu pihak mengalah tanpa mendengar alasannya",
+   "B": "Mengundang kedua pihak untuk mendiskusikan kembali pembagian tugas berbasis beban kerja objektif",
+   "C": "Menambah beban kerja bagi kedua belah pihak sebagai hukuman",
+   "D": "Membiarkan mereka menyelesaikan perselisihan sendiri tanpa campur tangan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Dalam menerapkan inovasi pelayanan publik yang menggunakan teknologi digital baru, kendala utama yang sering dihadapi adalah resistensi pengguna. Langkah Anda?",
+  "o": {
+   "A": "Menghentikan inovasi dan kembali ke cara manual",
+   "B": "Mengadakan sosialisasi interaktif, bimbingan teknis, serta menyediakan saluran bantuan (helpdesk)",
+   "C": "Mengharuskan penggunaan tanpa memberi panduan",
+   "D": "Menyerahkan sepenuhnya kepada pihak vendor teknologi"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Mansoskul",
+  "q": "Sebagai seorang ASN, bagaimana Anda menyikapi tawaran pemberian bingkisan/hadiah dari pihak luar setelah berhasil menyelesaikan pelayanan tepat waktu?",
+  "o": {
+   "A": "Menerima sebagai wujud apresiasi dan ucapan terima kasih",
+   "B": "Menolak dengan sopan dan menjelaskan aturan gratifikasi yang berlaku",
+   "C": "Menerima lalu membagikannya kepada rekan-rekan se kantor",
+   "D": "Meminta hadiah dialihkan ke bentuk uang tunai"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Analogi: Dokter : Pasien = Konselor : …",
+  "o": {
+   "A": "Siswa",
+   "B": "Klien",
+   "C": "Pegawai",
+   "D": "Jabatan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "72 ÷ 8 + 9 = …",
+  "o": {
+   "A": "18",
+   "B": "15",
+   "C": "12",
+   "D": "16"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Atonim kata objektif adalah…",
+  "o": {
+   "A": "Netral",
+   "B": "Subjektif",
+   "C": "Adil",
+   "D": "Rasional"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Pola huruf: A – C – F – J – …",
+  "o": {
+   "A": "N",
+   "B": "O",
+   "C": "M",
+   "D": "L"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "45 persen dari 200 adalah…",
+  "o": {
+   "A": "80",
+   "B": "85",
+   "C": "90",
+   "D": "95"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Pernyataan: “Semua ASN adalah pegawai.” “Beberapa pegawai adalah guru.” Kesimpulan:",
+  "o": {
+   "A": "Semua ASN guru",
+   "B": "Semua guru ASN",
+   "C": "Sebagian ASN mungkin guru",
+   "D": "Tidak ada ASN guru"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "144 ÷ 12 + 5 = …",
+  "o": {
+   "A": "12",
+   "B": "15",
+   "C": "17",
+   "D": "23"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Analogi: Peta : Lokasi = Kompas : …",
+  "o": {
+   "A": "Arah",
+   "B": "Tujuan",
+   "C": "Perjalanan",
+   "D": "Pemandu"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Pola angka: 10, 14, 21, 31, …",
+  "o": {
+   "A": "44",
+   "B": "46",
+   "C": "42",
+   "D": "48"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "300 – (48 ÷ 6 × 4) = …",
+  "o": {
+   "A": "268",
+   "B": "272",
+   "C": "276",
+   "D": "280"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Sinonim evaluasi adalah…",
+  "o": {
+   "A": "Penilaian",
+   "B": "Perintah",
+   "C": "Penyimpangan",
+   "D": "Pemaksaan"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Fungsi utama ASN adalah sebagai...",
+  "o": {
+   "A": "Alat politik",
+   "B": "Pelayan publik",
+   "C": "Pengusaha",
+   "D": "Penilai masyarakat"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Prinsip dasar pelayanan publik adalah...",
+  "o": {
+   "A": "Tertutup",
+   "B": "Transparan",
+   "C": "Rumit",
+   "D": "Tidak terukur"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": ". SOP dibuat untuk...",
+  "o": {
+   "A": "Menambah dokumen",
+   "B": "Standarisasi layanan",
+   "C": "Formalitas",
+   "D": "Birokrasi"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Dalam administrasi, arsip harus...",
+  "o": {
+   "A": "Disimpan acak",
+   "B": "Tersusun sistematis",
+   "C": "Tidak perlu dijaga",
+   "D": "Dibuang cepat"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "PermenPANRB 38/2017 mengatur tentang...",
+  "o": {
+   "A": "Kenaikan gaji",
+   "B": "Standar Kompetensi ASN",
+   "C": "Cuti",
+   "D": "Disiplin"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Dalam penyampaian data, harus memperhatikan...",
+  "o": {
+   "A": "Keamanan dan kerahasiaan",
+   "B": "Kebocoran informasi",
+   "C": "Pengiriman bebas",
+   "D": "Berbagi tanpa batas"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Analisis jabatan digunakan untuk...",
+  "o": {
+   "A": "Mengisi waktu",
+   "B": "Menentukan kebutuhan kompetensi",
+   "C": "Menambah dokumen",
+   "D": "Formalitas"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Literasi digital berarti...",
+  "o": {
+   "A": "Bermain media sosial",
+   "B": "Mampu mengelola informasi digital",
+   "C": "Mengikuti tren",
+   "D": "Menonton video"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Empati berarti...",
+  "o": {
+   "A": "Merasakan dari sudut pandang orang lain",
+   "B": "Menyamakan pendapat",
+   "C": "Mengikuti emosi orang lain",
+   "D": "Menggurui"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Sinonim \"INOVATIF\"",
+  "o": {
+   "A": "Baru",
+   "B": "Kreatif",
+   "C": "Kuno",
+   "D": "Perlahan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Antonim \"DISIPLIN\"",
+  "o": {
+   "A": "Taat",
+   "B": "Patuh.",
+   "C": "Sembarangan.",
+   "D": "Teliti"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Sinonim \"RELEVAN\"",
+  "o": {
+   "A": "Tidak cocok",
+   "B": "Sesuai",
+   "C": "Jauh",
+   "D": "Aneh"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Antonim \"EFISIEN\"",
+  "o": {
+   "A": "Boros",
+   "B": "Cepat",
+   "C": "Tepat.",
+   "D": "Hemat"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Sinonim \"INTEGRITAS\"",
+  "o": {
+   "A": "Kejujuran",
+   "B": "Keberanian",
+   "C": "Kegigihan",
+   "D": "Kualitas"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Saat menghadapi perubahan kebijakan baru di kantor, Anda akan...",
+  "o": {
+   "A": "Menolak karena belum paham",
+   "B": "Menyesuaikan diri secara bertahap",
+   "C": "Mencari alasan untuk tidak melaksanakan",
+   "D": "Mengeluh kepada rekan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Jika rekan kerja melakukan kesalahan kecil...",
+  "o": {
+   "A": "Dimarahi",
+   "B": "Didiamkan",
+   "C": "Diberi masukan baik",
+   "D": "Dilaporkan langsung"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Ketika mendapat tugas repetitif dan membosankan...",
+  "o": {
+   "A": "Menundanya",
+   "B": "Tetap diselesaikan dengan baik",
+   "C": "Mengeluh",
+   "D": "Meminta dialihkan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda dihadapkan pada dua pekerjaan bersamaan. Anda...",
+  "o": {
+   "A": "Mengerjakan acak",
+   "B": "Memilih yang paling mudah",
+   "C": "Menyusun prioritas",
+   "D": "Menunda keduanya"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Bila pimpinan memberi kritik...",
+  "o": {
+   "A": "Tersinggung",
+   "B": "Membantah",
+   "C": "Menerima dan memperbaiki",
+   "D": "Mengabaikan"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda menerima tugas di luar jobdesk...",
+  "o": {
+   "A": "Menolak langsung",
+   "B": "Berusaha menjalankan",
+   "C": "Mengeluh kepada rekan",
+   "D": "Menghindar"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Ketika pekerjaan menumpuk...",
+  "o": {
+   "A": "Panik",
+   "B": "Menunda",
+   "C": "Membuat jadwal kerja",
+   "D": "Meninggalkan tugas"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Jika terjadi miskomunikasi...",
+  "o": {
+   "A": "Diam",
+   "B": "Menyalahkan orang lain",
+   "C": "Mengklarifikasi",
+   "D": "Menghindar"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda ditawari bantuan oleh rekan...",
+  "o": {
+   "A": "Menolak selalu",
+   "B": "Menerima bila memang perlu",
+   "C": "Membiarkan ia bekerja sendiri",
+   "D": "Menyuruh semua tugas ke dia"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Bagaimana Anda melihat aturan kerja?",
+  "o": {
+   "A": "Hanya formalitas",
+   "B": "Sesuatu yang bisa dinegosiasi",
+   "C": "Panduan yang harus diikuti",
+   "D": "Tidak penting"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Bagaimana Anda melihat aturan kerja?",
+  "o": {
+   "A": "Hanya formalitas",
+   "B": "Sesuatu yang bisa dinegosiasi",
+   "C": "Panduan yang harus diikuti",
+   "D": "Tidak penting"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Ketika lihat rekan stress...",
+  "o": {
+   "A": "Membiarkan",
+   "B": "Menggosip",
+   "C": "Menawarkan bantuan/dukungan",
+   "D": "Menghindar"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Ketika datang ide baru...",
+  "o": {
+   "A": "Mengabaikannya",
+   "B": "Takut mencoba",
+   "C": "Mengevaluasi dan mencoba bila baik",
+   "D": "Menolak langsung"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Jika target waktu mepet...",
+  "o": {
+   "A": "Menunda",
+   "B": "Mempercepat tanpa kualitas",
+   "C": "Fokus pada prioritas",
+   "D": "Tidak mengerjakan"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Bila terjadi kesalahan dalam tim...",
+  "o": {
+   "A": "Menyalahkan anggota lain",
+   "B": "Mencari pembelaan",
+   "C": "Fokus perbaikan",
+   "D": "Menghindar"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Cara Anda menghadapi perbedaan pendapat?",
+  "o": {
+   "A": "Memaksakan pendapat",
+   "B": "Menghindar",
+   "C": "Mencari titik tengah",
+   "D": "Emosi"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Jika diminta presentasi mendadak...",
+  "o": {
+   "A": "Menolak",
+   "B": "Berusaha semampunya",
+   "C": "Menyalahkan orang lain",
+   "D": "Panik"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Ketika diminta bekerja lembur...",
+  "o": {
+   "A": "Menolak keras",
+   "B": "Mengeluh",
+   "C": "Bersedia bila dibutuhkan",
+   "D": "Marah"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Saat keputusan pimpinan tidak sesuai keinginan Anda...",
+  "o": {
+   "A": "Mengkritik di belakang",
+   "B": "Menolak",
+   "C": "Menjalankan sambil memberi masukan baik",
+   "D": "Tidak peduli"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Bila sedang emosi...",
+  "o": {
+   "A": "Tetap melayani publik dengan sopan",
+   "B": "Melepas emosi ke orang",
+   "C": "Meninggalkan meja",
+   "D": "Tidak bekerja"
+  },
+  "a": "A"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda menerima tugas dengan tenggat panjang...",
+  "o": {
+   "A": "Menunda sampai mepet",
+   "B": "Mengerjakan dari awal",
+   "C": "Mengabaikan",
+   "D": "Meminta orang lain"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda baru ditempatkan di unit baru...",
+  "o": {
+   "A": "Mengeluh",
+   "B": "Tidak mau mengenal rekan",
+   "C": "Beradaptasi & belajar",
+   "D": "Bersikap pasif"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Jika diberi tanggung jawab lebih...",
+  "o": {
+   "A": "Menghindar",
+   "B": "Menyambut sebagai kesempatan",
+   "C": "Menolak",
+   "D": "Mengeluh"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Dalam bekerja Anda lebih suka...",
+  "o": {
+   "A": "Asal selesai",
+   "B": "Seadanya",
+   "C": "Teliti dan akurat",
+   "D": "Mengikuti orang"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda melihat rekan sering terlambat...",
+  "o": {
+   "A": "Membiarkan",
+   "B": "Menggosip",
+   "C": "Mengingatkan dengan baik",
+   "D": "Melaporkan diam-diam"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Ketika atasan jarang memberi instruksi...",
+  "o": {
+   "A": "Menunggu",
+   "B": "Inisiatif bekerja",
+   "C": "Tidak bekerja",
+   "D": "Mengeluh"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda dipuji rekan kerja...",
+  "o": {
+   "A": "Meremehkan",
+   "B": "Berterima kasih",
+   "C": "Menolak pujian",
+   "D": "Mengabaikan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Cara Anda menyelesaikan masalah?",
+  "o": {
+   "A": "Emosional",
+   "B": "Menghindar",
+   "C": "Analitis",
+   "D": "Mengeluh"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Saat diberi informasi baru....",
+  "o": {
+   "A": "Mengabaikan",
+   "B": "Menolak",
+   "C": "Mencatat & mempelajari",
+   "D": "Melupakan"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Ketika diminta kerja sama lintas bidang...",
+  "o": {
+   "A": "Menolak",
+   "B": "Tidak peduli",
+   "C": "Mendukung",
+   "D": "Mengeluh"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Dalam sebuah rapat, tiga unit kerja harus mengirimkan perwakilan: Unit A, B, dan C. Jika A mengirim 2 orang, B mengirim 3 orang, dan C mengirim 1 orang, maka total peserta rapat adalah...",
+  "o": {
+   "A": "5",
+   "B": "6",
+   "C": "7",
+   "D": "8"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda diminta menyelesaikan laporan pada hari yang sama. Namun, pada waktu bersamaan pimpinan meminta Anda mendampingi tamu daerah. Langkah terbaik adalah...",
+  "o": {
+   "A": "Menolak pendampingan dan fokus laporan",
+   "B": "Mengabaikan laporan karena diminta pimpinan",
+   "C": "Mengkomunikasikan kondisi dan meminta prioritas kepada pimpinan",
+   "D": "Mengerjakan keduanya secara terburu-buru"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Bila setiap kegiatan harus memiliki TOR dan RAB. Namun Anda menemukan satu kegiatan tanpa kedua dokumen tersebut. Sikap Anda adalah...",
+  "o": {
+   "A": "Tetap melaksanakan kegiatan karena sudah dijadwalkan",
+   "B": "Mengusulkan pembatalan kegiatan tanpa klarifikasi",
+   "C": "Segera membuat TOR/RAB tanpa koordinasi",
+   "D": "Menghubungi penanggung jawab untuk melengkapi dokumen"
+  },
+  "a": "D"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Dalam evaluasi kinerja, 60 persen indikator tercapai. Jika total indikator 25, maka indikator yang tercapai adalah...",
+  "o": {
+   "A": "10",
+   "B": "12",
+   "C": "15",
+   "D": "16"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda menemukan ketidaksesuaian data anggaran pada dokumen. Langkah pertama yang paling tepat adalah...",
+  "o": {
+   "A": "Mengubah data sesuai perkiraan",
+   "B": "Melaporkan ke bagian keuangan tanpa pengecekan",
+   "C": "Memverifikasi ulang sumber data sebelum melapor",
+   "D": "Menunggu hingga audit"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Jika A lebih cepat dari B, dan B lebih lambat dari C, maka urutan tercepat ke terlambat adalah...",
+  "o": {
+   "A": "A-B-C",
+   "B": "C-A-B",
+   "C": "B-C-A",
+   "D": "A-C-B"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda melihat rekan kerja mempublikasikan dokumen internal ke media sosial tanpa izin. Sikap terbaik adalah...",
+  "o": {
+   "A": "Membiarkan karena bukan tugas Anda",
+   "B": "Menegur dengan kasar di depan umum",
+   "C": "Menyampaikan secara pribadi bahwa tindakan tersebut berisiko",
+   "D": "Melaporkan langsung tanpa bicara dulu"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Suatu tugas memiliki 4 tahap: A→B→C→ D. Jika tahap C terlambat, dampaknya adalah...",
+  "o": {
+   "A": "Tidak ada pengaruh",
+   "B": "Hanya tahap A yang mundur",
+   "C": "Tahap D mungkin ikut mundur",
+   "D": "Semua tahap selesai lebih cepat"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Potensi",
+  "q": "Anda ditugaskan membuat laporan dalam 3 hari. Namun data yang diperlukan belum diberikan oleh unit lain. Tindakan terbaik adalah...",
+  "o": {
+   "A": "Menyalahkan unit lain",
+   "B": "Menunggu tanpa inisiatif",
+   "C": "Menghubungi unit terkait untuk meminta data secepatnya",
+   "D": "Mengarang data sementara"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Literasi digital adalah...",
+  "o": {
+   "A": "Kemampuan menggunakan perangkat elektronik semata",
+   "B": "Kemampuan memahami, menggunakan, mengevaluasi, dan menciptakan informasi digital",
+   "C": "Kemampuan mengetik cepat",
+   "D": "Kemampuan bermain media sosial"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Salah satu contoh jejak digital adalah...",
+  "o": {
+   "A": "Ingatan seseorang",
+   "B": "Aktivitas yang tersimpan saat browsing internet",
+   "C": "Percakapan langsung",
+   "D": "Tulisan di buku"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Password yang kuat sebaiknya terdiri dari...",
+  "o": {
+   "A": "Nama sendiri",
+   "B": "Tanggal lahir",
+   "C": "Kombinasi huruf besar-kecil, angka, simbol",
+   "D": "Satu kata saja"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Phishing adalah...",
+  "o": {
+   "A": "Serangan yang menginfeksi hardware",
+   "B": "Upaya mencuri data dengan menyamar sebagai pihak terpercaya",
+   "C": "Virus komputer",
+   "D": "Teknik mempercepat internet"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Contoh data pribadi sensitif adalah...",
+  "o": {
+   "A": "Nomor HP kantor",
+   "B": "Hobi",
+   "C": "Golongan darah dan biometrik",
+   "D": "Nama panggilan"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Tujuan enkripsi data ialah...",
+  "o": {
+   "A": "Memperbesar file",
+   "B": "Mengubah data menjadi tidak terbaca tanpa kunci",
+   "C": "Menghapus data",
+   "D": "Mempublikasikan data"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Hoaks biasanya ditandai dengan...",
+  "o": {
+   "A": "Sumber terpercaya",
+   "B": "Judul provokatif dan tanpa referensi jelas",
+   "C": "Narasumber resmi",
+   "D": "Tanggal rilis lengkap"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Netiquette adalah...",
+  "o": {
+   "A": "Etika dalam kehidupan nyata",
+   "B": "Etika menggunakan internet",
+   "C": "Aturan negara",
+   "D": "Keamanan jaringan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "\"Two-Factor Authentication (2FA)\" berfungsi untuk...",
+  "o": {
+   "A": "Menggandakan data",
+   "B": "Membuat akun baru",
+   "C": "Memberikan lapisan keamanan tambahan",
+   "D": "Menghapus malware"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Yang termasuk cyberbullying adalah...",
+  "o": {
+   "A": "Mengkritik program TV",
+   "B": "Mengirim pesan ancaman atau menghina di media sosial",
+   "C": "Menyukai postingan teman",
+   "D": "Mengirim email kerja"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Kebijakan privasi pada aplikasi berfungsi untuk...",
+  "o": {
+   "A": "Menampilkan iklan",
+   "B": "Menjelaskan bagaimana data pengguna dikumpulkan dan digunakan",
+   "C": "Mengatur tampilan aplikasi",
+   "D": "Menambah fitur"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Creative Commons digunakan untuk...",
+  "o": {
+   "A": "Memblokir konten",
+   "B": "Mengatur lisensi hak cipta",
+   "C": "Menghapus postingan",
+   "D": "Membuat akun baru"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Yang tidak termasuk kompetensi literasi digital adalah...",
+  "o": {
+   "A": "Keamanan digital",
+   "B": "Budaya digital",
+   "C": "Bahasa daerah",
+   "D": "Etika digital"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Cloud storage adalah...",
+  "o": {
+   "A": "Penyimpanan di flashdisk",
+   "B": "Penyimpanan di server internet",
+   "C": "Penyimpanan di CD",
+   "D": "Penyimpanan manual"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Tanda situs aman saat mengakses web adalah...",
+  "o": {
+   "A": "URL diawali \"http://\"",
+   "B": "URL diawali \"https://\" dan terdapat ikon gembok",
+   "C": "Banyak iklan",
+   "D": "Tidak ada halaman login"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Spam email adalah...",
+  "o": {
+   "A": "Email resmi",
+   "B": "Email yang dikirim berulang tanpa izin",
+   "C": "Email pribadi",
+   "D": "Email pekerjaan"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Deepfake adalah...",
+  "o": {
+   "A": "Foto low quality",
+   "B": "Konten audio/video hasil Al yang memanipulasi identitas",
+   "C": "Meme lucu",
+   "D": "Kompresi file"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Salah satu cara mengurangi hoaks adalah...",
+  "o": {
+   "A": "Langsung membagikan informasi",
+   "B": "Mengecek fakta dan sumber kredibel",
+   "C": "Mempercayai pesan berantai",
+   "D": "Menambah follower"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Tujuan firewall adalah...",
+  "o": {
+   "A": "Mengganti wallpaper",
+   "B": "Melindungi jaringan dari akses yang tidak sah",
+   "C": "Mempercepat internet",
+   "D": "Menghapus file"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Contoh penggunaan etika digital adalah...",
+  "o": {
+   "A": "Mengirim email tanpa subjek",
+   "B": "Menulis komentar sopan dan sesuai konteks",
+   "C": "Membajak akun",
+   "D": "Membuat akun palsu"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Algoritma media sosial bekerja dengan...",
+  "o": {
+   "A": "Menampilkan semua postingan secara acak",
+   "B": "Mengatur apa yang relevan berdasarkan aktivitas pengguna",
+   "C": "Menghapus konten lama",
+   "D": "Menyembunyikan akun"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Malware adalah...",
+  "o": {
+   "A": "Software edit foto",
+   "B": "Software berbahaya yang merusak sistem",
+   "C": "Software perkantoran",
+   "D": "Anti-virus"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Tanda seseorang menjadi korban phishing adalah...",
+  "o": {
+   "A": "Internet cepat",
+   "B": "Akun tiba-tiba login dari lokasi lain",
+   "C": "Aplikasi tidak terpasang",
+   "D": "Memori penuh"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Jejak digital aktif adalah...",
+  "o": {
+   "A": "Data yang terekam tanpa sadar",
+   "B": "Data yang dibuat secara sadar seperti postingan",
+   "C": "Data yang terhapus",
+   "D": "Data lama"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Literasi Digital",
+  "q": "Keuntungan kolaborasi digital adalah...",
+  "o": {
+   "A": "Tidak perlu koordinasi",
+   "B": "Meningkatkan produktivitas & efisiensi",
+   "C": "Menghilangkan komunikasi",
+   "D": "Mengurangi kreativitas"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Preferensi Karier",
+  "q": "Saya suka memimpin kelompok.",
+  "o": {
+   "A": "Mengikuti",
+   "B": "Memimpin",
+   "C": "Bekerja sendiri",
+   "D": "Menggambar"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Preferensi Karier",
+  "q": "Saya suka mengambil keputusan.",
+  "o": {
+   "A": "Menghindari keputusan",
+   "B": "Menunda",
+   "C": "Mengambil keputusan",
+   "D": "Menyerahkan ke orang lain"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Preferensi Karier",
+  "q": "Saya tertarik bisnis.",
+  "o": {
+   "A": "Laboratorium",
+   "B": "Bisnis",
+   "C": "Seni",
+   "D": "Mesin"
+  },
+  "a": "B"
+ },
+ {
+  "cat": "Preferensi Karier",
+  "q": "Saya ingin mempengaruhi orang lain.",
+  "o": {
+   "A": "Melepas",
+   "B": "Diam",
+   "C": "Mempengaruhi",
+   "D": "Menghindar"
+  },
+  "a": "C"
+ },
+ {
+  "cat": "Preferensi Karier",
+  "q": "Saya percaya diri berbicara di depan umum.",
+  "o": {
+   "A": "Tidak percaya diri",
+   "B": "Gugup",
+   "C": "Percaya diri",
+   "D": "Diam"
+  },
+  "a": "C"
+ }
+]

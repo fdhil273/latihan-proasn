@@ -300,7 +300,7 @@ export function getAdaptiveQueue(allQuestions, levelFilter = 'all_24', count = 1
   let eligible = filterQuestionsByLevel(allQuestions, levelFilter);
   if (topicFilter === 'logika_math') {
     eligible = eligible.filter(
-      (q) => q.subtopic === 'verbal' || q.subtopic === 'numerik' || q.subtopic === 'figural'
+      (q) => q.subtopic === 'verbal' || q.subtopic === 'numerik' || q.subtopic === 'figural' || q.subtopic === 'logika'
     );
   }
   const { subtopics, categories } = getTopicStats(eligible);

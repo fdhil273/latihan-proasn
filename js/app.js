@@ -17,6 +17,8 @@ import {
   CAREER_QUESTIONNAIRE,
   SUBTOPIC_LABELS
 } from './data/questions.js';
+import { GENERATED_BANK } from './data/gen-bank.js';
+import { SOURCED_BANK } from './data/src-bank.js';
 import {
   buildAiProfileContext,
   filterQuestionsByLevel,
@@ -154,7 +156,7 @@ const QUIET_SCENE_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64
 </svg>`;
 
 function getAllQuestions() {
-  return [...QUESTION_BANK, ...getAiQuestions()];
+  return [...QUESTION_BANK, ...GENERATED_BANK, ...SOURCED_BANK, ...getAiQuestions()];
 }
 
 function parseTrustedSvg(svgString) {
